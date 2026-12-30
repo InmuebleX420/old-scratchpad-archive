@@ -58645,5 +58645,1903 @@
         ]
       }
     ]
+  },
+  "2026-12-30": {
+    "dateStr": "2026-12-30",
+    "status": "SCHEDULED",
+    "dispatchedAt": "2026-12-30T19:03:22.271Z",
+    "mode": "customScheduled",
+    "targetTime": "2026-12-30T12:00:00.000Z (06:00 AM CST)",
+    "elements": [
+      "Fuego",
+      "Tierra",
+      "Aire",
+      "Agua"
+    ],
+    "channels": [
+      "instagram",
+      "facebook",
+      "tiktok"
+    ],
+    "bufferResults": [
+      {
+        "elementName": "Fuego",
+        "publicVideoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_fuego_1798657254531.mp4?alt=media",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": true,
+            "post": {
+              "id": "6b3554e81ce30ac4b70f80e4",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Un cobro retrasado llega directo a tus manos justo a tiempo. Alguien intentará sabotear tu reputación laboral con chismes infundados; respóndeles con resultados contundentes y tu brillo propio los dejará ciegos.\n🍀 Color: Rojo Carmesí | Nº: 7\n\n♌ LEO: Tu magnetismo personal está al máximo, atrayendo una oportunidad de oro para destacar en medios públicos o redes sociales. Alguien envidioso intentará minimizar tus talentos; ignóralos y sigue escalando alto.\n🍀 Color: Dorado Brillante | Nº: 91\n\n♐ SAGITARIO: Se activa una oportunidad dorada para planear un viaje internacional o un cambio de residencia próspero. Alguien intentará frenar tu entusiasmo con comentarios pesimistas; aléjate de inmediato de esa mala vibra.\n🍀 Color: Naranja Fuego | Nº: 40\n\n💫 DECRETO DE FUEGO:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n🔁 Mándaselo a alguien de Aries, Leo, Sagitario que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae3a8541f09ecb6f514d",
+              "channelService": "instagram",
+              "dueAt": "2026-12-30T19:00:56.866Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:00:56.463Z",
+              "updatedAt": "2026-12-30T19:00:56.644Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_fuego_1798657254531.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/e6Q9yLRmR_NVu45fw8VWN2hOTB4edY0SLMlT9hcAxtQ?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_fuego_1798657254531.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69901,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "InstagramPostMetadata",
+                "type": "reel",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1085,
+                      1098
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.instagram.com/mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeFuego",
+                    "indices": [
+                      1139,
+                      1153
+                    ],
+                    "text": "#SignosDeFuego",
+                    "url": "https://www.instagram.com/explore/tags/SignosDeFuego"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Aries",
+                    "indices": [
+                      1154,
+                      1160
+                    ],
+                    "text": "#Aries",
+                    "url": "https://www.instagram.com/explore/tags/Aries"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Leo",
+                    "indices": [
+                      1161,
+                      1165
+                    ],
+                    "text": "#Leo",
+                    "url": "https://www.instagram.com/explore/tags/Leo"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Sagitario",
+                    "indices": [
+                      1166,
+                      1176
+                    ],
+                    "text": "#Sagitario",
+                    "url": "https://www.instagram.com/explore/tags/Sagitario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1177,
+                      1190
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.instagram.com/explore/tags/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1191,
+                      1207
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.instagram.com/explore/tags/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1208,
+                      1219
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.instagram.com/explore/tags/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1220,
+                      1228
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.instagram.com/explore/tags/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1229,
+                      1242
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.instagram.com/explore/tags/ReelsZodiaco"
+                  }
+                ],
+                "link": null,
+                "firstComment": null,
+                "geolocation": null,
+                "shouldShareToFeed": true,
+                "isAiGenerated": false,
+                "collaborators": [],
+                "audio": null,
+                "trialReelGraduationStrategy": null,
+                "stickerFields": null
+              }
+            }
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": true,
+            "post": {
+              "id": "6b3554fb066df54c82a8b37c",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Un cobro retrasado llega directo a tus manos justo a tiempo. Alguien intentará sabotear tu reputación laboral con chismes infundados; respóndeles con resultados contundentes y tu brillo propio los dejará ciegos.\n🍀 Color: Rojo Carmesí | Nº: 7\n\n♌ LEO: Tu magnetismo personal está al máximo, atrayendo una oportunidad de oro para destacar en medios públicos o redes sociales. Alguien envidioso intentará minimizar tus talentos; ignóralos y sigue escalando alto.\n🍀 Color: Dorado Brillante | Nº: 91\n\n♐ SAGITARIO: Se activa una oportunidad dorada para planear un viaje internacional o un cambio de residencia próspero. Alguien intentará frenar tu entusiasmo con comentarios pesimistas; aléjate de inmediato de esa mala vibra.\n🍀 Color: Naranja Fuego | Nº: 40\n\n💫 DECRETO DE FUEGO:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n🔁 Mándaselo a alguien de Aries, Leo, Sagitario que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae5f8541f09ecb6f5346",
+              "channelService": "facebook",
+              "dueAt": "2026-12-30T19:01:17.145Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:01:14.874Z",
+              "updatedAt": "2026-12-30T19:01:15.683Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_fuego_1798657254531.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/e6Q9yLRmR_NVu45fw8VWN2hOTB4edY0SLMlT9hcAxtQ?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_fuego_1798657254531.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69901,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "FacebookPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeFuego",
+                    "indices": [
+                      1139,
+                      1153
+                    ],
+                    "text": "#SignosDeFuego",
+                    "url": "https://www.facebook.com/hashtag/SignosDeFuego"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Aries",
+                    "indices": [
+                      1154,
+                      1160
+                    ],
+                    "text": "#Aries",
+                    "url": "https://www.facebook.com/hashtag/Aries"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Leo",
+                    "indices": [
+                      1161,
+                      1165
+                    ],
+                    "text": "#Leo",
+                    "url": "https://www.facebook.com/hashtag/Leo"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Sagitario",
+                    "indices": [
+                      1166,
+                      1176
+                    ],
+                    "text": "#Sagitario",
+                    "url": "https://www.facebook.com/hashtag/Sagitario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1177,
+                      1190
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.facebook.com/hashtag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1191,
+                      1207
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.facebook.com/hashtag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1208,
+                      1219
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.facebook.com/hashtag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1220,
+                      1228
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.facebook.com/hashtag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1229,
+                      1242
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.facebook.com/hashtag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "firstComment": null,
+                "linkAttachment": null
+              }
+            }
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": true,
+            "post": {
+              "id": "6b35550c0ddb17bb3e05b818",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Un cobro retrasado llega directo a tus manos justo a tiempo. Alguien intentará sabotear tu reputación laboral con chismes infundados; respóndeles con resultados contundentes y tu brillo propio los dejará ciegos.\n🍀 Color: Rojo Carmesí | Nº: 7\n\n♌ LEO: Tu magnetismo personal está al máximo, atrayendo una oportunidad de oro para destacar en medios públicos o redes sociales. Alguien envidioso intentará minimizar tus talentos; ignóralos y sigue escalando alto.\n🍀 Color: Dorado Brillante | Nº: 91\n\n♐ SAGITARIO: Se activa una oportunidad dorada para planear un viaje internacional o un cambio de residencia próspero. Alguien intentará frenar tu entusiasmo con comentarios pesimistas; aléjate de inmediato de esa mala vibra.\n🍀 Color: Naranja Fuego | Nº: 40\n\n💫 DECRETO DE FUEGO:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n🔁 Mándaselo a alguien de Aries, Leo, Sagitario que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03aea38541f09ecb6f56d6",
+              "channelService": "tiktok",
+              "dueAt": "2026-12-30T19:01:32.357Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:01:32.053Z",
+              "updatedAt": "2026-12-30T19:01:32.165Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b03a94740458756addc5885/6b03aea38541f09ecb6f56d6/6b35550c0ddb17bb3e05b818_video.mp4",
+                  "thumbnail": "https://images.buffer.com/thumbnail/e6Q9yLRmR_NVu45fw8VWN2hOTB4edY0SLMlT9hcAxtQ?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_fuego_1798657254531.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69901,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "TiktokPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1085,
+                      1098
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.tiktok.com/@mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeFuego",
+                    "indices": [
+                      1139,
+                      1153
+                    ],
+                    "text": "#SignosDeFuego",
+                    "url": "https://www.tiktok.com/tag/SignosDeFuego"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Aries",
+                    "indices": [
+                      1154,
+                      1160
+                    ],
+                    "text": "#Aries",
+                    "url": "https://www.tiktok.com/tag/Aries"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Leo",
+                    "indices": [
+                      1161,
+                      1165
+                    ],
+                    "text": "#Leo",
+                    "url": "https://www.tiktok.com/tag/Leo"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Sagitario",
+                    "indices": [
+                      1166,
+                      1176
+                    ],
+                    "text": "#Sagitario",
+                    "url": "https://www.tiktok.com/tag/Sagitario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1177,
+                      1190
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.tiktok.com/tag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1191,
+                      1207
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.tiktok.com/tag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1208,
+                      1219
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.tiktok.com/tag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1220,
+                      1228
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.tiktok.com/tag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1229,
+                      1242
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.tiktok.com/tag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "isAiGenerated": false,
+                "isBrandOrganic": false,
+                "isBrandedContent": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "elementName": "Tierra",
+        "publicVideoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_tierra_1798657302997.mp4?alt=media",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": true,
+            "post": {
+              "id": "6b3555186fcef7f14c1faa49",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Un contrato profesional que dabas por perdido reaparece con mejores condiciones económicas. Alguien cercano observa tus logros con recelo; blinda tus proyectos y no reveles tu próxima jugada financiera a cualquiera.\n🍀 Color: Verde Esmeralda | Nº: 48\n\n♉ TAURO: Una puerta se abre hacia una inversión inmobiliaria o la compra de un bien anhelado. Cuidado con prestar dinero a familiares este día porque pondrá en riesgo tu estabilidad. Mantén tu postura firme.\n🍀 Color: Marrón Bronce | Nº: 55\n\n♍ VIRGO: Un cambio administrativo en tu empleo actual te favorece de manera directa, otorgándote más poder de decisión. Alguien del pasado laboral regresa con una propuesta que debes analizar con lupa antes de aceptar.\n🍀 Color: Gris Perla | Nº: 64\n\n💫 DECRETO DE TIERRA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n🔁 Mándaselo a alguien de Capricornio, Tauro, Virgo que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae3a8541f09ecb6f514d",
+              "channelService": "instagram",
+              "dueAt": "2026-12-30T19:01:44.701Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:01:44.609Z",
+              "updatedAt": "2026-12-30T19:01:44.641Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_tierra_1798657302997.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/_dq_tDfFc-KbEESV2OkAXgdlI-88ABkukaiCU9J7QoU?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_tierra_1798657302997.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69214,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "InstagramPostMetadata",
+                "type": "reel",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1089,
+                      1102
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.instagram.com/mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeTierra",
+                    "indices": [
+                      1143,
+                      1158
+                    ],
+                    "text": "#SignosDeTierra",
+                    "url": "https://www.instagram.com/explore/tags/SignosDeTierra"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Capricornio",
+                    "indices": [
+                      1159,
+                      1171
+                    ],
+                    "text": "#Capricornio",
+                    "url": "https://www.instagram.com/explore/tags/Capricornio"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Tauro",
+                    "indices": [
+                      1172,
+                      1178
+                    ],
+                    "text": "#Tauro",
+                    "url": "https://www.instagram.com/explore/tags/Tauro"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Virgo",
+                    "indices": [
+                      1179,
+                      1185
+                    ],
+                    "text": "#Virgo",
+                    "url": "https://www.instagram.com/explore/tags/Virgo"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1186,
+                      1199
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.instagram.com/explore/tags/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1200,
+                      1216
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.instagram.com/explore/tags/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1217,
+                      1228
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.instagram.com/explore/tags/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1229,
+                      1237
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.instagram.com/explore/tags/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1238,
+                      1251
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.instagram.com/explore/tags/ReelsZodiaco"
+                  }
+                ],
+                "link": null,
+                "firstComment": null,
+                "geolocation": null,
+                "shouldShareToFeed": true,
+                "isAiGenerated": false,
+                "collaborators": [],
+                "audio": null,
+                "trialReelGraduationStrategy": null,
+                "stickerFields": null
+              }
+            }
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": true,
+            "post": {
+              "id": "6b355524efeef029ca3575e7",
+              "allowedActions": [
+                "viewPost",
+                "sharePostLink",
+                "copyPostLink",
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sent",
+              "text": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Un contrato profesional que dabas por perdido reaparece con mejores condiciones económicas. Alguien cercano observa tus logros con recelo; blinda tus proyectos y no reveles tu próxima jugada financiera a cualquiera.\n🍀 Color: Verde Esmeralda | Nº: 48\n\n♉ TAURO: Una puerta se abre hacia una inversión inmobiliaria o la compra de un bien anhelado. Cuidado con prestar dinero a familiares este día porque pondrá en riesgo tu estabilidad. Mantén tu postura firme.\n🍀 Color: Marrón Bronce | Nº: 55\n\n♍ VIRGO: Un cambio administrativo en tu empleo actual te favorece de manera directa, otorgándote más poder de decisión. Alguien del pasado laboral regresa con una propuesta que debes analizar con lupa antes de aceptar.\n🍀 Color: Gris Perla | Nº: 64\n\n💫 DECRETO DE TIERRA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n🔁 Mándaselo a alguien de Capricornio, Tauro, Virgo que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae5f8541f09ecb6f5346",
+              "channelService": "facebook",
+              "dueAt": "2026-12-30T19:01:56.239Z",
+              "sentAt": "2026-12-30T19:02:03.290Z",
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:01:56.119Z",
+              "updatedAt": "2026-12-30T19:01:56.148Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_tierra_1798657302997.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/_dq_tDfFc-KbEESV2OkAXgdlI-88ABkukaiCU9J7QoU?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_tierra_1798657302997.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69214,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "FacebookPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeTierra",
+                    "indices": [
+                      1143,
+                      1158
+                    ],
+                    "text": "#SignosDeTierra",
+                    "url": "https://www.facebook.com/hashtag/SignosDeTierra"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Capricornio",
+                    "indices": [
+                      1159,
+                      1171
+                    ],
+                    "text": "#Capricornio",
+                    "url": "https://www.facebook.com/hashtag/Capricornio"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Tauro",
+                    "indices": [
+                      1172,
+                      1178
+                    ],
+                    "text": "#Tauro",
+                    "url": "https://www.facebook.com/hashtag/Tauro"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Virgo",
+                    "indices": [
+                      1179,
+                      1185
+                    ],
+                    "text": "#Virgo",
+                    "url": "https://www.facebook.com/hashtag/Virgo"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1186,
+                      1199
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.facebook.com/hashtag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1200,
+                      1216
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.facebook.com/hashtag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1217,
+                      1228
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.facebook.com/hashtag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1229,
+                      1237
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.facebook.com/hashtag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1238,
+                      1251
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.facebook.com/hashtag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "firstComment": null,
+                "linkAttachment": null
+              }
+            }
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": true,
+            "post": {
+              "id": "6b35552c1ce30ac4b70fbf54",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Un contrato profesional que dabas por perdido reaparece con mejores condiciones económicas. Alguien cercano observa tus logros con recelo; blinda tus proyectos y no reveles tu próxima jugada financiera a cualquiera.\n🍀 Color: Verde Esmeralda | Nº: 48\n\n♉ TAURO: Una puerta se abre hacia una inversión inmobiliaria o la compra de un bien anhelado. Cuidado con prestar dinero a familiares este día porque pondrá en riesgo tu estabilidad. Mantén tu postura firme.\n🍀 Color: Marrón Bronce | Nº: 55\n\n♍ VIRGO: Un cambio administrativo en tu empleo actual te favorece de manera directa, otorgándote más poder de decisión. Alguien del pasado laboral regresa con una propuesta que debes analizar con lupa antes de aceptar.\n🍀 Color: Gris Perla | Nº: 64\n\n💫 DECRETO DE TIERRA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n🔁 Mándaselo a alguien de Capricornio, Tauro, Virgo que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03aea38541f09ecb6f56d6",
+              "channelService": "tiktok",
+              "dueAt": "2026-12-30T19:02:04.603Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:02:04.542Z",
+              "updatedAt": "2026-12-30T19:02:04.567Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b03a94740458756addc5885/6b03aea38541f09ecb6f56d6/6b35552c1ce30ac4b70fbf54_video.mp4",
+                  "thumbnail": "https://images.buffer.com/thumbnail/_dq_tDfFc-KbEESV2OkAXgdlI-88ABkukaiCU9J7QoU?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_tierra_1798657302997.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69214,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "TiktokPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1089,
+                      1102
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.tiktok.com/@mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeTierra",
+                    "indices": [
+                      1143,
+                      1158
+                    ],
+                    "text": "#SignosDeTierra",
+                    "url": "https://www.tiktok.com/tag/SignosDeTierra"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Capricornio",
+                    "indices": [
+                      1159,
+                      1171
+                    ],
+                    "text": "#Capricornio",
+                    "url": "https://www.tiktok.com/tag/Capricornio"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Tauro",
+                    "indices": [
+                      1172,
+                      1178
+                    ],
+                    "text": "#Tauro",
+                    "url": "https://www.tiktok.com/tag/Tauro"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Virgo",
+                    "indices": [
+                      1179,
+                      1185
+                    ],
+                    "text": "#Virgo",
+                    "url": "https://www.tiktok.com/tag/Virgo"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1186,
+                      1199
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.tiktok.com/tag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1200,
+                      1216
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.tiktok.com/tag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1217,
+                      1228
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.tiktok.com/tag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1229,
+                      1237
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.tiktok.com/tag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1238,
+                      1251
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.tiktok.com/tag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "isAiGenerated": false,
+                "isBrandOrganic": false,
+                "isBrandedContent": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "elementName": "Aire",
+        "publicVideoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_aire_1798657334890.mp4?alt=media",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": true,
+            "post": {
+              "id": "6b3555381ce30ac4b70fc4b2",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Una propuesta digital o una alianza inesperada te conecta con dinero rápido. Corta de raíz con amistades que solo consumen tu energía sin aportar nada. Tu intuición te dirá exactamente en quién ya no debes confiar.\n🍀 Color: Azul Eléctrico | Nº: 19\n\n♊ GÉMINIS: Recibes un mensaje revelador de una expareja o un viejo socio que busca reconciliación. No caigas en manipulaciones emocionales; tu enfoque debe estar en cerrar este ciclo para abrir paso a la prosperidad.\n🍀 Color: Amarillo Solar | Nº: 31\n\n♎ LIBRA: Una cita inesperada o un encuentro casual en la calle encenderá una chispa romántica muy intensa. En tus finanzas, una deuda pendiente se liquida por fin, devolviéndote la paz mental que tanto merecías.\n🍀 Color: Rosa Pastel | Nº: 26\n\n💫 DECRETO DE AIRE:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n🔁 Mándaselo a alguien de Acuario, Géminis, Libra que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae3a8541f09ecb6f514d",
+              "channelService": "instagram",
+              "dueAt": "2026-12-30T19:02:16.375Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:02:16.293Z",
+              "updatedAt": "2026-12-30T19:02:16.328Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_aire_1798657334890.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/y6zSevqH11QujvjjLVdooh-obyEWJze4dE7vbo6ITLc?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_aire_1798657334890.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69757,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "InstagramPostMetadata",
+                "type": "reel",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1079,
+                      1092
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.instagram.com/mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeAire",
+                    "indices": [
+                      1133,
+                      1146
+                    ],
+                    "text": "#SignosDeAire",
+                    "url": "https://www.instagram.com/explore/tags/SignosDeAire"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Acuario",
+                    "indices": [
+                      1147,
+                      1155
+                    ],
+                    "text": "#Acuario",
+                    "url": "https://www.instagram.com/explore/tags/Acuario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Geminis",
+                    "indices": [
+                      1156,
+                      1164
+                    ],
+                    "text": "#Geminis",
+                    "url": "https://www.instagram.com/explore/tags/Geminis"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Libra",
+                    "indices": [
+                      1165,
+                      1171
+                    ],
+                    "text": "#Libra",
+                    "url": "https://www.instagram.com/explore/tags/Libra"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1172,
+                      1185
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.instagram.com/explore/tags/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1186,
+                      1202
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.instagram.com/explore/tags/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1203,
+                      1214
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.instagram.com/explore/tags/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1215,
+                      1223
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.instagram.com/explore/tags/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1224,
+                      1237
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.instagram.com/explore/tags/ReelsZodiaco"
+                  }
+                ],
+                "link": null,
+                "firstComment": null,
+                "geolocation": null,
+                "shouldShareToFeed": true,
+                "isAiGenerated": false,
+                "collaborators": [],
+                "audio": null,
+                "trialReelGraduationStrategy": null,
+                "stickerFields": null
+              }
+            }
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": true,
+            "post": {
+              "id": "6b355543efeef029ca358904",
+              "allowedActions": [
+                "viewPost",
+                "sharePostLink",
+                "copyPostLink",
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sent",
+              "text": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Una propuesta digital o una alianza inesperada te conecta con dinero rápido. Corta de raíz con amistades que solo consumen tu energía sin aportar nada. Tu intuición te dirá exactamente en quién ya no debes confiar.\n🍀 Color: Azul Eléctrico | Nº: 19\n\n♊ GÉMINIS: Recibes un mensaje revelador de una expareja o un viejo socio que busca reconciliación. No caigas en manipulaciones emocionales; tu enfoque debe estar en cerrar este ciclo para abrir paso a la prosperidad.\n🍀 Color: Amarillo Solar | Nº: 31\n\n♎ LIBRA: Una cita inesperada o un encuentro casual en la calle encenderá una chispa romántica muy intensa. En tus finanzas, una deuda pendiente se liquida por fin, devolviéndote la paz mental que tanto merecías.\n🍀 Color: Rosa Pastel | Nº: 26\n\n💫 DECRETO DE AIRE:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n🔁 Mándaselo a alguien de Acuario, Géminis, Libra que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae5f8541f09ecb6f5346",
+              "channelService": "facebook",
+              "dueAt": "2026-12-30T19:02:27.411Z",
+              "sentAt": "2026-12-30T19:02:36.408Z",
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:02:27.324Z",
+              "updatedAt": "2026-12-30T19:02:27.365Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_aire_1798657334890.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/y6zSevqH11QujvjjLVdooh-obyEWJze4dE7vbo6ITLc?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_aire_1798657334890.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69757,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "FacebookPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeAire",
+                    "indices": [
+                      1133,
+                      1146
+                    ],
+                    "text": "#SignosDeAire",
+                    "url": "https://www.facebook.com/hashtag/SignosDeAire"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Acuario",
+                    "indices": [
+                      1147,
+                      1155
+                    ],
+                    "text": "#Acuario",
+                    "url": "https://www.facebook.com/hashtag/Acuario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Geminis",
+                    "indices": [
+                      1156,
+                      1164
+                    ],
+                    "text": "#Geminis",
+                    "url": "https://www.facebook.com/hashtag/Geminis"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Libra",
+                    "indices": [
+                      1165,
+                      1171
+                    ],
+                    "text": "#Libra",
+                    "url": "https://www.facebook.com/hashtag/Libra"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1172,
+                      1185
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.facebook.com/hashtag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1186,
+                      1202
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.facebook.com/hashtag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1203,
+                      1214
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.facebook.com/hashtag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1215,
+                      1223
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.facebook.com/hashtag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1224,
+                      1237
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.facebook.com/hashtag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "firstComment": null,
+                "linkAttachment": null
+              }
+            }
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": true,
+            "post": {
+              "id": "6b35554d066df54c82a8f72a",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Una propuesta digital o una alianza inesperada te conecta con dinero rápido. Corta de raíz con amistades que solo consumen tu energía sin aportar nada. Tu intuición te dirá exactamente en quién ya no debes confiar.\n🍀 Color: Azul Eléctrico | Nº: 19\n\n♊ GÉMINIS: Recibes un mensaje revelador de una expareja o un viejo socio que busca reconciliación. No caigas en manipulaciones emocionales; tu enfoque debe estar en cerrar este ciclo para abrir paso a la prosperidad.\n🍀 Color: Amarillo Solar | Nº: 31\n\n♎ LIBRA: Una cita inesperada o un encuentro casual en la calle encenderá una chispa romántica muy intensa. En tus finanzas, una deuda pendiente se liquida por fin, devolviéndote la paz mental que tanto merecías.\n🍀 Color: Rosa Pastel | Nº: 26\n\n💫 DECRETO DE AIRE:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n🔁 Mándaselo a alguien de Acuario, Géminis, Libra que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03aea38541f09ecb6f56d6",
+              "channelService": "tiktok",
+              "dueAt": "2026-12-30T19:02:37.832Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:02:37.456Z",
+              "updatedAt": "2026-12-30T19:02:37.551Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_aire_1798657334890.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/y6zSevqH11QujvjjLVdooh-obyEWJze4dE7vbo6ITLc?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_aire_1798657334890.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 69757,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "TiktokPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1079,
+                      1092
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.tiktok.com/@mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeAire",
+                    "indices": [
+                      1133,
+                      1146
+                    ],
+                    "text": "#SignosDeAire",
+                    "url": "https://www.tiktok.com/tag/SignosDeAire"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Acuario",
+                    "indices": [
+                      1147,
+                      1155
+                    ],
+                    "text": "#Acuario",
+                    "url": "https://www.tiktok.com/tag/Acuario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Geminis",
+                    "indices": [
+                      1156,
+                      1164
+                    ],
+                    "text": "#Geminis",
+                    "url": "https://www.tiktok.com/tag/Geminis"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Libra",
+                    "indices": [
+                      1165,
+                      1171
+                    ],
+                    "text": "#Libra",
+                    "url": "https://www.tiktok.com/tag/Libra"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1172,
+                      1185
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.tiktok.com/tag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1186,
+                      1202
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.tiktok.com/tag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1203,
+                      1214
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.tiktok.com/tag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1215,
+                      1223
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.tiktok.com/tag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1224,
+                      1237
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.tiktok.com/tag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "isAiGenerated": false,
+                "isBrandOrganic": false,
+                "isBrandedContent": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "elementName": "Agua",
+        "publicVideoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_agua_1798657368224.mp4?alt=media",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": true,
+            "post": {
+              "id": "6b3555596fcef7f14c1fd3a6",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: En el amor, una conversación pendiente disuelve un malentendido absurdo que te quitaba el sueño. En lo laboral, se abre una vacante o un espacio de liderazgo donde tu empatía natural será altamente cotizada.\n🍀 Color: Violeta Místico | Nº: 83\n\n♋ CÁNCER: Una corazonada certera te aleja de una mala inversión en el último segundo. En el plano sentimental, una sorpresa romántica te devuelve la ilusión y la fe en el amor verdadero. Disfruta tu momento.\n🍀 Color: Plateado Lunar | Nº: 12\n\n♏ ESCORPIO: Descubres la verdadera cara de un compañero de trabajo que fingía ser tu aliado. Usa esa información de forma estratégica. Una entrada de dinero extra por comisiones o ventas te dará un respiro absoluto.\n🍀 Color: Negro Obsidiana | Nº: 77\n\n💫 DECRETO DE AGUA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n🔁 Mándaselo a alguien de Piscis, Cáncer, Escorpio que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae3a8541f09ecb6f514d",
+              "channelService": "instagram",
+              "dueAt": "2026-12-30T19:02:49.536Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:02:49.427Z",
+              "updatedAt": "2026-12-30T19:02:49.453Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_agua_1798657368224.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/DvpSj8dcRTLap1Bwdkyh33VVwYhiQ_zKaLX1TkGY8UU?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_agua_1798657368224.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 70401,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "InstagramPostMetadata",
+                "type": "reel",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1073,
+                      1086
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.instagram.com/mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeAgua",
+                    "indices": [
+                      1127,
+                      1140
+                    ],
+                    "text": "#SignosDeAgua",
+                    "url": "https://www.instagram.com/explore/tags/SignosDeAgua"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Piscis",
+                    "indices": [
+                      1141,
+                      1148
+                    ],
+                    "text": "#Piscis",
+                    "url": "https://www.instagram.com/explore/tags/Piscis"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Cancer",
+                    "indices": [
+                      1149,
+                      1156
+                    ],
+                    "text": "#Cancer",
+                    "url": "https://www.instagram.com/explore/tags/Cancer"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Escorpio",
+                    "indices": [
+                      1157,
+                      1166
+                    ],
+                    "text": "#Escorpio",
+                    "url": "https://www.instagram.com/explore/tags/Escorpio"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1167,
+                      1180
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.instagram.com/explore/tags/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1181,
+                      1197
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.instagram.com/explore/tags/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1198,
+                      1209
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.instagram.com/explore/tags/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1210,
+                      1218
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.instagram.com/explore/tags/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1219,
+                      1232
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.instagram.com/explore/tags/ReelsZodiaco"
+                  }
+                ],
+                "link": null,
+                "firstComment": null,
+                "geolocation": null,
+                "shouldShareToFeed": true,
+                "isAiGenerated": false,
+                "collaborators": [],
+                "audio": null,
+                "trialReelGraduationStrategy": null,
+                "stickerFields": null
+              }
+            }
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": true,
+            "post": {
+              "id": "6b355564efeef029ca359e53",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: En el amor, una conversación pendiente disuelve un malentendido absurdo que te quitaba el sueño. En lo laboral, se abre una vacante o un espacio de liderazgo donde tu empatía natural será altamente cotizada.\n🍀 Color: Violeta Místico | Nº: 83\n\n♋ CÁNCER: Una corazonada certera te aleja de una mala inversión en el último segundo. En el plano sentimental, una sorpresa romántica te devuelve la ilusión y la fe en el amor verdadero. Disfruta tu momento.\n🍀 Color: Plateado Lunar | Nº: 12\n\n♏ ESCORPIO: Descubres la verdadera cara de un compañero de trabajo que fingía ser tu aliado. Usa esa información de forma estratégica. Una entrada de dinero extra por comisiones o ventas te dará un respiro absoluto.\n🍀 Color: Negro Obsidiana | Nº: 77\n\n💫 DECRETO DE AGUA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n🔁 Mándaselo a alguien de Piscis, Cáncer, Escorpio que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03ae5f8541f09ecb6f5346",
+              "channelService": "facebook",
+              "dueAt": "2026-12-30T19:03:00.845Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:03:00.533Z",
+              "updatedAt": "2026-12-30T19:03:00.798Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fhoroscopo%2Freel_agua_1798657368224.mp4?alt=media",
+                  "thumbnail": "https://images.buffer.com/thumbnail/DvpSj8dcRTLap1Bwdkyh33VVwYhiQ_zKaLX1TkGY8UU?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_agua_1798657368224.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 70401,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "FacebookPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeAgua",
+                    "indices": [
+                      1127,
+                      1140
+                    ],
+                    "text": "#SignosDeAgua",
+                    "url": "https://www.facebook.com/hashtag/SignosDeAgua"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Piscis",
+                    "indices": [
+                      1141,
+                      1148
+                    ],
+                    "text": "#Piscis",
+                    "url": "https://www.facebook.com/hashtag/Piscis"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Cancer",
+                    "indices": [
+                      1149,
+                      1156
+                    ],
+                    "text": "#Cancer",
+                    "url": "https://www.facebook.com/hashtag/Cancer"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Escorpio",
+                    "indices": [
+                      1157,
+                      1166
+                    ],
+                    "text": "#Escorpio",
+                    "url": "https://www.facebook.com/hashtag/Escorpio"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1167,
+                      1180
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.facebook.com/hashtag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1181,
+                      1197
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.facebook.com/hashtag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1198,
+                      1209
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.facebook.com/hashtag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1210,
+                      1218
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.facebook.com/hashtag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1219,
+                      1232
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.facebook.com/hashtag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "firstComment": null,
+                "linkAttachment": null
+              }
+            }
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": true,
+            "post": {
+              "id": "6b35556f1ce30ac4b70fe7f4",
+              "allowedActions": [
+                "updatePostTags",
+                "addPostNote",
+                "duplicatePost",
+                "updateShopGridLink"
+              ],
+              "status": "sending",
+              "text": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Miércoles 30 de Diciembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: En el amor, una conversación pendiente disuelve un malentendido absurdo que te quitaba el sueño. En lo laboral, se abre una vacante o un espacio de liderazgo donde tu empatía natural será altamente cotizada.\n🍀 Color: Violeta Místico | Nº: 83\n\n♋ CÁNCER: Una corazonada certera te aleja de una mala inversión en el último segundo. En el plano sentimental, una sorpresa romántica te devuelve la ilusión y la fe en el amor verdadero. Disfruta tu momento.\n🍀 Color: Plateado Lunar | Nº: 12\n\n♏ ESCORPIO: Descubres la verdadera cara de un compañero de trabajo que fingía ser tu aliado. Usa esa información de forma estratégica. Una entrada de dinero extra por comisiones o ventas te dará un respiro absoluto.\n🍀 Color: Negro Obsidiana | Nº: 77\n\n💫 DECRETO DE AGUA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n🔁 Mándaselo a alguien de Piscis, Cáncer, Escorpio que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+              "channelId": "6b03aea38541f09ecb6f56d6",
+              "channelService": "tiktok",
+              "dueAt": "2026-12-30T19:03:12.018Z",
+              "sentAt": null,
+              "schedulingType": "automatic",
+              "shareMode": "shareNow",
+              "sharedNow": true,
+              "isCustomScheduled": false,
+              "createdAt": "2026-12-30T19:03:11.961Z",
+              "updatedAt": "2026-12-30T19:03:11.982Z",
+              "tags": [],
+              "assets": [
+                {
+                  "__typename": "VideoAsset",
+                  "id": null,
+                  "type": "video",
+                  "mimeType": "video/mp4",
+                  "source": "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b03a94740458756addc5885/6b03aea38541f09ecb6f56d6/6b35556f1ce30ac4b70fe7f4_video.mp4",
+                  "thumbnail": "https://images.buffer.com/thumbnail/DvpSj8dcRTLap1Bwdkyh33VVwYhiQ_zKaLX1TkGY8UU?url=https%3A%2F%2Ffirebasestorage.googleapis.com%2Fv0%2Fb%2Finmueblex-3e5e3.firebasestorage.app%2Fo%2Forganizations%252Fhoroscopo%252Freel_agua_1798657368224.mp4%3Falt%3Dmedia",
+                  "video": {
+                    "durationMs": 70401,
+                    "containerFormat": null,
+                    "videoCodec": "h264",
+                    "frameRate": null,
+                    "title": "Untitled Video",
+                    "thumbnailOffset": null
+                  }
+                }
+              ],
+              "error": null,
+              "metadata": {
+                "__typename": "TiktokPostMetadata",
+                "type": "post",
+                "annotations": [
+                  {
+                    "type": "mention",
+                    "content": "@mizodiacohoy",
+                    "indices": [
+                      1073,
+                      1086
+                    ],
+                    "text": "@mizodiacohoy",
+                    "url": "https://www.tiktok.com/@mizodiacohoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#SignosDeAgua",
+                    "indices": [
+                      1127,
+                      1140
+                    ],
+                    "text": "#SignosDeAgua",
+                    "url": "https://www.tiktok.com/tag/SignosDeAgua"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Piscis",
+                    "indices": [
+                      1141,
+                      1148
+                    ],
+                    "text": "#Piscis",
+                    "url": "https://www.tiktok.com/tag/Piscis"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Cancer",
+                    "indices": [
+                      1149,
+                      1156
+                    ],
+                    "text": "#Cancer",
+                    "url": "https://www.tiktok.com/tag/Cancer"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Escorpio",
+                    "indices": [
+                      1157,
+                      1166
+                    ],
+                    "text": "#Escorpio",
+                    "url": "https://www.tiktok.com/tag/Escorpio"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#MiZodiacoHoy",
+                    "indices": [
+                      1167,
+                      1180
+                    ],
+                    "text": "#MiZodiacoHoy",
+                    "url": "https://www.tiktok.com/tag/MiZodiacoHoy"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#HoroscopoDiario",
+                    "indices": [
+                      1181,
+                      1197
+                    ],
+                    "text": "#HoroscopoDiario",
+                    "url": "https://www.tiktok.com/tag/HoroscopoDiario"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Astrologia",
+                    "indices": [
+                      1198,
+                      1209
+                    ],
+                    "text": "#Astrologia",
+                    "url": "https://www.tiktok.com/tag/Astrologia"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#Zodiaco",
+                    "indices": [
+                      1210,
+                      1218
+                    ],
+                    "text": "#Zodiaco",
+                    "url": "https://www.tiktok.com/tag/Zodiaco"
+                  },
+                  {
+                    "type": "hashtag",
+                    "content": "#ReelsZodiaco",
+                    "indices": [
+                      1219,
+                      1232
+                    ],
+                    "text": "#ReelsZodiaco",
+                    "url": "https://www.tiktok.com/tag/ReelsZodiaco"
+                  }
+                ],
+                "title": null,
+                "isAiGenerated": false,
+                "isBrandOrganic": false,
+                "isBrandedContent": false
+              }
+            }
+          }
+        ]
+      }
+    ]
   }
 }
