@@ -167,3 +167,8 @@
 | 24/12/2026 | 02:51 a.m. | 12:00 (FUEGO_DEL_MEDIODIA — Noticia Principal) | Lalo Mora | Video Reel 9:16 | 🕒 Programado (12:00 CST) | 🕒 Programado (12:00 CST) | 🕒 Programado (12:00 CST) |
 | 24/12/2026 | 02:55 a.m. | 14:00 (SOBREMESA_DE_FAMOSOS — Evolución Musical) | Yandel | Video Reel 9:16 | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) |
 | 24/12/2026 | 02:56 a.m. | 18:00 (HORA_PICO_VIRAL — Abuso de confianza y reacción) | Erik Rubín | Video Reel 9:16 | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) |
+| 30/12/2026 | 12:57 p.m. | 14:00 (SOBREMESA_DE_FAMOSOS — Récord histórico de asistencia) | Malcriada | Video Reel 9:16 | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) |
+| 30/12/2026 | 12:58 p.m. | 16:00 (POLEMICA_DE_LA_TARDE — Récord histórico de ventas globales) | Estadio GNP Seguros (antes Foro Sol) | Video Reel 9:16 | 🕒 Programado (16:00 CST) | 🕒 Programado (16:00 CST) | 🕒 Programado (16:00 CST) |
+| 30/12/2026 | 01:02 p.m. | 18:00 (HORA_PICO_VIRAL — Giro de carrera a TV) | Gusgri | Video Reel 9:16 | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) |
+| 30/12/2026 | 01:08 p.m. | 20:00 (ALFOMBRA_ROJA_Y_GLAMOUR — Emergencia médica en Monterrey) | Lupillo Rivera | Video Reel 9:16 | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) |
+| 30/12/2026 | 01:09 p.m. | 22:00 (CIERRE_CANDENTE_NOCTURNO — Lleno total en destinos VIP) | Destinos Turísticos de México | Video Reel 9:16 | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) |
