@@ -49,6 +49,13 @@ jobs:
           if git diff --staged --quiet; then
             echo "Sin cambios en el catálogo de Cami."
           else
-            git commit -m "chore(cami): actualizar catálogo y rotación de Cami Ferrari [skip ci]"
-            git push origin main
+            git commit -m "chore(cami): actualizar catálogo y rotación de Cami Ferrari [skip ci]" || true
+            for i in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main && git push origin main && break || {
+                echo "Reintento de sincronización git $i..."
+                git rebase --abort || true
+                sleep 5
+              }
+            done
           fi
