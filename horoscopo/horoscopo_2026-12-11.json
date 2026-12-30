@@ -1,0 +1,160 @@
+{
+  "brand": "Mi Zodiaco Hoy",
+  "handle": "@mizodiacohoy",
+  "dateInfo": {
+    "fullDateText": "Viernes, 11 de Diciembre de 2026",
+    "shortDateText": "Viernes 11 de Diciembre",
+    "diaSem": "Viernes",
+    "diaNum": 11,
+    "mesNom": "Diciembre",
+    "anio": 2026
+  },
+  "astralContent": {
+    "dateTitle": "Viernes 11 de Diciembre",
+    "hook": "La energía de este viernes 11 de diciembre trae revelaciones que no podrás ignorar. Escucha bien lo que el universo tiene preparado para tu signo.",
+    "signs": [
+      {
+        "monthNumber": 1,
+        "sign": "Capricornio",
+        "symbol": "♑",
+        "dates": "22 Dic - 19 Ene",
+        "element": "Tierra",
+        "prediction": "Un contrato laboral que dabas por perdido se reactiva con mejores condiciones económicas. En el amor, una conversación nocturna aclara dudas del pasado.",
+        "luckyColor": "Verde esmeralda",
+        "luckyNumber": 42,
+        "shortAdvice": "Firma con confianza y avanza."
+      },
+      {
+        "monthNumber": 2,
+        "sign": "Acuario",
+        "symbol": "♒",
+        "dates": "20 Ene - 18 Feb",
+        "element": "Aire",
+        "prediction": "Alguien de tu círculo cercano te confiesa sentimientos ocultos que cambiarán tus planes de fin de semana. Dinero inesperado llega mediante una venta digital.",
+        "luckyColor": "Azul eléctrico",
+        "luckyNumber": 17,
+        "shortAdvice": "No cierres las puertas al amor."
+      },
+      {
+        "monthNumber": 3,
+        "sign": "Piscis",
+        "symbol": "♓",
+        "dates": "19 Feb - 20 Mar",
+        "element": "Agua",
+        "prediction": "Una señal numérica repetitiva en tu teléfono te guía directo hacia una oportunidad de inversión que debes aceptar sin dudar. Cuidado con excesos emocionales.",
+        "luckyColor": "Violeta profundo",
+        "luckyNumber": 88,
+        "shortAdvice": "Confía en tu intuición hoy."
+      },
+      {
+        "monthNumber": 4,
+        "sign": "Aries",
+        "symbol": "♈",
+        "dates": "21 Mar - 19 Abr",
+        "element": "Fuego",
+        "prediction": "Un desacuerdo con una autoridad se resuelve a tu favor gracias a un documento que encuentras por casualidad. Prepárate para un gasto impositivo.",
+        "luckyColor": "Rojo carmesí",
+        "luckyNumber": 9,
+        "shortAdvice": "Mantén la calma y triunfarás."
+      },
+      {
+        "monthNumber": 5,
+        "sign": "Tauro",
+        "symbol": "♉",
+        "dates": "20 Abr - 20 May",
+        "element": "Tierra",
+        "prediction": "Tu atractivo personal se dispara y atraes miradas indiscretas en un lugar público. Una propuesta comercial frena una mala racha financiera que te agobiaba.",
+        "luckyColor": "Marrón bronce",
+        "luckyNumber": 33,
+        "shortAdvice": "Disfruta el momento sin sobrepensar."
+      },
+      {
+        "monthNumber": 6,
+        "sign": "Géminis",
+        "symbol": "♊",
+        "dates": "21 May - 20 Jun",
+        "element": "Aire",
+        "prediction": "Un mensaje de texto a medianoche remueve emociones que creías superadas. En el trabajo, un error de un colega pone a prueba tu paciencia.",
+        "luckyColor": "Amarillo oro",
+        "luckyNumber": 51,
+        "shortAdvice": "Pon límites claros desde ahora."
+      },
+      {
+        "monthNumber": 7,
+        "sign": "Cáncer",
+        "symbol": "♋",
+        "dates": "21 Jun - 22 Jul",
+        "element": "Agua",
+        "prediction": "La salud de un familiar mejora notablemente trayendo paz a tu hogar. Recibes una suma de dinero atrasada que alivia tus cuentas bancarias.",
+        "luckyColor": "Blanco perla",
+        "luckyNumber": 12,
+        "shortAdvice": "Agradece y celebra este respiro."
+      },
+      {
+        "monthNumber": 8,
+        "sign": "Leo",
+        "symbol": "♌",
+        "dates": "23 Jul - 22 Ago",
+        "element": "Fuego",
+        "prediction": "Tu creatividad brilla en un proyecto express que capta la atención de personas influyentes. En el amor, la pasión se enciende con una sorpresa inesperada.",
+        "luckyColor": "Dorado brillante",
+        "luckyNumber": 77,
+        "shortAdvice": "Brilla con toda tu fuerza."
+      },
+      {
+        "monthNumber": 9,
+        "sign": "Virgo",
+        "symbol": "♍",
+        "dates": "23 Ago - 22 Sep",
+        "element": "Tierra",
+        "prediction": "Un cambio repentino en tu agenda diaria te lleva a conocer a alguien clave para tu futuro profesional. Evita prestar dinero a amistades cercanas hoy.",
+        "luckyColor": "Gris plata",
+        "luckyNumber": 24,
+        "shortAdvice": "Ordena tus prioridades sin culpa."
+      },
+      {
+        "monthNumber": 10,
+        "sign": "Libra",
+        "symbol": "♎",
+        "dates": "23 Sep - 22 Oct",
+        "element": "Aire",
+        "prediction": "Decides cortar una relación tóxica que drenaba tu energía y el universo te recompensa con una propuesta romántica sincera y directa.",
+        "luckyColor": "Rosa pastel",
+        "luckyNumber": 65,
+        "shortAdvice": "Elige tu propia paz mental."
+      },
+      {
+        "monthNumber": 11,
+        "sign": "Escorpio",
+        "symbol": "♏",
+        "dates": "23 Oct - 21 Nov",
+        "element": "Agua",
+        "prediction": "Un secreto sale a la luz y te da ventaja en una negociación económica importante. Tu magnetismo atrae a una persona del signo Tauro o Cáncer.",
+        "luckyColor": "Negro obsidiana",
+        "luckyNumber": 3,
+        "shortAdvice": "Usa la información con sabiduría."
+      },
+      {
+        "monthNumber": 12,
+        "sign": "Sagitario",
+        "symbol": "♐",
+        "dates": "22 Nov - 21 Dic",
+        "element": "Fuego",
+        "prediction": "Se materializa ese viaje o trámite internacional que llevabas meses esperando. Una entrada económica sorpresa te permite darte un gusto muy deseado.",
+        "luckyColor": "Naranja fuego",
+        "luckyNumber": 99,
+        "shortAdvice": "Prepárate para la gran aventura."
+      }
+    ],
+    "cta": "Comenta 'Hecho está' junto a tu signo, comparte este video con alguien que necesite esta señal y sigue a Mi Zodiaco Hoy."
+  },
+  "narrationText": "La energía de este viernes 11 de diciembre trae revelaciones que no podrás ignorar. Escucha bien lo que el universo tiene preparado para tu signo. Capricornio. Un contrato laboral que dabas por perdido se reactiva con mejores condiciones económicas. En el amor, una conversación nocturna aclara dudas del pasado. Tu color de poder es Verde esmeralda, y tu número cósmico el 42. Acuario. Alguien de tu círculo cercano te confiesa sentimientos ocultos que cambiarán tus planes de fin de semana. Dinero inesperado llega mediante una venta digital. Tu color de poder es Azul eléctrico, y tu número cósmico el 17. Piscis. Una señal numérica repetitiva en tu teléfono te guía directo hacia una oportunidad de inversión que debes aceptar sin dudar. Cuidado con excesos emocionales. Tu color de poder es Violeta profundo, y tu número cósmico el 88. Aries. Un desacuerdo con una autoridad se resuelve a tu favor gracias a un documento que encuentras por casualidad. Prepárate para un gasto impositivo. Tu color de poder es Rojo carmesí, y tu número cósmico el 9. Tauro. Tu atractivo personal se dispara y atraes miradas indiscretas en un lugar público. Una propuesta comercial frena una mala racha financiera que te agobiaba. Tu color de poder es Marrón bronce, y tu número cósmico el 33. Géminis. Un mensaje de texto a medianoche remueve emociones que creías superadas. En el trabajo, un error de un colega pone a prueba tu paciencia. Tu color de poder es Amarillo oro, y tu número cósmico el 51. Cáncer. La salud de un familiar mejora notablemente trayendo paz a tu hogar. Recibes una suma de dinero atrasada que alivia tus cuentas bancarias. Tu color de poder es Blanco perla, y tu número cósmico el 12. Leo. Tu creatividad brilla en un proyecto express que capta la atención de personas influyentes. En el amor, la pasión se enciende con una sorpresa inesperada. Tu color de poder es Dorado brillante, y tu número cósmico el 77. Virgo. Un cambio repentino en tu agenda diaria te lleva a conocer a alguien clave para tu futuro profesional. Evita prestar dinero a amistades cercanas hoy. Tu color de poder es Gris plata, y tu número cósmico el 24. Libra. Decides cortar una relación tóxica que drenaba tu energía y el universo te recompensa con una propuesta romántica sincera y directa. Tu color de poder es Rosa pastel, y tu número cósmico el 65. Escorpio. Un secreto sale a la luz y te da ventaja en una negociación económica importante. Tu magnetismo atrae a una persona del signo Tauro o Cáncer. Tu color de poder es Negro obsidiana, y tu número cósmico el 3. Sagitario. Se materializa ese viaje o trámite internacional que llevabas meses esperando. Una entrada económica sorpresa te permite darte un gusto muy deseado. Tu color de poder es Naranja fuego, y tu número cósmico el 99. Comenta 'Hecho está' junto a tu signo, comparte este video con alguien que necesite esta señal y sigue a Mi Zodiaco Hoy.",
+  "socialCaption": "🔮 PREDICCIÓN CÓSMICA • VIERNES, 11 DE DICIEMBRE DE 2026 ✨\n\nEl cosmos revela las energías que marcarán tu día. Busca tu signo y decreta tu abundancia 👇\n\n♑ CAPRICORNIO: Un contrato laboral que dabas por perdido se reactiva con mejores condiciones económicas.\n🍀 Color: Verde esmeralda | Nº: 42\n\n♒ ACUARIO: Alguien de tu círculo cercano te confiesa sentimientos ocultos que cambiarán tus planes de fin de semana.\n🍀 Color: Azul eléctrico | Nº: 17\n\n♓ PISCIS: Una señal numérica repetitiva en tu teléfono te guía directo hacia una oportunidad de inversión que debes aceptar sin dudar.\n🍀 Color: Violeta profundo | Nº: 88\n\n♈ ARIES: Un desacuerdo con una autoridad se resuelve a tu favor gracias a un documento que encuentras por casualidad.\n🍀 Color: Rojo carmesí | Nº: 9\n\n♉ TAURO: Tu atractivo personal se dispara y atraes miradas indiscretas en un lugar público.\n🍀 Color: Marrón bronce | Nº: 33\n\n♊ GÉMINIS: Un mensaje de texto a medianoche remueve emociones que creías superadas.\n🍀 Color: Amarillo oro | Nº: 51\n\n♋ CÁNCER: La salud de un familiar mejora notablemente trayendo paz a tu hogar.\n🍀 Color: Blanco perla | Nº: 12\n\n♌ LEO: Tu creatividad brilla en un proyecto express que capta la atención de personas influyentes.\n🍀 Color: Dorado brillante | Nº: 77\n\n♍ VIRGO: Un cambio repentino en tu agenda diaria te lleva a conocer a alguien clave para tu futuro profesional.\n🍀 Color: Gris plata | Nº: 24\n\n♎ LIBRA: Decides cortar una relación tóxica que drenaba tu energía y el universo te recompensa con una propuesta romántica sincera y directa.\n🍀 Color: Rosa pastel | Nº: 65\n\n♏ ESCORPIO: Un secreto sale a la luz y te da ventaja en una negociación económica importante.\n🍀 Color: Negro obsidiana | Nº: 3\n\n♐ SAGITARIO: Se materializa ese viaje o trámite internacional que llevabas meses esperando.\n🍀 Color: Naranja fuego | Nº: 99\n\n💫 DECRETO DE HOY:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para activar tu energía ✨\n🔁 Compártelo con alguien que necesite escuchar su señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu guía diaria a las 6:00 AM CST.\n\n#MiZodiacoHoy #HoroscopoDiario #Astrologia #SignosDelZodiaco #Horoscopo #Zodiaco #PrediccionDiaria",
+  "elementCaptions": {
+    "Fuego": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Viernes 11 de Diciembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Un desacuerdo con una autoridad se resuelve a tu favor gracias a un documento que encuentras por casualidad. Prepárate para un gasto impositivo.\n🍀 Color: Rojo carmesí | Nº: 9\n\n♌ LEO: Tu creatividad brilla en un proyecto express que capta la atención de personas influyentes. En el amor, la pasión se enciende con una sorpresa inesperada.\n🍀 Color: Dorado brillante | Nº: 77\n\n♐ SAGITARIO: Se materializa ese viaje o trámite internacional que llevabas meses esperando. Una entrada económica sorpresa te permite darte un gusto muy deseado.\n🍀 Color: Naranja fuego | Nº: 99\n\n💫 DECRETO DE FUEGO:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n🔁 Mándaselo a alguien de Aries, Leo, Sagitario que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Tierra": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Viernes 11 de Diciembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Un contrato laboral que dabas por perdido se reactiva con mejores condiciones económicas. En el amor, una conversación nocturna aclara dudas del pasado.\n🍀 Color: Verde esmeralda | Nº: 42\n\n♉ TAURO: Tu atractivo personal se dispara y atraes miradas indiscretas en un lugar público. Una propuesta comercial frena una mala racha financiera que te agobiaba.\n🍀 Color: Marrón bronce | Nº: 33\n\n♍ VIRGO: Un cambio repentino en tu agenda diaria te lleva a conocer a alguien clave para tu futuro profesional. Evita prestar dinero a amistades cercanas hoy.\n🍀 Color: Gris plata | Nº: 24\n\n💫 DECRETO DE TIERRA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n🔁 Mándaselo a alguien de Capricornio, Tauro, Virgo que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Aire": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Viernes 11 de Diciembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Alguien de tu círculo cercano te confiesa sentimientos ocultos que cambiarán tus planes de fin de semana. Dinero inesperado llega mediante una venta digital.\n🍀 Color: Azul eléctrico | Nº: 17\n\n♊ GÉMINIS: Un mensaje de texto a medianoche remueve emociones que creías superadas. En el trabajo, un error de un colega pone a prueba tu paciencia.\n🍀 Color: Amarillo oro | Nº: 51\n\n♎ LIBRA: Decides cortar una relación tóxica que drenaba tu energía y el universo te recompensa con una propuesta romántica sincera y directa.\n🍀 Color: Rosa pastel | Nº: 65\n\n💫 DECRETO DE AIRE:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n🔁 Mándaselo a alguien de Acuario, Géminis, Libra que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Agua": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Viernes 11 de Diciembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: Una señal numérica repetitiva en tu teléfono te guía directo hacia una oportunidad de inversión que debes aceptar sin dudar. Cuidado con excesos emocionales.\n🍀 Color: Violeta profundo | Nº: 88\n\n♋ CÁNCER: La salud de un familiar mejora notablemente trayendo paz a tu hogar. Recibes una suma de dinero atrasada que alivia tus cuentas bancarias.\n🍀 Color: Blanco perla | Nº: 12\n\n♏ ESCORPIO: Un secreto sale a la luz y te da ventaja en una negociación económica importante. Tu magnetismo atrae a una persona del signo Tauro o Cáncer.\n🍀 Color: Negro obsidiana | Nº: 3\n\n💫 DECRETO DE AGUA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n🔁 Mándaselo a alguien de Piscis, Cáncer, Escorpio que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco"
+  },
+  "generatedAt": "2026-12-11T00:42:03.992Z"
+}

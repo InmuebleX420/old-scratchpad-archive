@@ -1,0 +1,160 @@
+{
+  "brand": "Mi Zodiaco Hoy",
+  "handle": "@mizodiacohoy",
+  "dateInfo": {
+    "fullDateText": "Miércoles, 16 de Diciembre de 2026",
+    "shortDateText": "Miércoles 16 de Diciembre",
+    "diaSem": "Miércoles",
+    "diaNum": 16,
+    "mesNom": "Diciembre",
+    "anio": 2026
+  },
+  "astralContent": {
+    "dateTitle": "Miércoles 16 de Diciembre",
+    "hook": "La energía de este Miércoles 16 de Diciembre abre una puerta que llevas meses esperando cruzar, pero hay una envidia muy cerca que debes bloquear hoy mismo.",
+    "signs": [
+      {
+        "monthNumber": 1,
+        "sign": "Capricornio",
+        "symbol": "♑",
+        "dates": "22 Dic - 19 Ene",
+        "element": "Tierra",
+        "prediction": "Una puerta financiera se abre de forma inesperada gracias a un contacto del pasado. Alerta roja con un compañero de trabajo que finge apoyarte pero sabotea tus avances económicos. Cuidado a quién le cuentas tus metas.",
+        "luckyColor": "Verde esmeralda",
+        "luckyNumber": 48,
+        "shortAdvice": "Guarda silencio sobre tus próximos proyectos."
+      },
+      {
+        "monthNumber": 2,
+        "sign": "Acuario",
+        "symbol": "♒",
+        "dates": "20 Ene - 18 Feb",
+        "element": "Aire",
+        "prediction": "Tu vibración atrae una propuesta de colaboración internacional muy lucrativa. No obstante, alguien de tu círculo cercano intentará minimizar tu éxito por pura envidia. Alínea tu energía con la abundancia y rechaza opiniones ajenas.",
+        "luckyColor": "Azul eléctrico",
+        "luckyNumber": 19,
+        "shortAdvice": "Confía únicamente en tu propia intuición."
+      },
+      {
+        "monthNumber": 3,
+        "sign": "Piscis",
+        "symbol": "♓",
+        "dates": "19 Feb - 20 Mar",
+        "element": "Agua",
+        "prediction": "Un ciclo de bloqueos emocionales se rompe hoy, permitiéndote ver con claridad quién merece estar en tu vida amorosa. Se activa una prosperidad económica que creías perdida. Pon límites estrictos contra chismes laborales.",
+        "luckyColor": "Coral",
+        "luckyNumber": 72,
+        "shortAdvice": "Corta lazos con la energía tóxica."
+      },
+      {
+        "monthNumber": 4,
+        "sign": "Aries",
+        "symbol": "♈",
+        "dates": "21 Mar - 19 Abr",
+        "element": "Fuego",
+        "prediction": "Un pago atrasado o la firma de un contrato clave se concreta sorpresivamente este día. Alguien intentará copiar tus estrategias comerciales por envidia descarada. Avanza con paso firme y sella tus documentos importantes.",
+        "luckyColor": "Rojo carmesí",
+        "luckyNumber": 84,
+        "shortAdvice": "Protege tus ideas con discreción absoluta."
+      },
+      {
+        "monthNumber": 5,
+        "sign": "Tauro",
+        "symbol": "♉",
+        "dates": "20 Abr - 20 May",
+        "element": "Tierra",
+        "prediction": "Se destraba un trámite legal o bancario que te quitaba el sueño. En el amor, una conversación pendiente disipa dudas absurdas. Alerta con falsas amistades que se acercan solo para husmear en tu estabilidad material.",
+        "luckyColor": "Marrón chocolate",
+        "luckyNumber": 31,
+        "shortAdvice": "No compartas tus logros financieros hoy."
+      },
+      {
+        "monthNumber": 6,
+        "sign": "Géminis",
+        "symbol": "♊",
+        "dates": "21 May - 20 Jun",
+        "element": "Aire",
+        "prediction": "Una llamada inesperada te trae la noticia de un ascenso o una oportunidad de negocio independiente. Las miradas envidiosas están sobre ti; usa un amuleto protector en tu bolsillo izquierdo. Tu palabra tiene poder absoluto hoy.",
+        "luckyColor": "Amarillo oro",
+        "luckyNumber": 56,
+        "shortAdvice": "Di que no sin sentir culpa."
+      },
+      {
+        "monthNumber": 7,
+        "sign": "Cáncer",
+        "symbol": "♋",
+        "dates": "21 Jun - 22 Jul",
+        "element": "Agua",
+        "prediction": "La puerta hacia la sanación familiar y la estabilidad económica se abre de par en par. Alguien en tu entorno laboral siente celos enfermizos de tu carisma. Limpia tu espacio con incienso y bloquea energías oscuras.",
+        "luckyColor": "Blanco perla",
+        "luckyNumber": 12,
+        "shortAdvice": "Prioriza tu paz mental ante todo."
+      },
+      {
+        "monthNumber": 8,
+        "sign": "Leo",
+        "symbol": "♌",
+        "dates": "23 Jul - 22 Ago",
+        "element": "Fuego",
+        "prediction": "Recibes una señal contundente sobre una inversión que dará frutos muy pronto. No permitas que los comentarios malintencionados de un falso amigo apaguen tu brillo natural. Estás en tu mejor momento para manifestar dinero.",
+        "luckyColor": "Dorado",
+        "luckyNumber": 93,
+        "shortAdvice": "Haz valer tu autoridad sin vacilar."
+      },
+      {
+        "monthNumber": 9,
+        "sign": "Virgo",
+        "symbol": "♍",
+        "dates": "23 Ago - 22 Sep",
+        "element": "Tierra",
+        "prediction": "Un proyecto laboral que parecía estancado toma un giro hiperactivo y muy rentable. Detectarás a alguien que te sonríe en la cara pero conspira a tus espaldas. Aléjate de esa persona antes de que afecte tu reputación.",
+        "luckyColor": "Gris plata",
+        "luckyNumber": 65,
+        "shortAdvice": "Observa en silencio y toma distancia."
+      },
+      {
+        "monthNumber": 10,
+        "sign": "Libra",
+        "symbol": "♎",
+        "dates": "23 Sep - 22 Oct",
+        "element": "Aire",
+        "prediction": "Se abre una oportunidad dorada para resolver un conflicto amoroso de larga data o iniciar un romance apasionado. Alerta contra la envidia económica de un familiar cercano. Sella tu cartera y mantén tus cuentas en secreto.",
+        "luckyColor": "Rosa pastel",
+        "luckyNumber": 24,
+        "shortAdvice": "Mantén los detalles de tu dinero privados."
+      },
+      {
+        "monthNumber": 11,
+        "sign": "Escorpio",
+        "symbol": "♏",
+        "dates": "23 Oct - 21 Nov",
+        "element": "Agua",
+        "prediction": "Tu sexto sentido te revelará hoy quién está filtrando información sobre tus finanzas. Una entrada de dinero imprevista llega para salvar una emergencia. La alineación cósmica te vuelve magnético para el éxito.",
+        "luckyColor": "Negro obsidiana",
+        "luckyNumber": 77,
+        "shortAdvice": "Corta de raíz las relaciones parásitas."
+      },
+      {
+        "monthNumber": 12,
+        "sign": "Sagitario",
+        "symbol": "♐",
+        "dates": "22 Nov - 21 Dic",
+        "element": "Fuego",
+        "prediction": "Una propuesta de viaje o mudanza se concreta de la noche a la mañana, trayendo prosperidad. Cuidado con caer en provocaciones de envidiosos en redes sociales o en tu trabajo. Tu buena estrella está blindada contra la maldad.",
+        "luckyColor": "Morado amatista",
+        "luckyNumber": 88,
+        "shortAdvice": "Enfócate solo en tu propia expansión."
+      }
+    ],
+    "cta": "Comenta 'Hecho está' con tu signo, comparte este video con alguien que necesite esta señal y sigue a Mi Zodiaco Hoy."
+  },
+  "narrationText": "La energía de este Miércoles 16 de Diciembre abre una puerta que llevas meses esperando cruzar, pero hay una envidia muy cerca que debes bloquear hoy mismo. Capricornio. Una puerta financiera se abre de forma inesperada gracias a un contacto del pasado. Alerta roja con un compañero de trabajo que finge apoyarte pero sabotea tus avances económicos. Cuidado a quién le cuentas tus metas. Tu color de poder es Verde esmeralda, y tu número cósmico el 48. Acuario. Tu vibración atrae una propuesta de colaboración internacional muy lucrativa. No obstante, alguien de tu círculo cercano intentará minimizar tu éxito por pura envidia. Alínea tu energía con la abundancia y rechaza opiniones ajenas. Tu color de poder es Azul eléctrico, y tu número cósmico el 19. Piscis. Un ciclo de bloqueos emocionales se rompe hoy, permitiéndote ver con claridad quién merece estar en tu vida amorosa. Se activa una prosperidad económica que creías perdida. Pon límites estrictos contra chismes laborales. Tu color de poder es Coral, y tu número cósmico el 72. Aries. Un pago atrasado o la firma de un contrato clave se concreta sorpresivamente este día. Alguien intentará copiar tus estrategias comerciales por envidia descarada. Avanza con paso firme y sella tus documentos importantes. Tu color de poder es Rojo carmesí, y tu número cósmico el 84. Tauro. Se destraba un trámite legal o bancario que te quitaba el sueño. En el amor, una conversación pendiente disipa dudas absurdas. Alerta con falsas amistades que se acercan solo para husmear en tu estabilidad material. Tu color de poder es Marrón chocolate, y tu número cósmico el 31. Géminis. Una llamada inesperada te trae la noticia de un ascenso o una oportunidad de negocio independiente. Las miradas envidiosas están sobre ti; usa un amuleto protector en tu bolsillo izquierdo. Tu palabra tiene poder absoluto hoy. Tu color de poder es Amarillo oro, y tu número cósmico el 56. Cáncer. La puerta hacia la sanación familiar y la estabilidad económica se abre de par en par. Alguien en tu entorno laboral siente celos enfermizos de tu carisma. Limpia tu espacio con incienso y bloquea energías oscuras. Tu color de poder es Blanco perla, y tu número cósmico el 12. Leo. Recibes una señal contundente sobre una inversión que dará frutos muy pronto. No permitas que los comentarios malintencionados de un falso amigo apaguen tu brillo natural. Estás en tu mejor momento para manifestar dinero. Tu color de poder es Dorado, y tu número cósmico el 93. Virgo. Un proyecto laboral que parecía estancado toma un giro hiperactivo y muy rentable. Detectarás a alguien que te sonríe en la cara pero conspira a tus espaldas. Aléjate de esa persona antes de que afecte tu reputación. Tu color de poder es Gris plata, y tu número cósmico el 65. Libra. Se abre una oportunidad dorada para resolver un conflicto amoroso de larga data o iniciar un romance apasionado. Alerta contra la envidia económica de un familiar cercano. Sella tu cartera y mantén tus cuentas en secreto. Tu color de poder es Rosa pastel, y tu número cósmico el 24. Escorpio. Tu sexto sentido te revelará hoy quién está filtrando información sobre tus finanzas. Una entrada de dinero imprevista llega para salvar una emergencia. La alineación cósmica te vuelve magnético para el éxito. Tu color de poder es Negro obsidiana, y tu número cósmico el 77. Sagitario. Una propuesta de viaje o mudanza se concreta de la noche a la mañana, trayendo prosperidad. Cuidado con caer en provocaciones de envidiosos en redes sociales o en tu trabajo. Tu buena estrella está blindada contra la maldad. Tu color de poder es Morado amatista, y tu número cósmico el 88. Comenta 'Hecho está' con tu signo, comparte este video con alguien que necesite esta señal y sigue a Mi Zodiaco Hoy.",
+  "socialCaption": "🔮 PREDICCIÓN CÓSMICA • MIÉRCOLES, 16 DE DICIEMBRE DE 2026 ✨\n\nEl cosmos revela las energías que marcarán tu día. Busca tu signo y decreta tu abundancia 👇\n\n♑ CAPRICORNIO: Una puerta financiera se abre de forma inesperada gracias a un contacto del pasado.\n🍀 Color: Verde esmeralda | Nº: 48\n\n♒ ACUARIO: Tu vibración atrae una propuesta de colaboración internacional muy lucrativa.\n🍀 Color: Azul eléctrico | Nº: 19\n\n♓ PISCIS: Un ciclo de bloqueos emocionales se rompe hoy, permitiéndote ver con claridad quién merece estar en tu vida amorosa.\n🍀 Color: Coral | Nº: 72\n\n♈ ARIES: Un pago atrasado o la firma de un contrato clave se concreta sorpresivamente este día.\n🍀 Color: Rojo carmesí | Nº: 84\n\n♉ TAURO: Se destraba un trámite legal o bancario que te quitaba el sueño.\n🍀 Color: Marrón chocolate | Nº: 31\n\n♊ GÉMINIS: Una llamada inesperada te trae la noticia de un ascenso o una oportunidad de negocio independiente.\n🍀 Color: Amarillo oro | Nº: 56\n\n♋ CÁNCER: La puerta hacia la sanación familiar y la estabilidad económica se abre de par en par.\n🍀 Color: Blanco perla | Nº: 12\n\n♌ LEO: Recibes una señal contundente sobre una inversión que dará frutos muy pronto.\n🍀 Color: Dorado | Nº: 93\n\n♍ VIRGO: Un proyecto laboral que parecía estancado toma un giro hiperactivo y muy rentable.\n🍀 Color: Gris plata | Nº: 65\n\n♎ LIBRA: Se abre una oportunidad dorada para resolver un conflicto amoroso de larga data o iniciar un romance apasionado.\n🍀 Color: Rosa pastel | Nº: 24\n\n♏ ESCORPIO: Tu sexto sentido te revelará hoy quién está filtrando información sobre tus finanzas.\n🍀 Color: Negro obsidiana | Nº: 77\n\n♐ SAGITARIO: Una propuesta de viaje o mudanza se concreta de la noche a la mañana, trayendo prosperidad.\n🍀 Color: Morado amatista | Nº: 88\n\n💫 DECRETO DE HOY:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para activar tu energía ✨\n🔁 Compártelo con alguien que necesite escuchar su señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu guía diaria a las 6:00 AM CST.\n\n#MiZodiacoHoy #HoroscopoDiario #Astrologia #SignosDelZodiaco #Horoscopo #Zodiaco #PrediccionDiaria",
+  "elementCaptions": {
+    "Fuego": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Miércoles 16 de Diciembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Un pago atrasado o la firma de un contrato clave se concreta sorpresivamente este día. Alguien intentará copiar tus estrategias comerciales por envidia descarada. Avanza con paso firme y sella tus documentos importantes.\n🍀 Color: Rojo carmesí | Nº: 84\n\n♌ LEO: Recibes una señal contundente sobre una inversión que dará frutos muy pronto. No permitas que los comentarios malintencionados de un falso amigo apaguen tu brillo natural. Estás en tu mejor momento para manifestar dinero.\n🍀 Color: Dorado | Nº: 93\n\n♐ SAGITARIO: Una propuesta de viaje o mudanza se concreta de la noche a la mañana, trayendo prosperidad. Cuidado con caer en provocaciones de envidiosos en redes sociales o en tu trabajo. Tu buena estrella está blindada contra la maldad.\n🍀 Color: Morado amatista | Nº: 88\n\n💫 DECRETO DE FUEGO:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n🔁 Mándaselo a alguien de Aries, Leo, Sagitario que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Tierra": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Miércoles 16 de Diciembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Una puerta financiera se abre de forma inesperada gracias a un contacto del pasado. Alerta roja con un compañero de trabajo que finge apoyarte pero sabotea tus avances económicos. Cuidado a quién le cuentas tus metas.\n🍀 Color: Verde esmeralda | Nº: 48\n\n♉ TAURO: Se destraba un trámite legal o bancario que te quitaba el sueño. En el amor, una conversación pendiente disipa dudas absurdas. Alerta con falsas amistades que se acercan solo para husmear en tu estabilidad material.\n🍀 Color: Marrón chocolate | Nº: 31\n\n♍ VIRGO: Un proyecto laboral que parecía estancado toma un giro hiperactivo y muy rentable. Detectarás a alguien que te sonríe en la cara pero conspira a tus espaldas. Aléjate de esa persona antes de que afecte tu reputación.\n🍀 Color: Gris plata | Nº: 65\n\n💫 DECRETO DE TIERRA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n🔁 Mándaselo a alguien de Capricornio, Tauro, Virgo que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Aire": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Miércoles 16 de Diciembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Tu vibración atrae una propuesta de colaboración internacional muy lucrativa. No obstante, alguien de tu círculo cercano intentará minimizar tu éxito por pura envidia. Alínea tu energía con la abundancia y rechaza opiniones ajenas.\n🍀 Color: Azul eléctrico | Nº: 19\n\n♊ GÉMINIS: Una llamada inesperada te trae la noticia de un ascenso o una oportunidad de negocio independiente. Las miradas envidiosas están sobre ti; usa un amuleto protector en tu bolsillo izquierdo. Tu palabra tiene poder absoluto hoy.\n🍀 Color: Amarillo oro | Nº: 56\n\n♎ LIBRA: Se abre una oportunidad dorada para resolver un conflicto amoroso de larga data o iniciar un romance apasionado. Alerta contra la envidia económica de un familiar cercano. Sella tu cartera y mantén tus cuentas en secreto.\n🍀 Color: Rosa pastel | Nº: 24\n\n💫 DECRETO DE AIRE:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n🔁 Mándaselo a alguien de Acuario, Géminis, Libra que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Agua": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Miércoles 16 de Diciembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: Un ciclo de bloqueos emocionales se rompe hoy, permitiéndote ver con claridad quién merece estar en tu vida amorosa. Se activa una prosperidad económica que creías perdida. Pon límites estrictos contra chismes laborales.\n🍀 Color: Coral | Nº: 72\n\n♋ CÁNCER: La puerta hacia la sanación familiar y la estabilidad económica se abre de par en par. Alguien en tu entorno laboral siente celos enfermizos de tu carisma. Limpia tu espacio con incienso y bloquea energías oscuras.\n🍀 Color: Blanco perla | Nº: 12\n\n♏ ESCORPIO: Tu sexto sentido te revelará hoy quién está filtrando información sobre tus finanzas. Una entrada de dinero imprevista llega para salvar una emergencia. La alineación cósmica te vuelve magnético para el éxito.\n🍀 Color: Negro obsidiana | Nº: 77\n\n💫 DECRETO DE AGUA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n🔁 Mándaselo a alguien de Piscis, Cáncer, Escorpio que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco"
+  },
+  "generatedAt": "2026-12-16T00:32:08.027Z"
+}

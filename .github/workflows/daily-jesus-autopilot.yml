@@ -1,0 +1,59 @@
+name: Daily Jesus Autopilot (100% Cloud - IG/FB)
+
+on:
+  schedule:
+    # 06:10 AM CST -> 12:10 UTC
+    - cron: '10 12 * * *'
+    # 05:10 PM CST -> 23:10 UTC
+    - cron: '10 23 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: daily-jesus-cloud-autopilot
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 Clonar Repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 📦 Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: 🎥 Instalar FFmpeg y Fuentes Tipográficas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+
+      - name: 📥 Instalar Dependencias
+        run: npm install --omit=optional
+
+      - name: ✝️ Programar Lote Diario (Daily Jesus IG & FB)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_TOKEN_DAILY_JESUS: ${{ secrets.BUFFER_TOKEN_DAILY_JESUS }}
+        run: node daily-jesus/schedule-cloud-batch.js 3
+
+      - name: 💾 Persistir Catálogo y Tabla Editorial
+        run: |
+          git config --global user.name "Daily Jesus Cloud Bot"
+          git config --global user.email "bot@dailyjesus.org"
+          git add daily-jesus/catalogo_oficios.json daily-jesus/TABLA_CONTROL_EDITORIAL.md || true
+          if git diff --staged --quiet; then
+            echo "Sin cambios pendientes en catálogo."
+          else
+            git commit -m "chore(daily-jesus): actualizar catálogo y programación [skip ci]"
+            git pull --rebase origin main || true
+            git push origin main
+          fi

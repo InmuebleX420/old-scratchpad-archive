@@ -1,0 +1,1612 @@
+{
+  "updatedAt": "2026-11-28T19:20:30.537Z",
+  "count": 17,
+  "places": [
+    {
+      "id": "acueducto-los-arcos",
+      "name": "Acueducto de Querétaro (Los Arcos)",
+      "zone": "Calzada de los Arcos, Querétaro",
+      "slots": [
+        1,
+        2,
+        7,
+        8,
+        9
+      ],
+      "pillarHint": "Mirador, vialidad icónica, amanecer, atardecer dorado e iluminación nocturna de los 74 arcos",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Acueducto de Querétaro 2.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Acueducto_de_Quer%C3%A9taro_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Acueducto_de_Quer%C3%A9taro_2.JPG/1280px-Acueducto_de_Quer%C3%A9taro_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2711,
+          "height": 1815,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Acueducto Querétaro, México.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Acueducto_Quer%C3%A9taro%2C_M%C3%A9xico.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Acueducto_Quer%C3%A9taro%2C_M%C3%A9xico.JPG/1280px-Acueducto_Quer%C3%A9taro%2C_M%C3%A9xico.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4320,
+          "height": 3240,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Ciudad de Querétaro, Acueducto de noche.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ciudad_de_Quer%C3%A9taro%2C_Acueducto_de_noche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ciudad_de_Quer%C3%A9taro%2C_Acueducto_de_noche.jpg/1280px-Ciudad_de_Quer%C3%A9taro%2C_Acueducto_de_noche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4553,
+          "height": 3035,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Acueducto 20170917p1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Acueducto_20170917p1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Acueducto_20170917p1.jpg/1280px-Acueducto_20170917p1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4944,
+          "height": 4008,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Acueducto 20170917p2.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Acueducto_20170917p2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Acueducto_20170917p2.jpg/1280px-Acueducto_20170917p2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5496,
+          "height": 3728,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Acueducto 20170917p3.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Acueducto_20170917p3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Acueducto_20170917p3.jpg/1280px-Acueducto_20170917p3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5666,
+          "height": 3366,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Acueducto de Querétaro en Calzada de los Arcos.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Acueducto_de_Quer%C3%A9taro_en_Calzada_de_los_Arcos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Acueducto_de_Quer%C3%A9taro_en_Calzada_de_los_Arcos.jpg/1280px-Acueducto_de_Quer%C3%A9taro_en_Calzada_de_los_Arcos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4825,
+          "height": 3217,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Acueducto de Querétaro - Santiago de Querétaro, México.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Acueducto_de_Quer%C3%A9taro_-_Santiago_de_Quer%C3%A9taro%2C_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Acueducto_de_Quer%C3%A9taro_-_Santiago_de_Quer%C3%A9taro%2C_M%C3%A9xico.jpg/1280px-Acueducto_de_Quer%C3%A9taro_-_Santiago_de_Quer%C3%A9taro%2C_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4000,
+          "height": 3000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Acueducto Santiago de Querétaro 1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Acueducto_Santiago_de_Quer%C3%A9taro_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Acueducto_Santiago_de_Quer%C3%A9taro_1.jpg/1280px-Acueducto_Santiago_de_Quer%C3%A9taro_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3094,
+          "height": 2972,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Acueducto Santiago de Querétaro 2.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Acueducto_Santiago_de_Quer%C3%A9taro_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Acueducto_Santiago_de_Quer%C3%A9taro_2.jpg/1280px-Acueducto_Santiago_de_Quer%C3%A9taro_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3920,
+          "height": 2652,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plaza-de-armas",
+      "name": "Plaza de Armas",
+      "zone": "Centro Histórico, Querétaro",
+      "slots": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "pillarHint": "Corazón colonial, Fuente del Marqués, casonas, cafés alrededor y vida nocturna en el Centro",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Querétaro Plaza de armas 1.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Quer%C3%A9taro_Plaza_de_armas_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Quer%C3%A9taro_Plaza_de_armas_1.JPG/1280px-Quer%C3%A9taro_Plaza_de_armas_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1536,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Querétaro Plaza de armas 2.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Quer%C3%A9taro_Plaza_de_armas_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Quer%C3%A9taro_Plaza_de_armas_2.JPG/1280px-Quer%C3%A9taro_Plaza_de_armas_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1536,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Querétaro Plaza de armas 3.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Quer%C3%A9taro_Plaza_de_armas_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Quer%C3%A9taro_Plaza_de_armas_3.JPG/1280px-Quer%C3%A9taro_Plaza_de_armas_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1536,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Vista da Plaza de la Independencia (4012714374).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Vista_da_Plaza_de_la_Independencia_%284012714374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Vista_da_Plaza_de_la_Independencia_%284012714374%29.jpg/1280px-Vista_da_Plaza_de_la_Independencia_%284012714374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1536,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "PlazadeArmasQueretaro.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/PlazadeArmasQueretaro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/PlazadeArmasQueretaro.JPG/1280px-PlazadeArmasQueretaro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "LettersPlazaArmas2.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/LettersPlazaArmas2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/LettersPlazaArmas2.JPG/1280px-LettersPlazaArmas2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "LettersPlazaArmas.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/LettersPlazaArmas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/LettersPlazaArmas.JPG/1280px-LettersPlazaArmas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "PlazadeArmas3Quer.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/PlazadeArmas3Quer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/PlazadeArmas3Quer.JPG/1280px-PlazadeArmas3Quer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "FountainPlazaArmas.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/FountainPlazaArmas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/FountainPlazaArmas.JPG/1280px-FountainPlazaArmas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Plaza de Armas y Fuente de los Perritos - panoramio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Plaza_de_Armas_y_Fuente_de_los_Perritos_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Plaza_de_Armas_y_Fuente_de_los_Perritos_-_panoramio.jpg/1280px-Plaza_de_Armas_y_Fuente_de_los_Perritos_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3072,
+          "height": 2304,
+          "license": "CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "jardin-zenea",
+      "name": "Jardín Zenea",
+      "zone": "Centro Histórico, Querétaro",
+      "slots": [
+        1,
+        3,
+        6,
+        8,
+        9
+      ],
+      "pillarHint": "Kiosco tradicional, paseo peatonal, tardes relajadas y noches iluminadas en el Centro",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "KioskJardinZenea.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/KioskJardinZenea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/KioskJardinZenea.JPG/1280px-KioskJardinZenea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Jardin Zenea - panoramio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Jardin_Zenea_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Jardin_Zenea_-_panoramio.jpg/1280px-Jardin_Zenea_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2816,
+          "height": 2112,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Panorámica Jardín Zenea.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Panor%C3%A1mica_Jard%C3%ADn_Zenea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Panor%C3%A1mica_Jard%C3%ADn_Zenea.jpg/1280px-Panor%C3%A1mica_Jard%C3%ADn_Zenea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1334,
+          "height": 750,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Jardín Zenea.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Jard%C3%ADn_Zenea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Jard%C3%ADn_Zenea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 987,
+          "height": 993,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Jardín Zenea del Centro histórico de Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jard%C3%ADn_Zenea_del_Centro_hist%C3%B3rico_de_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Jard%C3%ADn_Zenea_del_Centro_hist%C3%B3rico_de_Quer%C3%A9taro.jpg/1280px-Jard%C3%ADn_Zenea_del_Centro_hist%C3%B3rico_de_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2992,
+          "height": 2000,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "Querétaro panorámica centro, jardín Zenea 2.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Quer%C3%A9taro_panor%C3%A1mica_centro%2C_jard%C3%ADn_Zenea_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Quer%C3%A9taro_panor%C3%A1mica_centro%2C_jard%C3%ADn_Zenea_2.jpg/1280px-Quer%C3%A9taro_panor%C3%A1mica_centro%2C_jard%C3%ADn_Zenea_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1920,
+          "height": 745,
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "Querétaro panorámica centro, jardín Zenea.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Quer%C3%A9taro_panor%C3%A1mica_centro%2C_jard%C3%ADn_Zenea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Quer%C3%A9taro_panor%C3%A1mica_centro%2C_jard%C3%ADn_Zenea.jpg/1280px-Quer%C3%A9taro_panor%C3%A1mica_centro%2C_jard%C3%ADn_Zenea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1920,
+          "height": 745,
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "A Corner of Jardín Zenea on New Year's Eve (2509230849).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/A_Corner_of_Jard%C3%ADn_Zenea_on_New_Year%27s_Eve_%282509230849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/A_Corner_of_Jard%C3%ADn_Zenea_on_New_Year%27s_Eve_%282509230849%29.jpg/1280px-A_Corner_of_Jard%C3%ADn_Zenea_on_New_Year%27s_Eve_%282509230849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2436,
+          "height": 1370,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Jardín Zenea, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jard%C3%ADn_Zenea%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jard%C3%ADn_Zenea%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 768,
+          "height": 1024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Vista en picado del Jardín Zenea, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Vista_en_picado_del_Jard%C3%ADn_Zenea%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Vista_en_picado_del_Jard%C3%ADn_Zenea%2C_Quer%C3%A9taro.jpg/1280px-Vista_en_picado_del_Jard%C3%ADn_Zenea%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3743,
+          "height": 1920,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "templo-santa-rosa-viterbo",
+      "name": "Templo de Santa Rosa de Viterbo",
+      "zone": "Centro Histórico, Querétaro",
+      "slots": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "pillarHint": "Joya barroca queretana, arbotantes únicos y plaza peatonal imperdible",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Santa Rosa del Viterbo, Queretaro.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Santa_Rosa_del_Viterbo%2C_Queretaro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Santa_Rosa_del_Viterbo%2C_Queretaro.JPG/1280px-Santa_Rosa_del_Viterbo%2C_Queretaro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Templo de Santa Rosa de Viterbo, Santiago de Querétaro, Querétaro- Santa Rosa de Viterbo temple (23916814363).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Templo_de_Santa_Rosa_de_Viterbo%2C_Santiago_de_Quer%C3%A9taro%2C_Quer%C3%A9taro-_Santa_Rosa_de_Viterbo_temple_%2823916814363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Templo_de_Santa_Rosa_de_Viterbo%2C_Santiago_de_Quer%C3%A9taro%2C_Quer%C3%A9taro-_Santa_Rosa_de_Viterbo_temple_%2823916814363%29.jpg/1280px-Templo_de_Santa_Rosa_de_Viterbo%2C_Santiago_de_Quer%C3%A9taro%2C_Quer%C3%A9taro-_Santa_Rosa_de_Viterbo_temple_%2823916814363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1535,
+          "height": 1847,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Santa Rosa de Viterbo, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Santa_Rosa_de_Viterbo%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Santa_Rosa_de_Viterbo%2C_Quer%C3%A9taro.jpg/1280px-Santa_Rosa_de_Viterbo%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5472,
+          "height": 3648,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Exterior de la Iglesia de Santa Rosa de Viterbo en Querétaro 03.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_03.jpg/1280px-Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Exterior de la Iglesia de Santa Rosa de Viterbo en Querétaro 02.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_02.jpg/1280px-Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Exterior de la Iglesia de Santa Rosa de Viterbo en Querétaro 01.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_01.jpg/1280px-Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Exterior de la Iglesia de Santa Rosa de Viterbo en Querétaro 05.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_05.jpg/1280px-Exterior_de_la_Iglesia_de_Santa_Rosa_de_Viterbo_en_Quer%C3%A9taro_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Templo de Santa Rosa de Viterbo (Querétaro).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Templo_de_Santa_Rosa_de_Viterbo_%28Quer%C3%A9taro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Templo_de_Santa_Rosa_de_Viterbo_%28Quer%C3%A9taro%29.jpg/1280px-Templo_de_Santa_Rosa_de_Viterbo_%28Quer%C3%A9taro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 8976,
+          "height": 6548,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Templo de Santa Rosa de Viterbo, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Templo_de_Santa_Rosa_de_Viterbo%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Templo_de_Santa_Rosa_de_Viterbo%2C_Quer%C3%A9taro.jpg/1280px-Templo_de_Santa_Rosa_de_Viterbo%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 8205,
+          "height": 6000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Exconvento de Santa Rosa de Viterbo en Santiago de Querétaro 02.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Exconvento_de_Santa_Rosa_de_Viterbo_en_Santiago_de_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Exconvento_de_Santa_Rosa_de_Viterbo_en_Santiago_de_Quer%C3%A9taro_02.jpg/1280px-Exconvento_de_Santa_Rosa_de_Viterbo_en_Santiago_de_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "cerro-de-las-campanas",
+      "name": "Parque Nacional Cerro de las Campanas",
+      "zone": "Cerro de las Campanas, Querétaro",
+      "slots": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "pillarHint": "Parque para caminar al aire libre, historia de Querétaro y vistas panorámicas",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Escaleras En El Cerro De Las Campanas Querétaro (213733097).jpeg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Escaleras_En_El_Cerro_De_Las_Campanas_Quer%C3%A9taro_%28213733097%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Escaleras_En_El_Cerro_De_Las_Campanas_Quer%C3%A9taro_%28213733097%29.jpeg/1280px-Escaleras_En_El_Cerro_De_Las_Campanas_Quer%C3%A9taro_%28213733097%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1574,
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "Fuente en el Cerro de las Campanas en Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Fuente_en_el_Cerro_de_las_Campanas_en_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Fuente_en_el_Cerro_de_las_Campanas_en_Quer%C3%A9taro.jpg/1280px-Fuente_en_el_Cerro_de_las_Campanas_en_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Jardines del Cerro de las Campanas en Querétaro 02.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Jardines_del_Cerro_de_las_Campanas_en_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jardines_del_Cerro_de_las_Campanas_en_Quer%C3%A9taro_02.jpg/1280px-Jardines_del_Cerro_de_las_Campanas_en_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Jardines del Cerro de las Campanas en Querétaro 01.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jardines_del_Cerro_de_las_Campanas_en_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jardines_del_Cerro_de_las_Campanas_en_Quer%C3%A9taro_01.jpg/1280px-Jardines_del_Cerro_de_las_Campanas_en_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Monumento a Benito Juárez, Cerro de las Campanas, Querétaro - Explanada.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Monumento_a_Benito_Ju%C3%A1rez%2C_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_-_Explanada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Monumento_a_Benito_Ju%C3%A1rez%2C_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_-_Explanada.jpg/1280px-Monumento_a_Benito_Ju%C3%A1rez%2C_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_-_Explanada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3600,
+          "height": 2700,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Andadores en Cerro de las Campanas, Querétaro 01.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Andadores_en_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Andadores_en_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_01.jpg/1280px-Andadores_en_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Andadores en Cerro de las Campanas, Querétaro 02.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Andadores_en_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Andadores_en_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_02.jpg/1280px-Andadores_en_Cerro_de_las_Campanas%2C_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Loseta en Cerro de las Campanas en Querétaro 02.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_02.jpg/1280px-Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Loseta en Cerro de las Campanas en Querétaro 01.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_01.jpg/1280px-Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Loseta en Cerro de las Campanas en Querétaro 03.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_03.jpg/1280px-Loseta_en_Cerro_de_las_Campanas_en_Quer%C3%A9taro_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "pena-de-bernal",
+      "name": "Peña de Bernal (Pueblo Mágico)",
+      "zone": "Bernal, Ezequiel Montes, Querétaro",
+      "slots": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pillarHint": "Escapada queretana, tercer monolito más grande del mundo, gorditas de maíz quebrado y vino",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "La Peña de Bernal.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/La_Pe%C3%B1a_de_Bernal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/La_Pe%C3%B1a_de_Bernal.JPG/1280px-La_Pe%C3%B1a_de_Bernal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2487,
+          "height": 1617,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Peña de Bernal (Bernal's Boulder or Bernal Peak by Lizardi Saucedo).png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Pe%C3%B1a_de_Bernal_%28Bernal%27s_Boulder_or_Bernal_Peak_by_Lizardi_Saucedo%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pe%C3%B1a_de_Bernal_%28Bernal%27s_Boulder_or_Bernal_Peak_by_Lizardi_Saucedo%29.png/1280px-Pe%C3%B1a_de_Bernal_%28Bernal%27s_Boulder_or_Bernal_Peak_by_Lizardi_Saucedo%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2848,
+          "height": 4288,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Peña de Bernal (2).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pe%C3%B1a_de_Bernal_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pe%C3%B1a_de_Bernal_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Peña de Bernal (1).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pe%C3%B1a_de_Bernal_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pe%C3%B1a_de_Bernal_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 960,
+          "height": 720,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Peña de Bernal at afternoon.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Pe%C3%B1a_de_Bernal_at_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pe%C3%B1a_de_Bernal_at_afternoon.jpg/1280px-Pe%C3%B1a_de_Bernal_at_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4032,
+          "height": 3024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Peña de Bernal, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg/1280px-Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2268,
+          "height": 4032,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Monolito Peña de Bernal, Bernal, QRO.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Monolito_Pe%C3%B1a_de_Bernal%2C_Bernal%2C_QRO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Monolito_Pe%C3%B1a_de_Bernal%2C_Bernal%2C_QRO.jpg/1280px-Monolito_Pe%C3%B1a_de_Bernal%2C_Bernal%2C_QRO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Vista de Peña de Bernal, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Vista_de_Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Vista_de_Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1280,
+          "height": 1029,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Peña de Bernal Pueblo.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pe%C3%B1a_de_Bernal_Pueblo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pe%C3%B1a_de_Bernal_Pueblo.jpg/1280px-Pe%C3%B1a_de_Bernal_Pueblo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4128,
+          "height": 3096,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Calle con fondo Peña de Bernal, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Calle_con_fondo_Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Calle_con_fondo_Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg/1280px-Calle_con_fondo_Pe%C3%B1a_de_Bernal%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "tequisquiapan",
+      "name": "Tequisquiapan (Pueblo Mágico)",
+      "zone": "Tequisquiapan, Querétaro",
+      "slots": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pillarHint": "Ruta del Arte, Queso y Vino, callejones coloridos, gastronomía y parroquia rosa",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Tequisquiapan, Querétaro (33305899156).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Tequisquiapan%2C_Quer%C3%A9taro_%2833305899156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Tequisquiapan%2C_Quer%C3%A9taro_%2833305899156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1240,
+          "height": 1867,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Tequisquiapan, Querétaro (24461457671).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tequisquiapan%2C_Quer%C3%A9taro_%2824461457671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tequisquiapan%2C_Quer%C3%A9taro_%2824461457671%29.jpg/1280px-Tequisquiapan%2C_Quer%C3%A9taro_%2824461457671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5947,
+          "height": 3637,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Tequisquiapan, Querétaro, México.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tequisquiapan%2C_Quer%C3%A9taro%2C_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Tequisquiapan%2C_Quer%C3%A9taro%2C_M%C3%A9xico.jpg/1280px-Tequisquiapan%2C_Quer%C3%A9taro%2C_M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 3024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Plaza principal, Tequisquiapan Querétaro. México.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Plaza_principal%2C_Tequisquiapan_Quer%C3%A9taro._M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Plaza_principal%2C_Tequisquiapan_Quer%C3%A9taro._M%C3%A9xico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1280,
+          "height": 853,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Tequisquiapan y sus Restaurantes.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tequisquiapan_y_sus_Restaurantes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tequisquiapan_y_sus_Restaurantes.jpg/1280px-Tequisquiapan_y_sus_Restaurantes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Tequisquiapan y sus colores.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Tequisquiapan_y_sus_colores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tequisquiapan_y_sus_colores.jpg/1280px-Tequisquiapan_y_sus_colores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Gastronomía en Tequisquiapan Queretaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Gastronom%C3%ADa_en_Tequisquiapan_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gastronom%C3%ADa_en_Tequisquiapan_Queretaro.jpg/1280px-Gastronom%C3%ADa_en_Tequisquiapan_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3120,
+          "height": 4160,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Calle en Tequisquiapan Queretaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Calle_en_Tequisquiapan_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Calle_en_Tequisquiapan_Queretaro.jpg/1280px-Calle_en_Tequisquiapan_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3120,
+          "height": 4160,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Calle en Tequisquiapan, Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Calle_en_Tequisquiapan%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Calle_en_Tequisquiapan%2C_Quer%C3%A9taro.jpg/1280px-Calle_en_Tequisquiapan%2C_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3120,
+          "height": 4160,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Gastronomía en Tequisquiapan, Queretaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gastronom%C3%ADa_en_Tequisquiapan%2C_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Gastronom%C3%ADa_en_Tequisquiapan%2C_Queretaro.jpg/1280px-Gastronom%C3%ADa_en_Tequisquiapan%2C_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4160,
+          "height": 3120,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "antea-lifestyle-center",
+      "name": "Antea Lifestyle Center",
+      "zone": "Juriquilla, Querétaro",
+      "slots": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "pillarHint": "Shopping, terrazas al aire libre, gastronomía y estilo de vida moderno al norte de Querétaro",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Anteamainhall.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Anteamainhall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Anteamainhall.jpg/1280px-Anteamainhall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1536,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Antea Lifestyle Center, Querétaro city-2.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-2.jpg/1280px-Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "Palacio de Hierro, Antea Lifestyle Center, Querétaro city.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Palacio_de_Hierro%2C_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Palacio_de_Hierro%2C_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg/1280px-Palacio_de_Hierro%2C_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 2448,
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "Liverpool department store at Antea Lifestyle Center, Querétaro city.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg/1280px-Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2180,
+          "height": 1624,
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "Liverpool department store at Antea Lifestyle Center, Querétaro city-interior.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-interior.jpg/1280px-Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "Antea Lifestyle Center, Querétaro city.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg/1280px-Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "Liverpool department store at Antea Lifestyle Center, Querétaro city-2.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Liverpool_department_store_at_Antea_Lifestyle_Center%2C_Quer%C3%A9taro_city-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1099,
+          "height": 824,
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "teatro-de-la-republica",
+      "name": "Teatro de la República",
+      "zone": "Centro Histórico, Querétaro",
+      "slots": [
+        2,
+        4,
+        8,
+        9
+      ],
+      "pillarHint": "Recinto histórico y cultural, conciertos y noches de gala en el corazón de la ciudad",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Queretaro-teatro-republica.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Queretaro-teatro-republica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Queretaro-teatro-republica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 800,
+          "height": 600,
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "05374-Teatro de la Republica.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/05374-Teatro_de_la_Republica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/05374-Teatro_de_la_Republica.jpg/1280px-05374-Teatro_de_la_Republica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3501,
+          "height": 2334,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Teatro de la República, Queretaro.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Teatro_de_la_Rep%C3%BAblica%2C_Queretaro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Teatro_de_la_Rep%C3%BAblica%2C_Queretaro.JPG/1280px-Teatro_de_la_Rep%C3%BAblica%2C_Queretaro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Fachada del Teatro de la República.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Fachada_del_Teatro_de_la_Rep%C3%BAblica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fachada_del_Teatro_de_la_Rep%C3%BAblica.JPG/1280px-Fachada_del_Teatro_de_la_Rep%C3%BAblica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2000,
+          "height": 1333,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Puertas Teatro de la República.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Puertas_Teatro_de_la_Rep%C3%BAblica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Puertas_Teatro_de_la_Rep%C3%BAblica.JPG/1280px-Puertas_Teatro_de_la_Rep%C3%BAblica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2592,
+          "height": 3888,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Entrada Teatro de la República.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Entrada_Teatro_de_la_Rep%C3%BAblica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Entrada_Teatro_de_la_Rep%C3%BAblica.JPG/1280px-Entrada_Teatro_de_la_Rep%C3%BAblica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3888,
+          "height": 2592,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Teatro de la Republica - panoramio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Teatro_de_la_Republica_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Teatro_de_la_Republica_-_panoramio.jpg/1280px-Teatro_de_la_Republica_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3072,
+          "height": 2304,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Teatro de la Republica, Querétaro (32498115863).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Teatro_de_la_Republica%2C_Quer%C3%A9taro_%2832498115863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Teatro_de_la_Republica%2C_Quer%C3%A9taro_%2832498115863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1200,
+          "height": 1013,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Teatro de la República.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Teatro_de_la_Rep%C3%BAblica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Teatro_de_la_Rep%C3%BAblica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1080,
+          "height": 1080,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Teatro de la República en Querétaro en 2018-Octubre 03.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Teatro_de_la_Rep%C3%BAblica_en_Quer%C3%A9taro_en_2018-Octubre_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Teatro_de_la_Rep%C3%BAblica_en_Quer%C3%A9taro_en_2018-Octubre_03.jpg/1280px-Teatro_de_la_Rep%C3%BAblica_en_Quer%C3%A9taro_en_2018-Octubre_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "templo-de-la-cruz",
+      "name": "Templo y Exconvento de la Santa Cruz",
+      "zone": "Barrio de la Cruz, Querétaro",
+      "slots": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "pillarHint": "El origen de Querétaro, Plaza Fundadores, mirador y tradición en el Barrio de la Cruz",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Convento de la Cruz Querétaro.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Convento_de_la_Cruz_Quer%C3%A9taro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Convento_de_la_Cruz_Quer%C3%A9taro.JPG/1280px-Convento_de_la_Cruz_Quer%C3%A9taro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3664,
+          "height": 2748,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Templo y Convento de la Cruz en Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Templo_y_Convento_de_la_Cruz_en_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Templo_y_Convento_de_la_Cruz_en_Quer%C3%A9taro.jpg/1280px-Templo_y_Convento_de_la_Cruz_en_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2975,
+          "height": 2100,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Templo de la Cruz - panoramio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Templo_de_la_Cruz_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Templo_de_la_Cruz_-_panoramio.jpg/1280px-Templo_de_la_Cruz_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3072,
+          "height": 2304,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Templo de la Cruz Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Templo_de_la_Cruz_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Templo_de_la_Cruz_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 750,
+          "height": 733,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "TemploDeLaSantaCruzQro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/TemploDeLaSantaCruzQro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TemploDeLaSantaCruzQro.jpg/1280px-TemploDeLaSantaCruzQro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4088,
+          "height": 4364,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Templo y Convento de la Santa Cruz - Queretaro - Mexico - 01 (44646423020).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_01_%2844646423020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_01_%2844646423020%29.jpg/1280px-Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_01_%2844646423020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2736,
+          "height": 3648,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Templo y Convento de la Santa Cruz - Queretaro - Mexico - 03 (44646421270).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_03_%2844646421270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_03_%2844646421270%29.jpg/1280px-Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_03_%2844646421270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2736,
+          "height": 3648,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Statue of Fray Antonio Margil de Jesus Ros - Templo y Convento de la Santa Cruz - Queretaro - Mexico (46463423661).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Statue_of_Fray_Antonio_Margil_de_Jesus_Ros_-_Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_%2846463423661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Statue_of_Fray_Antonio_Margil_de_Jesus_Ros_-_Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_%2846463423661%29.jpg/1280px-Statue_of_Fray_Antonio_Margil_de_Jesus_Ros_-_Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_%2846463423661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Templo y Convento de la Santa Cruz - Queretaro - Mexico - 05 (31523534997).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_05_%2831523534997%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_05_%2831523534997%29.jpg/1280px-Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_05_%2831523534997%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Templo y Convento de la Santa Cruz - Queretaro - Mexico - 04 (46412517122).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_04_%2846412517122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_04_%2846412517122%29.jpg/1280px-Templo_y_Convento_de_la_Santa_Cruz_-_Queretaro_-_Mexico_-_04_%2846412517122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3601,
+          "height": 2655,
+          "license": "CC BY-SA 2.0"
+        }
+      ]
+    },
+    {
+      "id": "sierra-gorda-jalpan",
+      "name": "Jalpan de Serra y Sierra Gorda",
+      "zone": "Sierra Gorda, Querétaro",
+      "slots": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pillarHint": "Misión franciscana Patrimonio UNESCO, naturaleza verde y escapada de fin de semana",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Misión de Jalpan, Jalpan de Serra, Queretaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Misi%C3%B3n_de_Jalpan%2C_Jalpan_de_Serra%2C_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Misi%C3%B3n_de_Jalpan%2C_Jalpan_de_Serra%2C_Queretaro.jpg/1280px-Misi%C3%B3n_de_Jalpan%2C_Jalpan_de_Serra%2C_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4032,
+          "height": 3024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Rumbo al Centro de Jalpan de Serra.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Rumbo_al_Centro_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Rumbo_al_Centro_de_Jalpan_de_Serra.jpg/1280px-Rumbo_al_Centro_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC0"
+        },
+        {
+          "title": "Descanso en Jalpan de Serra Centro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Descanso_en_Jalpan_de_Serra_Centro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Descanso_en_Jalpan_de_Serra_Centro.jpg/1280px-Descanso_en_Jalpan_de_Serra_Centro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC0"
+        },
+        {
+          "title": "Misión de jalpan de serra.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Misi%C3%B3n_de_jalpan_de_serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Misi%C3%B3n_de_jalpan_de_serra.jpg/1280px-Misi%C3%B3n_de_jalpan_de_serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1536,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Quiosco de Jalpan de Serra.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Quiosco_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Quiosco_de_Jalpan_de_Serra.jpg/1280px-Quiosco_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC0"
+        },
+        {
+          "title": "Quiosco Jalpan de Serra.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Quiosco_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Quiosco_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 768,
+          "height": 1024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Mercado de Jalpan de Serra en Querétaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mercado_de_Jalpan_de_Serra_en_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Mercado_de_Jalpan_de_Serra_en_Quer%C3%A9taro.jpg/1280px-Mercado_de_Jalpan_de_Serra_en_Quer%C3%A9taro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4032,
+          "height": 3024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Monumento a Fray Junipero Serra en Jalpan Qro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Monumento_a_Fray_Junipero_Serra_en_Jalpan_Qro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Monumento_a_Fray_Junipero_Serra_en_Jalpan_Qro.jpg/1280px-Monumento_a_Fray_Junipero_Serra_en_Jalpan_Qro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2448,
+          "height": 3264,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Mercado de Jalpan de Serra.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mercado_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mercado_de_Jalpan_de_Serra.jpg/1280px-Mercado_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4032,
+          "height": 3024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Calles de Jalpan de Serra.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Calles_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Calles_de_Jalpan_de_Serra.jpg/1280px-Calles_de_Jalpan_de_Serra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "andador-centro-historico",
+      "name": "Andadores del Centro Histórico de Querétaro",
+      "zone": "Andador Libertad y 5 de Mayo, Querétaro",
+      "slots": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "pillarHint": "Casonas de cantera, galerías, plazas peatonales y el mejor paseo a pie de Querétaro",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 1.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_1.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 2.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_2.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 3.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_3.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3712,
+          "height": 5568,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 4.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_4.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 5.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_5.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 6.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_6.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 7.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_7.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 9.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_9.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 8.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_8.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3712,
+          "height": 5568,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Centro Histórico de Santiago de Querétaro - 10.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_10.jpg/1280px-Centro_Hist%C3%B3rico_de_Santiago_de_Quer%C3%A9taro_-_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5568,
+          "height": 3712,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "amealco-pueblo-magico",
+      "name": "Amealco de Bonfil (Pueblo Mágico)",
+      "zone": "Amealco, Querétaro",
+      "slots": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "pillarHint": "Cuna de la muñeca Lele, bosques de pino, haciendas y gastronomía tradicional",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "DoorsCantinaAmealco.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/DoorsCantinaAmealco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/DoorsCantinaAmealco.JPG/1280px-DoorsCantinaAmealco.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "GenovevastallAmealco001.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/GenovevastallAmealco001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/GenovevastallAmealco001.JPG/1280px-GenovevastallAmealco001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6016,
+          "height": 4000,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Amealco Parroquia de Santa María.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Amealco_Parroquia_de_Santa_Mar%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Amealco_Parroquia_de_Santa_Mar%C3%ADa.jpg/1280px-Amealco_Parroquia_de_Santa_Mar%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2000,
+          "height": 1376,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Amealco La Muralla .jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Amealco_La_Muralla_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Amealco_La_Muralla_.jpg/1280px-Amealco_La_Muralla_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2000,
+          "height": 1335,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Amealco.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Amealco.jpg/1280px-Amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2000,
+          "height": 1335,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Church of Santa María de Amealco.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Church_of_Santa_Mar%C3%ADa_de_Amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Church_of_Santa_Mar%C3%ADa_de_Amealco.jpg/1280px-Church_of_Santa_Mar%C3%ADa_de_Amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4608,
+          "height": 2184,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Parroquia de Santa María, Amelaco.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Parroquia_de_Santa_Mar%C3%ADa%2C_Amelaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Parroquia_de_Santa_Mar%C3%ADa%2C_Amelaco.jpg/1280px-Parroquia_de_Santa_Mar%C3%ADa%2C_Amelaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4032,
+          "height": 3024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Interior Hacienda la Muralla, Amealco.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Interior_Hacienda_la_Muralla%2C_Amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Interior_Hacienda_la_Muralla%2C_Amealco.jpg/1280px-Interior_Hacienda_la_Muralla%2C_Amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 6730,
+          "height": 3944,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Altar Amealco de Bonfil.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Altar_Amealco_de_Bonfil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Altar_Amealco_de_Bonfil.jpg/1280px-Altar_Amealco_de_Bonfil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4032,
+          "height": 3024,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Stairs amealco.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Stairs_amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Stairs_amealco.jpg/1280px-Stairs_amealco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3024,
+          "height": 4032,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "cadereyta-de-montes",
+      "name": "Cadereyta de Montes (Pueblo Mágico)",
+      "zone": "Cadereyta, Querétaro",
+      "slots": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "pillarHint": "Jardines de cactáceas, ruta del vino, arquitectura de cantera y pueblo tranquilo",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Cadereyta.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Cadereyta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Cadereyta.JPG/1280px-Cadereyta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2560,
+          "height": 1920,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Cadereyta, Queretaro.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cadereyta%2C_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Cadereyta%2C_Queretaro.jpg/1280px-Cadereyta%2C_Queretaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "Saint Joseph Church, Vizarrón, Cadereyta de Montes, Querétaro State, Mexico 00.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Saint_Joseph_Church%2C_Vizarr%C3%B3n%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro_State%2C_Mexico_00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Saint_Joseph_Church%2C_Vizarr%C3%B3n%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro_State%2C_Mexico_00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1024,
+          "height": 683,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "Conjunto conventual franciscano de Cadereyta, Querétaro.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Conjunto_conventual_franciscano_de_Cadereyta%2C_Quer%C3%A9taro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Conjunto_conventual_franciscano_de_Cadereyta%2C_Quer%C3%A9taro.JPG/1280px-Conjunto_conventual_franciscano_de_Cadereyta%2C_Quer%C3%A9taro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3072,
+          "height": 2304,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Cadereyta, Queretaro (5760787903).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Cadereyta%2C_Queretaro_%285760787903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Cadereyta%2C_Queretaro_%285760787903%29.jpg/1280px-Cadereyta%2C_Queretaro_%285760787903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "Cadereyta, Queretaro (5760820423).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Cadereyta%2C_Queretaro_%285760820423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cadereyta%2C_Queretaro_%285760820423%29.jpg/1280px-Cadereyta%2C_Queretaro_%285760820423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "Cadereyta, Queretaro (5761350762).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cadereyta%2C_Queretaro_%285761350762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cadereyta%2C_Queretaro_%285761350762%29.jpg/1280px-Cadereyta%2C_Queretaro_%285761350762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "Pila de Agua, Cadereyta de Montes, Querétaro (24172891319).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pila_de_Agua%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro_%2824172891319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pila_de_Agua%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro_%2824172891319%29.jpg/1280px-Pila_de_Agua%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro_%2824172891319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4368,
+          "height": 2912,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Plaza Principal de Cadereyta de Montes, Querétaro (24172888469).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Plaza_Principal_de_Cadereyta_de_Montes%2C_Quer%C3%A9taro_%2824172888469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Plaza_Principal_de_Cadereyta_de_Montes%2C_Quer%C3%A9taro_%2824172888469%29.jpg/1280px-Plaza_Principal_de_Cadereyta_de_Montes%2C_Quer%C3%A9taro_%2824172888469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1944,
+          "height": 2896,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Parroquia San Pedro y San Pablo, Cadereyta de Montes, Querétaro- San Pedro y San Pablo parish (24172893869).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Parroquia_San_Pedro_y_San_Pablo%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro-_San_Pedro_y_San_Pablo_parish_%2824172893869%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Parroquia_San_Pedro_y_San_Pablo%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro-_San_Pedro_y_San_Pablo_parish_%2824172893869%29.jpg/1280px-Parroquia_San_Pedro_y_San_Pablo%2C_Cadereyta_de_Montes%2C_Quer%C3%A9taro-_San_Pedro_y_San_Pablo_parish_%2824172893869%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2848,
+          "height": 4288,
+          "license": "CC BY-SA 2.0"
+        }
+      ]
+    },
+    {
+      "id": "juriquilla-queretaro",
+      "name": "Juriquilla y Plaza Náutica",
+      "zone": "Juriquilla, Querétaro",
+      "slots": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "pillarHint": "Zona moderna al norte, Ex-Hacienda Juriquilla, Plaza Náutica, lago y torres",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Capilla de la Ex-Hacienda Juriquilla 1.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Capilla_de_la_Ex-Hacienda_Juriquilla_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Capilla_de_la_Ex-Hacienda_Juriquilla_1.JPG/1280px-Capilla_de_la_Ex-Hacienda_Juriquilla_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2304,
+          "height": 3072,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Capilla de la Ex-Hacienda Juriquilla Cúpula.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Capilla_de_la_Ex-Hacienda_Juriquilla_C%C3%BApula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Capilla_de_la_Ex-Hacienda_Juriquilla_C%C3%BApula.jpg/1280px-Capilla_de_la_Ex-Hacienda_Juriquilla_C%C3%BApula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2304,
+          "height": 3072,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Capilla Ex-Hacienda Juriquilla Anexo.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Capilla_Ex-Hacienda_Juriquilla_Anexo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Capilla_Ex-Hacienda_Juriquilla_Anexo.jpg/1280px-Capilla_Ex-Hacienda_Juriquilla_Anexo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3072,
+          "height": 2304,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Ex- Hacienda Juriquilla Fuente.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ex-_Hacienda_Juriquilla_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ex-_Hacienda_Juriquilla_Fuente.jpg/1280px-Ex-_Hacienda_Juriquilla_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2304,
+          "height": 3072,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Ex Hacienda Juriquilla Kiosco.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ex_Hacienda_Juriquilla_Kiosco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ex_Hacienda_Juriquilla_Kiosco.jpg/1280px-Ex_Hacienda_Juriquilla_Kiosco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3072,
+          "height": 2304,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Ex-Hacienda Juriquilla Entrada.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ex-Hacienda_Juriquilla_Entrada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ex-Hacienda_Juriquilla_Entrada.jpg/1280px-Ex-Hacienda_Juriquilla_Entrada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2304,
+          "height": 3072,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Plaza Naútica, Juriquilla - panoramio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Plaza_Na%C3%BAtica%2C_Juriquilla_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Plaza_Na%C3%BAtica%2C_Juriquilla_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1200,
+          "height": 1600,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Juriquilla Skyline.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Juriquilla_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Juriquilla_Skyline.jpg/1280px-Juriquilla_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3264,
+          "height": 2448,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Juriquilla, Querétaro skyline torres Juriquilla.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Juriquilla%2C_Quer%C3%A9taro_skyline_torres_Juriquilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Juriquilla%2C_Quer%C3%A9taro_skyline_torres_Juriquilla.jpg/1280px-Juriquilla%2C_Quer%C3%A9taro_skyline_torres_Juriquilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1920,
+          "height": 1080,
+          "license": "CC BY 3.0"
+        },
+        {
+          "title": "Juriquilla, Querétaro skyline UNAM UAQ.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Juriquilla%2C_Quer%C3%A9taro_skyline_UNAM_UAQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Juriquilla%2C_Quer%C3%A9taro_skyline_UNAM_UAQ.jpg/1280px-Juriquilla%2C_Quer%C3%A9taro_skyline_UNAM_UAQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1920,
+          "height": 1080,
+          "license": "CC BY 3.0"
+        }
+      ]
+    },
+    {
+      "id": "san-juan-del-rio",
+      "name": "San Juan del Río",
+      "zone": "San Juan del Río, Querétaro",
+      "slots": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "pillarHint": "Plaza de la Independencia, Hacienda Galindo, historia y corredor sur queretano",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Vista de SJR.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Vista_de_SJR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Vista_de_SJR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1036,
+          "height": 602,
+          "license": "Public domain"
+        },
+        {
+          "title": "San Juan del Rio Queretaro Plaza de la Independencia.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/San_Juan_del_Rio_Queretaro_Plaza_de_la_Independencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/San_Juan_del_Rio_Queretaro_Plaza_de_la_Independencia.jpg/1280px-San_Juan_del_Rio_Queretaro_Plaza_de_la_Independencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4927,
+          "height": 1108,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Templo Parroquial.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Templo_Parroquial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Templo_Parroquial.jpg/1280px-Templo_Parroquial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4000,
+          "height": 3000,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Universidad Autonoma de San Juan del rio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Universidad_Autonoma_de_San_Juan_del_rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Universidad_Autonoma_de_San_Juan_del_rio.jpg/1280px-Universidad_Autonoma_de_San_Juan_del_rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1600,
+          "height": 1200,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Plaza de la Independencia en San Juan del Rio.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Plaza_de_la_Independencia_en_San_Juan_del_Rio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Plaza_de_la_Independencia_en_San_Juan_del_Rio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 720,
+          "height": 960,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "La paloma, San Juan del Río - panoramio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/La_paloma%2C_San_Juan_del_R%C3%ADo_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/La_paloma%2C_San_Juan_del_R%C3%ADo_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 960,
+          "height": 1280,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Galerias San Juan del Rio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Galerias_San_Juan_del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Galerias_San_Juan_del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1047,
+          "height": 631,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Hacienda Galindo, San Juan del Rio, Querétaro- Galindo Ranch, Querétaro (24173646779).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Hacienda_Galindo%2C_San_Juan_del_Rio%2C_Quer%C3%A9taro-_Galindo_Ranch%2C_Quer%C3%A9taro_%2824173646779%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hacienda_Galindo%2C_San_Juan_del_Rio%2C_Quer%C3%A9taro-_Galindo_Ranch%2C_Quer%C3%A9taro_%2824173646779%29.jpg/1280px-Hacienda_Galindo%2C_San_Juan_del_Rio%2C_Quer%C3%A9taro-_Galindo_Ranch%2C_Quer%C3%A9taro_%2824173646779%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3613,
+          "height": 2747,
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "title": "Puerta del Cielo, carretera Jalpan de Serra - San Juan del Rio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Puerta_del_Cielo%2C_carretera_Jalpan_de_Serra_-_San_Juan_del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Puerta_del_Cielo%2C_carretera_Jalpan_de_Serra_-_San_Juan_del_Rio.jpg/1280px-Puerta_del_Cielo%2C_carretera_Jalpan_de_Serra_-_San_Juan_del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2458,
+          "height": 1562,
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ayuntamiento San Juan del Rio.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ayuntamiento_San_Juan_del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Ayuntamiento_San_Juan_del_Rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 1140,
+          "height": 712,
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "piramide-el-cerrito",
+      "name": "Zona Arqueológica El Cerrito",
+      "zone": "Corregidora, Querétaro",
+      "slots": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "pillarHint": "La pirámide de Querétaro en El Pueblito, historia prehispánica y caminata al aire libre",
+      "source": "wikimedia_commons",
+      "photos": [
+        {
+          "title": "Piramide de El pueblito.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Piramide_de_El_pueblito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Piramide_de_El_pueblito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 798,
+          "height": 600,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "ElCerrito.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/ElCerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/ElCerrito.jpg/1280px-ElCerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1931,
+          "height": 851,
+          "license": "Public domain"
+        },
+        {
+          "title": "Lateral El Cerrito.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Lateral_El_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lateral_El_Cerrito.jpg/1280px-Lateral_El_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1600,
+          "height": 1200,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "El Cerrito.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/El_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/El_Cerrito.jpg/1280px-El_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1600,
+          "height": 1200,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Fachada El Cerrito.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Fachada_El_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Fachada_El_Cerrito.jpg/1280px-Fachada_El_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1600,
+          "height": 1200,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "Pirámide El Cerrito.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pir%C3%A1mide_El_Cerrito.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pir%C3%A1mide_El_Cerrito.JPG/1280px-Pir%C3%A1mide_El_Cerrito.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4288,
+          "height": 2848,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "El Cerrito (4012707748).jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/El_Cerrito_%284012707748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/El_Cerrito_%284012707748%29.jpg/1280px-El_Cerrito_%284012707748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2048,
+          "height": 1536,
+          "license": "CC BY 2.0"
+        },
+        {
+          "title": "Piramide del Cerrito.jpg",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Piramide_del_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Piramide_del_Cerrito.jpg/1280px-Piramide_del_Cerrito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4288,
+          "height": 2416,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "El Cerrito, Corregidora.JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/El_Cerrito%2C_Corregidora.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/El_Cerrito%2C_Corregidora.JPG/1280px-El_Cerrito%2C_Corregidora.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2592,
+          "height": 3888,
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "title": "El Cerrito, Qro. Dic 2012 Eva (3).JPG",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/El_Cerrito%2C_Qro._Dic_2012_Eva_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_Cerrito%2C_Qro._Dic_2012_Eva_%283%29.JPG/1280px-El_Cerrito%2C_Qro._Dic_2012_Eva_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4000,
+          "height": 2248,
+          "license": "CC BY-SA 3.0"
+        }
+      ]
+    }
+  ]
+}

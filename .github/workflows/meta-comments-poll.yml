@@ -1,0 +1,16 @@
+name: TikTok Comments 24/7 (Todas las Marcas con TikTok)
+
+on:
+  schedule:
+    # Cada hora en punto (24/7 sin PC)
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ejecutar barrido de comentarios TikTok en Vercel
+        run: |
+          curl -fsS "https://radar-chismecito-webhook.vercel.app/api/poll-comments?platform=tiktok"

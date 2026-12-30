@@ -1,0 +1,125 @@
+{
+  "projectName": "Trendy Querétaro",
+  "tagline": "Lo que es tendencia en Querétaro en las últimas 4 a 24 horas",
+  "watermarkText": "Trendy Querétaro",
+  "handle": "@trendyqueretaro",
+  "location": {
+    "state": "Querétaro",
+    "country": "México",
+    "keyZones": [
+      "Querétaro Centro",
+      "Juriquilla",
+      "Zibatá",
+      "El Refugio",
+      "Corregidora",
+      "El Marqués",
+      "San Juan del Río",
+      "Paseo 5 de Febrero",
+      "Bernardo Quintana"
+    ]
+  },
+  "scheduleSlots": [
+    {
+      "slot": 1,
+      "time": "06:00",
+      "label": "Amanecer (06:00 AM CST)",
+      "pillar": "INICIO_DE_DIA",
+      "badge": "☕ PRIMERA HORA & CLIMA",
+      "description": "Amanecer fresco, clima del día, primeras vialidades para salir temprano y cafés para arrancar"
+    },
+    {
+      "slot": 2,
+      "time": "08:00",
+      "label": "Mañana (08:00 AM CST)",
+      "pillar": "HORA_PICO_MATUTINA",
+      "badge": "🚗 VIALIDADES & MAÑANA",
+      "description": "Tráfico matutino en vivo (5 de Febrero, Bernardo Quintana), avisos de movilidad y noticias de la mañana"
+    },
+    {
+      "slot": 3,
+      "time": "10:00",
+      "label": "Media Mañana (10:00 AM CST)",
+      "pillar": "BRUNCH_Y_TENDENCIAS",
+      "badge": "🥐 CAFÉ & BRUNCH",
+      "description": "Cafeterías aesthetic, panaderías de especialidad, desayunos tardíos, brunch y tendencias locales"
+    },
+    {
+      "slot": 4,
+      "time": "12:00",
+      "label": "Mediodía (12:00 PM CST)",
+      "pillar": "DESARROLLO_Y_CIUDAD",
+      "badge": "🏙️ QUERÉTARO AL MEDIODÍA",
+      "description": "Plazas comerciales (Antea, Paseo Qro), innovación, estilo de vida urbano, aperturas y desarrollo"
+    },
+    {
+      "slot": 5,
+      "time": "14:00",
+      "label": "Comida (02:00 PM CST)",
+      "pillar": "GASTRO_Y_COMIDA",
+      "badge": "🍽️ DÓNDE COMER HOY",
+      "description": "Restaurantes, terrazas para comer, gastronomía queretana e internacional, cortes, pastas y tips para la hora de la comida (¡Buenas tardes / Buen provecho!)"
+    },
+    {
+      "slot": 6,
+      "time": "16:00",
+      "label": "Tarde (04:00 PM CST)",
+      "pillar": "TARDE_Y_COMUNIDAD",
+      "badge": "🍦 TARDE CASUAL & POSTRES",
+      "description": "Postres, helados artesanales, cafeterías para la tarde, planes relajados con amigos o familia en Querétaro"
+    },
+    {
+      "slot": 7,
+      "time": "18:00",
+      "label": "Atardecer (06:00 PM CST)",
+      "pillar": "ATARDECER_Y_RETORNO",
+      "badge": "🌅 ATARDECER & VIALIDADES",
+      "description": "Hora pico de regreso a casa, tráfico vespertino en vías principales y vistas del atardecer dorado en la ciudad"
+    },
+    {
+      "slot": 8,
+      "time": "20:00",
+      "label": "Noche (08:00 PM CST)",
+      "pillar": "QUERETARO_DE_NOCHE",
+      "badge": "🍷 QUERÉTARO DE NOCHE",
+      "description": "Cenas con ambiente, coctelería de autor, terrazas iluminadas, música en vivo y planes nocturnos de alta vibra"
+    },
+    {
+      "slot": 9,
+      "time": "22:00",
+      "label": "Cierre Nocturno (10:00 PM CST)",
+      "pillar": "CIERRE_Y_VIDA_NOCTURNA",
+      "badge": "🌙 SPOT NOCTURNO & AGENDA",
+      "description": "Bares, mixología, arquitectura iluminada del Centro Histórico, agenda para el fin de semana y buenas noches Querétaro"
+    }
+  ],
+  "format": "NOTICIA_FLASH_EDITORIAL",
+  "editorialStyle": {
+    "badgeDefault": "🔴 AL MOMENTO • QUERÉTARO",
+    "accentColor": "#800020",
+    "callToAction": "💬 ¿Ya conoces este lugar o a quién llevarías? Cuéntanos en comentarios 👇\n🔁 Compártelo con alguien en Querétaro y síguenos en Trendy Querétaro para descubrir más planes reales 📍",
+    "defaultHashtags": [
+      "#Queretaro",
+      "#Qro",
+      "#TrendyQueretaro",
+      "#Juriquilla",
+      "#Zibata",
+      "#Corregidora",
+      "#ElMarques"
+    ]
+  },
+  "voiceSettings": {
+    "voice": "es-MX-DaliaNeural",
+    "rate": "+5%",
+    "pitch": "+0Hz"
+  },
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "token": "",
+    "organizationId": "6b0383d618b54ed075a84dcb",
+    "channels": {
+      "instagram": "6b0384198541f09ecb6d4e29",
+      "facebook": "6b03849f8541f09ecb6d6127",
+      "tiktok": "6b0384778541f09ecb6d5b2c"
+    }
+  }
+}

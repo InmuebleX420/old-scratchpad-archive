@@ -1,0 +1,21 @@
+{
+  "projectName": "Daily Jesus",
+  "tagline": "Jesús camina contigo en tu trabajo diario",
+  "watermarkText": "Daily Jesus",
+  "bibleEdition": "Canon Oficial de la Iglesia Católica",
+  "scheduleSlots": [
+    {
+      "time": "08:00",
+      "label": "Mañana (08:00 AM)"
+    }
+  ],
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "token": "",
+    "organizationId": "6adf73d09271c5537225e306",
+    "channels": {
+      "facebook": "6ae73d47e29c69a171276308",
+      "instagram": "6ae74165e29c69a171278617"
+    }
+  }
+}

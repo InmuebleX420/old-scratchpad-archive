@@ -1,0 +1,172 @@
+{
+  "publishedLog": {
+    "2026-12-20": {
+      "morning": {
+        "status": "sent",
+        "sentAt": "2026-12-20T17:46:15.725Z"
+      },
+      "midday": {
+        "status": "scheduled",
+        "dueAt": "2026-12-20T14:00:00-06:00"
+      },
+      "night": {
+        "status": "scheduled",
+        "dueAt": "2026-12-20T20:00:00-06:00"
+      }
+    }
+  },
+  "morningRotation": [
+    {
+      "tagLeft": "BUENOS DÍAS",
+      "tagCenter": "Entre mujeres",
+      "image": "dia_manana_2026_12_20/assets/manana_mirror_brunch.jpg",
+      "cropZoom": 1.26,
+      "highlight": "Háblate bonito hoy",
+      "body": "No necesitas ser perfecta para merecer cosas increíbles; empieza el día tratándote con el mismo cariño que le das a tu mejor amiga 💕",
+      "pill": "Guárdalo para tu mañana ✨",
+      "music": "track_04_boutique_matinal.mp3",
+      "caption": "Recordatorio de mañana para ti ✨ No te exijas perfección hoy; háblate bonito y disfruta tu proceso. 💕 #AmorPropio #EntreMujeres #XimenaClothes"
+    },
+    {
+      "tagLeft": "ELEVATOR CHECK",
+      "tagCenter": "Entre mujeres",
+      "image": "escenarios_mirror/mirror_elevador.jpg",
+      "cropZoom": 1.07,
+      "highlight": "Brilla sin pedir permiso",
+      "body": "Tu belleza no compite con la de nadie; se nota más cuando te sientes segura en tu propia piel ✨",
+      "pill": "Energía bonita de mujer a mujer 💕",
+      "music": "track_05_espejo_terciopelo.mp3",
+      "caption": "De mujer a mujer: tu belleza nunca compite con la de otra mujer ✨ Brilla tranquila. 💕 #Autoestima #ModaYBelleza #XimenaClothes"
+    },
+    {
+      "tagLeft": "PROBADOR",
+      "tagCenter": "Amor propio",
+      "image": "escenarios_mirror/mirror_tienda.jpg",
+      "cropZoom": 1.07,
+      "highlight": "La talla no te define",
+      "body": "La prenda más bonita que te puedes probar hoy es la seguridad con la que te miras al espejo 🌸",
+      "pill": "Vístete para celebrarte 💖",
+      "music": "track_01_probador_dorado.mp3",
+      "caption": "La ropa se adapta a ti, nunca al revés 🌸 Vístete para sentirte cómoda y segura hoy. #AmorPropio #CasualChic #XimenaClothes"
+    },
+    {
+      "tagLeft": "ON THE GO",
+      "tagCenter": "Recordatorio",
+      "image": "escenarios_mirror/mirror_aeropuerto.jpg",
+      "cropZoom": 1.07,
+      "highlight": "Eres suficiente",
+      "body": "A donde vayas hoy, recuerda que eres capaz, valiosa y mereces sentirte increíble todos los días ✨",
+      "pill": "Guárdalo para ti o una amiga 🤍",
+      "music": "track_14_perlas_y_denim.mp3",
+      "caption": "Un recordatorio rápido antes de empezar tu día ✨ Eres suficiente y mereces cosas bonitas. #EnergiaPositiva #XimenaClothes"
+    }
+  ],
+  "middayRotation": [
+    {
+      "title": "Mi combo de glow diario en 5 min ✨",
+      "subtitle": "Avène · Rare Beauty · Dior · Yuya",
+      "sheet": "dia_manana_2026_12_20/assets/comida_beauty_products.jpg",
+      "music": "track_03_percha_rosa.mp3",
+      "slides": [
+        {
+          "idxA": 0,
+          "brandA": "Avène Hidratante",
+          "subA": "preparación piel sensible",
+          "bodyA": "Calma rojeces al instante y deja la piel fresca sin grasa. Paso 1 obligatorio antes del maquillaje.",
+          "idxB": 1,
+          "brandB": "Rare Beauty Soft Pinch",
+          "subB": "rubor líquido · pigmento 10/10",
+          "bodyB": "Con un puntito alcanza para ambas mejillas. Dura intacto más de 8 horas."
+        },
+        {
+          "idxA": 2,
+          "brandA": "Dior Lip Glow Oil",
+          "subA": "brillo espejo hidratante",
+          "bodyA": "Hidrata los labios sin sensación pegajosa y deja un tono rosado natural súper limpio.",
+          "idxB": 3,
+          "brandB": "Yuya Rubor & Bronzer",
+          "subB": "favorito mexa accesible",
+          "bodyB": "Textura suave ideal para sellar el rubor líquido y dar calidez al rostro."
+        }
+      ],
+      "verdict": "¿Vale la pena combinar lujo y accesible? Sí: invierte en piel y duración (Avène, Rare Beauty, Dior) y sella con favoritos accesibles como Yuya o NYX. ✨",
+      "cta": "¿Cuál de estos 4 ya probaste? Cuéntame 💕",
+      "caption": "Reseña real de mi combo diario de glow ✨ Combinando lujo (Avène, Rare Beauty, Dior) con favoritos accesibles (Yuya). ¿Cuál ya probaste? 💄 #ResenaMaquillaje #Skincare #XimenaClothes"
+    },
+    {
+      "title": "4 básicos que sí valen la pena 💄",
+      "subtitle": "NYX · MAC · Fenty · Chanel",
+      "sheet": "dia_manana_2026_12_20/assets/comida_beauty_products.jpg",
+      "music": "track_12_domingo_de_outlet.mp3",
+      "slides": [
+        {
+          "idxA": 0,
+          "brandA": "Avène Agua Termal",
+          "subA": "frescura todo el día",
+          "bodyA": "Refresca el maquillaje a mitad del día sin mover la base y calma la piel después del sol.",
+          "idxB": 1,
+          "brandB": "Rare Beauty vs. Fenty",
+          "subB": "glow natural en mejillas",
+          "bodyB": "Si buscas acabado húmedo y ligero, ambos se difuminan en segundos con brocha o dedos."
+        },
+        {
+          "idxA": 2,
+          "brandA": "Dior vs. NYX Butter Gloss",
+          "subA": "labios jugosos",
+          "bodyA": "Dior aporta tratamiento hidratante; NYX es el mejor aliado diario económico para llevar en cada bolso.",
+          "idxB": 3,
+          "brandB": "Yuya & MAC",
+          "subB": "dúo infalible",
+          "bodyB": "Base o labial clásico de MAC combinado con rubores suaves de Yuya para un look pulido."
+        }
+      ],
+      "verdict": "No necesitas 20 productos: con 4 básicos bien elegidos para tu tipo de piel logras un look fresco en minutos. ✨",
+      "cta": "¿Qué producto quieres que reseñe primero? 👇",
+      "caption": "Mis 4 básicos infalibles de cosmetiquera 💄 Cuéntame en comentarios qué reseña quieres ver esta semana. #Maquillaje #BeautyTips #XimenaClothes"
+    }
+  ],
+  "nightRotation": [
+    {
+      "title": "Outfit para cena en restaurante",
+      "sub": "satín borgoña + negro elegante ✨",
+      "avatar": "dia_manana_2026_12_20/assets/noche_cena_avatar.jpg",
+      "sheet": "dia_manana_2026_12_20/assets/noche_cena_items.jpg",
+      "labels": [
+        "Blazer negro",
+        "Top satinado",
+        "Falda midi",
+        "Bolso de noche"
+      ],
+      "music": "track_05_espejo_terciopelo.mp3",
+      "caption": "Inspo de outfit para cena en restaurante ✨ Blazer negro + satín borgoña: elegante, cómodo y fácil de recrear con piezas de SHEIN. 🖤🍷 #OutfitCena #CasualChic #XimenaClothes"
+    },
+    {
+      "title": "Tarde de picnic con tu boyfriend",
+      "sub": "inspo cómoda & romántica ✨",
+      "avatar": "escenarios/picnic_avatar.jpg",
+      "sheet": "escenarios/picnic_items.jpg",
+      "labels": [
+        "Vestido midi",
+        "Cárdigan beige",
+        "Lentes cat-eye",
+        "Bolso mimbre"
+      ],
+      "music": "track_04_boutique_matinal.mp3",
+      "caption": "Inspo para una tarde de picnic con tu boyfriend ✨ Vestido midi fresco + cárdigan sobre los hombros y bolso de mimbre. 💕 #OutfitPicnic #SheinOutfits #XimenaClothes"
+    },
+    {
+      "title": "Tarde de café & museo",
+      "sub": "look casual chic sin esfuerzo ☕",
+      "avatar": "escenarios/cafe_avatar.jpg",
+      "sheet": "escenarios/cafe_items.jpg",
+      "labels": [
+        "Blazer camel",
+        "Top + Jeans",
+        "Bolso borgoña",
+        "Mocasines"
+      ],
+      "music": "track_09_cafe_de_esquina.mp3",
+      "caption": "Casual chic para tarde de café o museo ☕ Blazer camel + top café + denim recto y acento borgoña. #CasualChic #OutfitsDiarios #XimenaClothes"
+    }
+  ]
+}

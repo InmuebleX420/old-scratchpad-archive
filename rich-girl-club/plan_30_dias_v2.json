@@ -1,0 +1,3243 @@
+{
+  "brand": "Rich Girl Club",
+  "handle": "@richgirlclub_xime",
+  "timezone": "America/Mexico_City",
+  "startDate": "2026-12-20",
+  "endDate": "2027-01-18",
+  "totalDays": 30,
+  "postsPerDay": 3,
+  "totalPosts": 90,
+  "schedule": {
+    "morning": "08:30 CST (Carrusel 4:5 — IG + FB)",
+    "afternoon": "13:30 CST (Reel Aspiracional 9:16 — IG + TikTok + FB)",
+    "night": "20:30 CST (Reel Consejos Rich Girl 9:16 — IG + TikTok + FB)"
+  },
+  "items": [
+    {
+      "id": "d01_morning_carousel",
+      "dayIndex": 1,
+      "date": "2026-12-20",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-20T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "c2Morning.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "hook": "no puedes crecer si mezclas tus cuentas",
+        "sub": "Pagar el súper desde tu cuenta de negocio oculta cuánto ganas realmente.",
+        "steps": [
+          "Separa ingresos de negocio y gastos personales hoy mismo",
+          "Págate un sueldo fijo los días 1 y 15",
+          "Aparta 15–20% de impuestos al instante en subcuenta"
+        ],
+        "closing": "El orden financiero no te quita libertad: te permite escalar en paz."
+      },
+      "caption": "No puedes crecer si mezclas tus cuentas.\n\nPagar el súper desde tu cuenta de negocio oculta cuánto ganas realmente.\n\n• 01: Separa ingresos de negocio y gastos personales hoy mismo\n• 02: Págate un sueldo fijo los días 1 y 15\n• 03: Aparta 15–20% de impuestos al instante en subcuenta\n\nEl orden financiero no te quita libertad: te permite escalar en paz.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b281521544619e1602768e9",
+        "facebook": "6b28152ccdca2b4c2a9fe3a6",
+        "tiktok": "6b281537cdca2b4c2a9fe3fd"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd01_morning_carousel_ig_s1_1797788957404.png?alt=media",
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd01_morning_carousel_ig_s2_1797788957887.png?alt=media",
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd01_morning_carousel_ig_s3_1797788958958.png?alt=media",
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd01_morning_carousel_ig_s4_1797788959417.png?alt=media"
+      ],
+      "tiktokCdnUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd01_morning_carousel_tiktok_1797788960156.mp4?alt=media",
+      "scheduledAt": "2026-12-20T17:49:53.268Z"
+    },
+    {
+      "id": "d01_afternoon_aspirational",
+      "dayIndex": 1,
+      "date": "2026-12-20",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-20T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Presupuestos & Abundancia",
+      "photos": [
+        "c1Desk.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "titleHtml": "Darte gustos sin <em>culpa</em> también se planea.",
+        "sub": "No necesitas privarte de todo para ahorrar. Necesitas una cuenta de Play Money.",
+        "note": "Regla del 10%: aparta cada mes un monto sagrado solo para disfrutarte en paz."
+      },
+      "caption": "Darte gustos sin culpa también se planea.\n\nNo necesitas privarte de todo para ahorrar. Necesitas una cuenta de Play Money.\n\nRegla del 10%: aparta cada mes un monto sagrado solo para disfrutarte en paz.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b28164578d95f3ab20616b8",
+        "tiktok": "6b2816460a2e7b2b42865720",
+        "facebook": "6b281646544619e16027edee"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd01_afternoon_aspirational_1797789251923.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-20T17:54:14.952Z"
+    },
+    {
+      "id": "d01_night_advice",
+      "dayIndex": 1,
+      "date": "2026-12-20",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-20T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Mentalidad & Sistema",
+      "photos": [
+        "c1Msg.jpg",
+        "airplane.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_02_with_you.mp3",
+      "content": {
+        "voiceText": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.",
+        "cards": [
+          "Separa tu ahorro automático el día de pago.",
+          "Deja un monto fijo para gustos sin remordimiento.",
+          "Revisa tus cuentas 10 minutos cada domingo."
+        ]
+      },
+      "caption": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.\n\n3 pasos accionables:\n01. Separa tu ahorro automático el día de pago.\n02. Deja un monto fijo para gustos sin remordimiento.\n03. Revisa tus cuentas 10 minutos cada domingo.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b281671c7a6e541bd52a730",
+        "tiktok": "6b2816720a2e7b2b42865fad",
+        "facebook": "6b281673544619e16027f8e7"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd01_night_advice_1797789296431.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-20T17:54:59.269Z"
+    },
+    {
+      "id": "d02_morning_carousel",
+      "dayIndex": 2,
+      "date": "2026-12-21",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-21T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "B_twilightClouds",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c1Desk.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "hook": "empieza a invertir hoy con $100",
+        "sub": "3 rutas reguladas para que tu dinero deje de dormir en el banco.",
+        "steps": [
+          "CETES Directo: punto de partida seguro desde $100 MXN",
+          "SOFIPOs reguladas: liquidez diaria cuidando el límite exento",
+          "ETFs / S&P 500: interés compuesto a largo plazo"
+        ],
+        "closing": "No necesitas mucho dinero para empezar; necesitas empezar para tener mucho."
+      },
+      "caption": "Empieza a invertir hoy con $100.\n\n3 rutas reguladas para que tu dinero deje de dormir en el banco.\n\n• 01: CETES Directo: punto de partida seguro desde $100 MXN\n• 02: SOFIPOs reguladas: liquidez diaria cuidando el límite exento\n• 03: ETFs / S&P 500: interés compuesto a largo plazo\n\nNo necesitas mucho dinero para empezar; necesitas empezar para tener mucho.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d02_afternoon_aspirational",
+      "dayIndex": 2,
+      "date": "2026-12-21",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-21T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "c1Msg.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_03_waves.mp3",
+      "content": {
+        "titleHtml": "Tu rutina financiera no necesita ser <em>pesada</em>.",
+        "sub": "Un café, 10 minutos el domingo y claridad total sobre tus números.",
+        "note": "La constancia serena construye más riqueza que los arranques de enero."
+      },
+      "caption": "Tu rutina financiera no necesita ser pesada.\n\nUn café, 10 minutos el domingo y claridad total sobre tus números.\n\nLa constancia serena construye más riqueza que los arranques de enero.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b296876e64b62e1bd138166",
+        "tiktok": "6b2968777a792a6c599d952e",
+        "facebook": "6b29687841d6af49db6ad6d5"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd02_afternoon_aspirational_1797875828943.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-21T17:57:13.027Z"
+    },
+    {
+      "id": "d02_night_advice",
+      "dayIndex": 2,
+      "date": "2026-12-21",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-21T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "B_twilightClouds",
+      "pillar": "Presupuestos Freelance",
+      "photos": [
+        "c2Clouds.jpg",
+        "bike.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "voiceText": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.",
+        "cards": [
+          "Saca tu promedio base de los últimos 6 meses.",
+          "En meses altos guarda el excedente en tu colchón.",
+          "Págate la misma quincena fija los días 1 y 15."
+        ]
+      },
+      "caption": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.\n\n3 pasos accionables:\n01. Saca tu promedio base de los últimos 6 meses.\n02. En meses altos guarda el excedente en tu colchón.\n03. Págate la misma quincena fija los días 1 y 15.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b29688b7a792a6c599d9af6",
+        "tiktok": "6b29688cbed1ad5fc9f7e067",
+        "facebook": "6b29688e7b445fa261071014"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd02_night_advice_1797875850625.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-21T17:57:34.225Z"
+    },
+    {
+      "id": "d03_morning_carousel",
+      "dayIndex": 3,
+      "date": "2026-12-22",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-22T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "C_espressoCream",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "c1Msg.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "hook": "recupera dinero del SAT en tu declaración",
+        "sub": "Gastos médicos, dentales y psicológicos que sí son deducibles.",
+        "steps": [
+          "Pide siempre factura con tu RFC y uso de CFDI correcto",
+          "Paga con tarjeta o transferencia (nunca en efectivo)",
+          "Guarda tus XML en una carpeta mensual en Drive"
+        ],
+        "closing": "Organizar tus facturas toma 10 minutos al mes y te ahorra miles."
+      },
+      "caption": "Recupera dinero del SAT en tu declaración.\n\nGastos médicos, dentales y psicológicos que sí son deducibles.\n\n• 01: Pide siempre factura con tu RFC y uso de CFDI correcto\n• 02: Paga con tarjeta o transferencia (nunca en efectivo)\n• 03: Guarda tus XML en una carpeta mensual en Drive\n\nOrganizar tus facturas toma 10 minutos al mes y te ahorra miles.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d03_afternoon_aspirational",
+      "dayIndex": 3,
+      "date": "2026-12-22",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-22T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "C_espressoCream",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "c2Clouds.jpg",
+        "reel1.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_05_secret_meetings.mp3",
+      "content": {
+        "titleHtml": "Descansar también es parte de tu <em>estrategia</em>.",
+        "sub": "Una mente agotada toma decisiones por impulso; una mente en calma construye patrimonio.",
+        "note": "Cuida tu energía como cuidas tu cuenta bancaria."
+      },
+      "caption": "Descansar también es parte de tu estrategia.\n\nUna mente agotada toma decisiones por impulso; una mente en calma construye patrimonio.\n\nCuida tu energía como cuidas tu cuenta bancaria.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "ERROR: {\"error\":\"GraphQL error: An unexpected error occurred: Request failed with status code 502\",\"httpCode\":500}",
+        "tiktok": "6b2aa00373805985138e0b20",
+        "facebook": "6b2aa004e579553fbbdbae39"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd03_afternoon_aspirational_1797955585532.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-22T16:06:28.574Z"
+    },
+    {
+      "id": "d03_night_advice",
+      "dayIndex": 3,
+      "date": "2026-12-22",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-22T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "C_espressoCream",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "reel1.jpg",
+        "c2Morning.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_06_tell_me.mp3",
+      "content": {
+        "voiceText": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.",
+        "cards": [
+          "Guarda el producto en tu lista de deseos.",
+          "Espera 72 horas antes de sacar la tarjeta.",
+          "Si después de 3 días aún lo valoras, evalúa tu presupuesto."
+        ]
+      },
+      "caption": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.\n\n3 pasos accionables:\n01. Guarda el producto en tu lista de deseos.\n02. Espera 72 horas antes de sacar la tarjeta.\n03. Si después de 3 días aún lo valoras, evalúa tu presupuesto.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b2aa01ed9c0876210869636",
+        "tiktok": "6b2aa01f69aa9ffa36af9221",
+        "facebook": "6b2aa0200b256ed3ab5a2102"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd03_night_advice_1797955612928.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-22T16:06:56.500Z"
+    },
+    {
+      "id": "d04_morning_carousel",
+      "dayIndex": 4,
+      "date": "2026-12-23",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-23T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "D_modernFounder",
+      "pillar": "Presupuestos & Abundancia",
+      "photos": [
+        "c2Clouds.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "hook": "la regla 50/30/20 adaptada a tu vida real",
+        "sub": "Cómo distribuir tu ingreso sin sentir que vives a dieta financiera.",
+        "steps": [
+          "50% fijos esenciales (renta, súper, transporte, servicios)",
+          "30% estilo de vida consciente + cuenta de Play Money",
+          "20% ahorro automático e inversión antes de gastar"
+        ],
+        "closing": "Un presupuesto que sí disfrutas es el único que vas a sostener."
+      },
+      "caption": "La regla 50/30/20 adaptada a tu vida real.\n\nCómo distribuir tu ingreso sin sentir que vives a dieta financiera.\n\n• 01: 50% fijos esenciales (renta, súper, transporte, servicios)\n• 02: 30% estilo de vida consciente + cuenta de Play Money\n• 03: 20% ahorro automático e inversión antes de gastar\n\nUn presupuesto que sí disfrutas es el único que vas a sostener.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d04_afternoon_aspirational",
+      "dayIndex": 4,
+      "date": "2026-12-23",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-23T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "D_modernFounder",
+      "pillar": "Libertad Financiera",
+      "photos": [
+        "reel1.jpg",
+        "reel2.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "titleHtml": "El verdadero lujo es comprar tu <em>tiempo</em>.",
+        "sub": "Trabajar por elección y no por miedo a que no alcance la quincena.",
+        "note": "Cada peso que inviertes hoy compra horas libres de tu futuro."
+      },
+      "caption": "El verdadero lujo es comprar tu tiempo.\n\nTrabajar por elección y no por miedo a que no alcance la quincena.\n\nCada peso que inviertes hoy compra horas libres de tu futuro.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b2bedac2538debd6c6ad25e",
+        "tiktok": "6b2bedadb0bc44edf8c33281",
+        "facebook": "6b2bedaeb0bc44edf8c332d5"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd04_afternoon_aspirational_1798041001562.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-23T15:50:07.056Z"
+    },
+    {
+      "id": "d04_night_advice",
+      "dayIndex": 4,
+      "date": "2026-12-23",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-23T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "D_modernFounder",
+      "pillar": "Finanzas en Pareja",
+      "photos": [
+        "reel2.jpg",
+        "c1Desk.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_08_fade.mp3",
+      "content": {
+        "voiceText": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.",
+        "cards": [
+          "¿Cómo manejas tus ahorros o deudas actuales?",
+          "¿Qué meta financiera grande quieres lograr este año?",
+          "¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?"
+        ]
+      },
+      "caption": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.\n\n3 pasos accionables:\n01. ¿Cómo manejas tus ahorros o deudas actuales?\n02. ¿Qué meta financiera grande quieres lograr este año?\n03. ¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b2bede5f8ac222a8a549497",
+        "tiktok": "6b2bede62cf6e485e4e2d6f8",
+        "facebook": "6b2bede7b57ffc81ed847a33"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd04_night_advice_1798041058547.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-23T15:51:03.811Z"
+    },
+    {
+      "id": "d05_morning_carousel",
+      "dayIndex": 5,
+      "date": "2026-12-24",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-24T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Presupuestos & Abundancia",
+      "photos": [
+        "reel1.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "hook": "deuda buena vs. deuda mala",
+        "sub": "Cuándo usar crédito a tu favor y cuándo te está robando el futuro.",
+        "steps": [
+          "Deuda mala: pagar meses sin intereses por ansiedad o estatus",
+          "Deuda buena: financiar herramientas o educación que generan retorno",
+          "Regla de oro: paga el total para no generar intereses cada mes"
+        ],
+        "closing": "El crédito es una herramienta, no una extensión de tu sueldo."
+      },
+      "caption": "Deuda buena vs. deuda mala.\n\nCuándo usar crédito a tu favor y cuándo te está robando el futuro.\n\n• 01: Deuda mala: pagar meses sin intereses por ansiedad o estatus\n• 02: Deuda buena: financiar herramientas o educación que generan retorno\n• 03: Regla de oro: paga el total para no generar intereses cada mes\n\nEl crédito es una herramienta, no una extensión de tu sueldo.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d05_afternoon_aspirational",
+      "dayIndex": 5,
+      "date": "2026-12-24",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-24T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "reel2.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_09_orbit.mp3",
+      "content": {
+        "titleHtml": "4 hábitos de mujeres <em>tranquilas</em> con su dinero",
+        "sub": "Domingo de 10 minutos · ahorro automático · regla 72h · ingresos diversificados.",
+        "note": "Empieza con un hábito esta semana y sostenlo."
+      },
+      "caption": "4 hábitos de mujeres tranquilas con su dinero\n\nDomingo de 10 minutos · ahorro automático · regla 72h · ingresos diversificados.\n\nEmpieza con un hábito esta semana y sostenlo.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d05_night_advice",
+      "dayIndex": 5,
+      "date": "2026-12-24",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-24T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Ventas de Alto Valor",
+      "photos": [
+        "airplane.jpg",
+        "c1Msg.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "voiceText": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.",
+        "cards": [
+          "Mantén tu tarifa y ofrece ajustar el alcance del proyecto.",
+          "Explica el retorno y ahorro de tiempo que incluye tu trabajo.",
+          "Recuerda: quien valora tu calidad respeta tu tarifa."
+        ]
+      },
+      "caption": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.\n\n3 pasos accionables:\n01. Mantén tu tarifa y ofrece ajustar el alcance del proyecto.\n02. Explica el retorno y ahorro de tiempo que incluye tu trabajo.\n03. Recuerda: quien valora tu calidad respeta tu tarifa.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d06_morning_carousel",
+      "dayIndex": 6,
+      "date": "2026-12-25",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-25T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "B_twilightClouds",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "reel2.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "hook": "tu fondo de paz mental en 30 días",
+        "sub": "Por qué ganar bien sin ahorros te mantiene a una emergencia del estrés.",
+        "steps": [
+          "Calcula tus gastos básicos de 1 mes (tu primera meta)",
+          "Abre una cuenta separada sin tarjeta física a la mano",
+          "Programa transferencia automática el mismo día que cobras"
+        ],
+        "closing": "Tener respaldo financiero cambia hasta la forma en que negocias."
+      },
+      "caption": "Tu fondo de paz mental en 30 días.\n\nPor qué ganar bien sin ahorros te mantiene a una emergencia del estrés.\n\n• 01: Calcula tus gastos básicos de 1 mes (tu primera meta)\n• 02: Abre una cuenta separada sin tarjeta física a la mano\n• 03: Programa transferencia automática el mismo día que cobras\n\nTener respaldo financiero cambia hasta la forma en que negocias.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d06_afternoon_aspirational",
+      "dayIndex": 6,
+      "date": "2026-12-25",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-25T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "airplane.jpg",
+        "bike.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_11_apple_juice.mp3",
+      "content": {
+        "titleHtml": "Tu laptop puede ser tu <em>pasaporte</em>.",
+        "sub": "Aprender una habilidad digital hoy cambia dónde y cómo vives en 12 meses.",
+        "note": "El mejor momento para empezar tu portafolio fue hace un año; el segundo mejor es hoy."
+      },
+      "caption": "Tu laptop puede ser tu pasaporte.\n\nAprender una habilidad digital hoy cambia dónde y cómo vives en 12 meses.\n\nEl mejor momento para empezar tu portafolio fue hace un año; el segundo mejor es hoy.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d06_night_advice",
+      "dayIndex": 6,
+      "date": "2026-12-25",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-25T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "B_twilightClouds",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "bike.jpg",
+        "c2Clouds.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_12_moods.mp3",
+      "content": {
+        "voiceText": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.",
+        "cards": [
+          "Usa una cuenta exclusiva para ingresos de clientes.",
+          "Aparta tu porcentaje de impuestos apenas recibas un pago.",
+          "Respalda tus facturas deducibles cada viernes."
+        ]
+      },
+      "caption": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.\n\n3 pasos accionables:\n01. Usa una cuenta exclusiva para ingresos de clientes.\n02. Aparta tu porcentaje de impuestos apenas recibas un pago.\n03. Respalda tus facturas deducibles cada viernes.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d07_morning_carousel",
+      "dayIndex": 7,
+      "date": "2026-12-26",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-26T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "C_espressoCream",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "airplane.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "hook": "cobra en dólares desde casa",
+        "sub": "Cómo recibir pagos internacionales sin perder en comisiones bancarias.",
+        "steps": [
+          "Usa cuentas receptoras globales en USD con baja comisión",
+          "Cotiza siempre en moneda dura para clientes extranjeros",
+          "Convierte a pesos solo lo que necesites para tu semana"
+        ],
+        "closing": "Tu talento vale igual en cualquier parte del mundo."
+      },
+      "caption": "Cobra en dólares desde casa.\n\nCómo recibir pagos internacionales sin perder en comisiones bancarias.\n\n• 01: Usa cuentas receptoras globales en USD con baja comisión\n• 02: Cotiza siempre en moneda dura para clientes extranjeros\n• 03: Convierte a pesos solo lo que necesites para tu semana\n\nTu talento vale igual en cualquier parte del mundo.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d07_afternoon_aspirational",
+      "dayIndex": 7,
+      "date": "2026-12-26",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-26T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "C_espressoCream",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "bike.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "titleHtml": "La paz de saber que estás <em>cubierta</em>.",
+        "sub": "Un fondo de emergencia transforma tu postura, tus límites y tu tranquilidad.",
+        "note": "Tu paz mental no es un lujo, es tu base."
+      },
+      "caption": "La paz de saber que estás cubierta.\n\nUn fondo de emergencia transforma tu postura, tus límites y tu tranquilidad.\n\nTu paz mental no es un lujo, es tu base.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d07_night_advice",
+      "dayIndex": 7,
+      "date": "2026-12-26",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-26T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "C_espressoCream",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c2Morning.jpg",
+        "reel1.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_14_pink_champagne.mp3",
+      "content": {
+        "voiceText": "Tu dinero pierde poder adquisitivo si se queda quieto en una cuenta tradicional. Ponlo a trabajar hoy.",
+        "cards": [
+          "Abre tu cuenta en un instrumento regulado desde $100.",
+          "Automatiza una aportación cada quincena.",
+          "Deja que el interés compuesto trabaje mientras duermes."
+        ]
+      },
+      "caption": "Tu dinero pierde poder adquisitivo si se queda quieto en una cuenta tradicional. Ponlo a trabajar hoy.\n\n3 pasos accionables:\n01. Abre tu cuenta en un instrumento regulado desde $100.\n02. Automatiza una aportación cada quincena.\n03. Deja que el interés compuesto trabaje mientras duermes.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d08_morning_carousel",
+      "dayIndex": 8,
+      "date": "2026-12-27",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-27T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "D_modernFounder",
+      "pillar": "Finanzas en Pareja",
+      "photos": [
+        "bike.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "hook": "la regla de las 3 cuentas en pareja",
+        "sub": "El método para construir patrimonio juntos sin peleas por dinero.",
+        "steps": [
+          "Cuenta Nuestro: gastos fijos proporcionales al ingreso de cada uno",
+          "Cuenta Tuyo: tu dinero sagrado para consentirte sin pedir permiso",
+          "Cuenta Mío: su dinero personal con total autonomía"
+        ],
+        "closing": "La claridad financiera protege el amor y la tranquilidad."
+      },
+      "caption": "La regla de las 3 cuentas en pareja.\n\nEl método para construir patrimonio juntos sin peleas por dinero.\n\n• 01: Cuenta Nuestro: gastos fijos proporcionales al ingreso de cada uno\n• 02: Cuenta Tuyo: tu dinero sagrado para consentirte sin pedir permiso\n• 03: Cuenta Mío: su dinero personal con total autonomía\n\nLa claridad financiera protege el amor y la tranquilidad.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d08_afternoon_aspirational",
+      "dayIndex": 8,
+      "date": "2026-12-27",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-27T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "D_modernFounder",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "c2Morning.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_15_velvet_rooftop.mp3",
+      "content": {
+        "titleHtml": "No te compares con quien gasta por <em>aparentar</em>.",
+        "sub": "La riqueza real es silenciosa, ordenada y se nota en la calma con la que vives.",
+        "note": "Elige patrimonio sobre validación."
+      },
+      "caption": "No te compares con quien gasta por aparentar.\n\nLa riqueza real es silenciosa, ordenada y se nota en la calma con la que vives.\n\nElige patrimonio sobre validación.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d08_night_advice",
+      "dayIndex": 8,
+      "date": "2026-12-27",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-27T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "D_modernFounder",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "c1Desk.jpg",
+        "reel2.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "voiceText": "No necesitas miles de seguidores para monetizar una habilidad digital. Solo necesitas resolver un problema real.",
+        "cards": [
+          "Elige una habilidad: diseño, copy, edición o asistencia.",
+          "Arma un portafolio de 3 muestras reales esta semana.",
+          "Contacta 5 negocios o vacantes remotas cada día."
+        ]
+      },
+      "caption": "No necesitas miles de seguidores para monetizar una habilidad digital. Solo necesitas resolver un problema real.\n\n3 pasos accionables:\n01. Elige una habilidad: diseño, copy, edición o asistencia.\n02. Arma un portafolio de 3 muestras reales esta semana.\n03. Contacta 5 negocios o vacantes remotas cada día.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d09_morning_carousel",
+      "dayIndex": 9,
+      "date": "2026-12-28",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-28T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Ventas de Alto Valor",
+      "photos": [
+        "c2Morning.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "hook": "deja de cobrar por hora",
+        "sub": "Cómo empaquetar tu servicio para vender transformación y cobrar mejor.",
+        "steps": [
+          "Define el resultado concreto que resuelves para tu cliente",
+          "Crea 3 paquetes claros en lugar de cotizar horas sueltas",
+          "Presenta una propuesta visual impecable que respalde tu valor"
+        ],
+        "closing": "No cobras por los minutos que tardas, cobras por lo que resuelves."
+      },
+      "caption": "Deja de cobrar por hora.\n\nCómo empaquetar tu servicio para vender transformación y cobrar mejor.\n\n• 01: Define el resultado concreto que resuelves para tu cliente\n• 02: Crea 3 paquetes claros en lugar de cotizar horas sueltas\n• 03: Presenta una propuesta visual impecable que respalde tu valor\n\nNo cobras por los minutos que tardas, cobras por lo que resuelves.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d09_afternoon_aspirational",
+      "dayIndex": 9,
+      "date": "2026-12-28",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-28T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c1Desk.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_02_with_you.mp3",
+      "content": {
+        "titleHtml": "Tu yo de 45 años te va a <em>agradecer</em> hoy.",
+        "sub": "Cada pequeña inversión a tus 20s o 30s se multiplica por el tiempo.",
+        "note": "El interés compuesto premia a quien empieza antes, no a quien tiene más."
+      },
+      "caption": "Tu yo de 45 años te va a agradecer hoy.\n\nCada pequeña inversión a tus 20s o 30s se multiplica por el tiempo.\n\nEl interés compuesto premia a quien empieza antes, no a quien tiene más.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d09_night_advice",
+      "dayIndex": 9,
+      "date": "2026-12-28",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-28T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Mentalidad & Sistema",
+      "photos": [
+        "c1Msg.jpg",
+        "airplane.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_03_waves.mp3",
+      "content": {
+        "voiceText": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.",
+        "cards": [
+          "Separa tu ahorro automático el día de pago.",
+          "Deja un monto fijo para gustos sin remordimiento.",
+          "Revisa tus cuentas 10 minutos cada domingo."
+        ]
+      },
+      "caption": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.\n\n3 pasos accionables:\n01. Separa tu ahorro automático el día de pago.\n02. Deja un monto fijo para gustos sin remordimiento.\n03. Revisa tus cuentas 10 minutos cada domingo.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d10_morning_carousel",
+      "dayIndex": 10,
+      "date": "2026-12-29",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-29T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "B_twilightClouds",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c1Desk.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "hook": "qué es el S&P 500 explicado fácil",
+        "sub": "Cómo ser dueña de una fracción de las 500 empresas más grandes de EE.UU.",
+        "steps": [
+          "Diversificación automática en un solo instrumento (ETF)",
+          "Históricamente protege tu dinero contra la inflación a largo plazo",
+          "Aportaciones constantes cada mes sin intentar adivinar el mercado"
+        ],
+        "closing": "El tiempo en el mercado vence a intentar adivinar el momento perfecto."
+      },
+      "caption": "Qué es el S&P 500 explicado fácil.\n\nCómo ser dueña de una fracción de las 500 empresas más grandes de EE.UU.\n\n• 01: Diversificación automática en un solo instrumento (ETF)\n• 02: Históricamente protege tu dinero contra la inflación a largo plazo\n• 03: Aportaciones constantes cada mes sin intentar adivinar el mercado\n\nEl tiempo en el mercado vence a intentar adivinar el momento perfecto.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d10_afternoon_aspirational",
+      "dayIndex": 10,
+      "date": "2026-12-29",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-29T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "c1Msg.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "titleHtml": "Pequeñas decisiones también <em>transforman</em>.",
+        "sub": "Decir no a una compra impulsiva es decir sí a tu próximo viaje o inversión.",
+        "note": "La coherencia diaria construye la vida que quieres."
+      },
+      "caption": "Pequeñas decisiones también transforman.\n\nDecir no a una compra impulsiva es decir sí a tu próximo viaje o inversión.\n\nLa coherencia diaria construye la vida que quieres.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d10_night_advice",
+      "dayIndex": 10,
+      "date": "2026-12-29",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-29T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "B_twilightClouds",
+      "pillar": "Presupuestos Freelance",
+      "photos": [
+        "c2Clouds.jpg",
+        "bike.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_05_secret_meetings.mp3",
+      "content": {
+        "voiceText": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.",
+        "cards": [
+          "Saca tu promedio base de los últimos 6 meses.",
+          "En meses altos guarda el excedente en tu colchón.",
+          "Págate la misma quincena fija los días 1 y 15."
+        ]
+      },
+      "caption": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.\n\n3 pasos accionables:\n01. Saca tu promedio base de los últimos 6 meses.\n02. En meses altos guarda el excedente en tu colchón.\n03. Págate la misma quincena fija los días 1 y 15.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d11_morning_carousel",
+      "dayIndex": 11,
+      "date": "2026-12-30",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-30T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "C_espressoCream",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "c1Msg.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "hook": "sana tu culpa por tener dinero",
+        "sub": "El dinero no te cambia: amplifica la mujer generosa y libre que ya eres.",
+        "steps": [
+          "Desarma la idea de que descansar o disfrutar es flojera",
+          "Celebra cada avance financiero sin minimizar tus logros",
+          "Rodéate de conversaciones sanas sobre metas y patrimonio"
+        ],
+        "closing": "Mereces prosperidad con calma, no con agotamiento."
+      },
+      "caption": "Sana tu culpa por tener dinero.\n\nEl dinero no te cambia: amplifica la mujer generosa y libre que ya eres.\n\n• 01: Desarma la idea de que descansar o disfrutar es flojera\n• 02: Celebra cada avance financiero sin minimizar tus logros\n• 03: Rodéate de conversaciones sanas sobre metas y patrimonio\n\nMereces prosperidad con calma, no con agotamiento.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d11_afternoon_aspirational",
+      "dayIndex": 11,
+      "date": "2026-12-30",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-30T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "C_espressoCream",
+      "pillar": "Presupuestos & Abundancia",
+      "photos": [
+        "c2Clouds.jpg",
+        "reel1.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_06_tell_me.mp3",
+      "content": {
+        "titleHtml": "Darte gustos sin <em>culpa</em> también se planea.",
+        "sub": "No necesitas privarte de todo para ahorrar. Necesitas una cuenta de Play Money.",
+        "note": "Regla del 10%: aparta cada mes un monto sagrado solo para disfrutarte en paz."
+      },
+      "caption": "Darte gustos sin culpa también se planea.\n\nNo necesitas privarte de todo para ahorrar. Necesitas una cuenta de Play Money.\n\nRegla del 10%: aparta cada mes un monto sagrado solo para disfrutarte en paz.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d11_night_advice",
+      "dayIndex": 11,
+      "date": "2026-12-30",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-30T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "C_espressoCream",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "reel1.jpg",
+        "c2Morning.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "voiceText": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.",
+        "cards": [
+          "Guarda el producto en tu lista de deseos.",
+          "Espera 72 horas antes de sacar la tarjeta.",
+          "Si después de 3 días aún lo valoras, evalúa tu presupuesto."
+        ]
+      },
+      "caption": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.\n\n3 pasos accionables:\n01. Guarda el producto en tu lista de deseos.\n02. Espera 72 horas antes de sacar la tarjeta.\n03. Si después de 3 días aún lo valoras, evalúa tu presupuesto.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d12_morning_carousel",
+      "dayIndex": 12,
+      "date": "2026-12-31",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2026-12-31T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "D_modernFounder",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "c2Clouds.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "hook": "sistema de 10 minutos para tus facturas",
+        "sub": "Cero pánico a fin de mes: deja tu contabilidad limpia cada viernes.",
+        "steps": [
+          "Una sola carpeta en la nube dividida por mes (Ingresos / Gastos)",
+          "Revisa que todas tus facturas emitidas estén cobradas y conciliadas",
+          "Anota tus 3 números clave: venta total, gasto fijo y utilidad libre"
+        ],
+        "closing": "Lo que se mide con calma se puede mejorar sin estrés."
+      },
+      "caption": "Sistema de 10 minutos para tus facturas.\n\nCero pánico a fin de mes: deja tu contabilidad limpia cada viernes.\n\n• 01: Una sola carpeta en la nube dividida por mes (Ingresos / Gastos)\n• 02: Revisa que todas tus facturas emitidas estén cobradas y conciliadas\n• 03: Anota tus 3 números clave: venta total, gasto fijo y utilidad libre\n\nLo que se mide con calma se puede mejorar sin estrés.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d12_afternoon_aspirational",
+      "dayIndex": 12,
+      "date": "2026-12-31",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2026-12-31T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "D_modernFounder",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "reel1.jpg",
+        "reel2.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_08_fade.mp3",
+      "content": {
+        "titleHtml": "Tu rutina financiera no necesita ser <em>pesada</em>.",
+        "sub": "Un café, 10 minutos el domingo y claridad total sobre tus números.",
+        "note": "La constancia serena construye más riqueza que los arranques de enero."
+      },
+      "caption": "Tu rutina financiera no necesita ser pesada.\n\nUn café, 10 minutos el domingo y claridad total sobre tus números.\n\nLa constancia serena construye más riqueza que los arranques de enero.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d12_night_advice",
+      "dayIndex": 12,
+      "date": "2026-12-31",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2026-12-31T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "D_modernFounder",
+      "pillar": "Finanzas en Pareja",
+      "photos": [
+        "reel2.jpg",
+        "c1Desk.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_09_orbit.mp3",
+      "content": {
+        "voiceText": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.",
+        "cards": [
+          "¿Cómo manejas tus ahorros o deudas actuales?",
+          "¿Qué meta financiera grande quieres lograr este año?",
+          "¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?"
+        ]
+      },
+      "caption": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.\n\n3 pasos accionables:\n01. ¿Cómo manejas tus ahorros o deudas actuales?\n02. ¿Qué meta financiera grande quieres lograr este año?\n03. ¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d13_morning_carousel",
+      "dayIndex": 13,
+      "date": "2027-01-01",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-01T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Viajes & Libertad",
+      "photos": [
+        "reel1.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "hook": "viaja mejor sin vaciar tus ahorros",
+        "sub": "Cómo usar puntos, seguros incluidos y presupuesto de viaje inteligente.",
+        "steps": [
+          "Activa el seguro de demora y equipaje incluido en tu tarjeta",
+          "Separa un fondo mensual pequeño exclusivo para viajes",
+          "Aprovecha programas de lealtad para upgrades y salas VIP"
+        ],
+        "closing": "Viajar en calma empieza meses antes en tu presupuesto."
+      },
+      "caption": "Viaja mejor sin vaciar tus ahorros.\n\nCómo usar puntos, seguros incluidos y presupuesto de viaje inteligente.\n\n• 01: Activa el seguro de demora y equipaje incluido en tu tarjeta\n• 02: Separa un fondo mensual pequeño exclusivo para viajes\n• 03: Aprovecha programas de lealtad para upgrades y salas VIP\n\nViajar en calma empieza meses antes en tu presupuesto.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d13_afternoon_aspirational",
+      "dayIndex": 13,
+      "date": "2027-01-01",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-01T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "reel2.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "titleHtml": "Descansar también es parte de tu <em>estrategia</em>.",
+        "sub": "Una mente agotada toma decisiones por impulso; una mente en calma construye patrimonio.",
+        "note": "Cuida tu energía como cuidas tu cuenta bancaria."
+      },
+      "caption": "Descansar también es parte de tu estrategia.\n\nUna mente agotada toma decisiones por impulso; una mente en calma construye patrimonio.\n\nCuida tu energía como cuidas tu cuenta bancaria.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d13_night_advice",
+      "dayIndex": 13,
+      "date": "2027-01-01",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-01T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Ventas de Alto Valor",
+      "photos": [
+        "airplane.jpg",
+        "c1Msg.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_11_apple_juice.mp3",
+      "content": {
+        "voiceText": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.",
+        "cards": [
+          "Mantén tu tarifa y ofrece ajustar el alcance del proyecto.",
+          "Explica el retorno y ahorro de tiempo que incluye tu trabajo.",
+          "Recuerda: quien valora tu calidad respeta tu tarifa."
+        ]
+      },
+      "caption": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.\n\n3 pasos accionables:\n01. Mantén tu tarifa y ofrece ajustar el alcance del proyecto.\n02. Explica el retorno y ahorro de tiempo que incluye tu trabajo.\n03. Recuerda: quien valora tu calidad respeta tu tarifa.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d14_morning_carousel",
+      "dayIndex": 14,
+      "date": "2027-01-02",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-02T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "B_twilightClouds",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "reel2.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "hook": "activos digitales que venden 24/7",
+        "sub": "Cómo convertir lo que ya sabes en una guía, plantilla o mini-curso.",
+        "steps": [
+          "Elige 1 problema específico que te preguntan seguido",
+          "Diseña una plantilla práctica en Notion, Excel o PDF limpio",
+          "Conecta un link de pago automático y compártelo con contenido útil"
+        ],
+        "closing": "Crea una vez con excelencia y deja que trabaje contigo."
+      },
+      "caption": "Activos digitales que venden 24/7.\n\nCómo convertir lo que ya sabes en una guía, plantilla o mini-curso.\n\n• 01: Elige 1 problema específico que te preguntan seguido\n• 02: Diseña una plantilla práctica en Notion, Excel o PDF limpio\n• 03: Conecta un link de pago automático y compártelo con contenido útil\n\nCrea una vez con excelencia y deja que trabaje contigo.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d14_afternoon_aspirational",
+      "dayIndex": 14,
+      "date": "2027-01-02",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-02T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Libertad Financiera",
+      "photos": [
+        "airplane.jpg",
+        "bike.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_12_moods.mp3",
+      "content": {
+        "titleHtml": "El verdadero lujo es comprar tu <em>tiempo</em>.",
+        "sub": "Trabajar por elección y no por miedo a que no alcance la quincena.",
+        "note": "Cada peso que inviertes hoy compra horas libres de tu futuro."
+      },
+      "caption": "El verdadero lujo es comprar tu tiempo.\n\nTrabajar por elección y no por miedo a que no alcance la quincena.\n\nCada peso que inviertes hoy compra horas libres de tu futuro.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d14_night_advice",
+      "dayIndex": 14,
+      "date": "2027-01-02",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-02T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "B_twilightClouds",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "bike.jpg",
+        "c2Clouds.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "voiceText": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.",
+        "cards": [
+          "Usa una cuenta exclusiva para ingresos de clientes.",
+          "Aparta tu porcentaje de impuestos apenas recibas un pago.",
+          "Respalda tus facturas deducibles cada viernes."
+        ]
+      },
+      "caption": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.\n\n3 pasos accionables:\n01. Usa una cuenta exclusiva para ingresos de clientes.\n02. Aparta tu porcentaje de impuestos apenas recibas un pago.\n03. Respalda tus facturas deducibles cada viernes.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d15_morning_carousel",
+      "dayIndex": 15,
+      "date": "2027-01-03",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-03T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "C_espressoCream",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "airplane.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "hook": "calcula tu número de libertad financiera",
+        "sub": "La fórmula sencilla para saber cuánto capital necesitas para retirarte.",
+        "steps": [
+          "Multiplica tus gastos mensuales ideales por 12 (gasto anual)",
+          "Multiplica ese monto anual por 25 (regla clásica del 4%)",
+          "Divide la meta en aportaciones mensuales con interés compuesto"
+        ],
+        "closing": "Cuando tu meta tiene número, deja de ser un sueño lejano."
+      },
+      "caption": "Calcula tu número de libertad financiera.\n\nLa fórmula sencilla para saber cuánto capital necesitas para retirarte.\n\n• 01: Multiplica tus gastos mensuales ideales por 12 (gasto anual)\n• 02: Multiplica ese monto anual por 25 (regla clásica del 4%)\n• 03: Divide la meta en aportaciones mensuales con interés compuesto\n\nCuando tu meta tiene número, deja de ser un sueño lejano.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d15_afternoon_aspirational",
+      "dayIndex": 15,
+      "date": "2027-01-03",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-03T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "C_espressoCream",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "bike.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_14_pink_champagne.mp3",
+      "content": {
+        "titleHtml": "4 hábitos de mujeres <em>tranquilas</em> con su dinero",
+        "sub": "Domingo de 10 minutos · ahorro automático · regla 72h · ingresos diversificados.",
+        "note": "Empieza con un hábito esta semana y sostenlo."
+      },
+      "caption": "4 hábitos de mujeres tranquilas con su dinero\n\nDomingo de 10 minutos · ahorro automático · regla 72h · ingresos diversificados.\n\nEmpieza con un hábito esta semana y sostenlo.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d15_night_advice",
+      "dayIndex": 15,
+      "date": "2027-01-03",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-03T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "C_espressoCream",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c2Morning.jpg",
+        "reel1.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_15_velvet_rooftop.mp3",
+      "content": {
+        "voiceText": "Tu dinero pierde poder adquisitivo si se queda quieto en una cuenta tradicional. Ponlo a trabajar hoy.",
+        "cards": [
+          "Abre tu cuenta en un instrumento regulado desde $100.",
+          "Automatiza una aportación cada quincena.",
+          "Deja que el interés compuesto trabaje mientras duermes."
+        ]
+      },
+      "caption": "Tu dinero pierde poder adquisitivo si se queda quieto en una cuenta tradicional. Ponlo a trabajar hoy.\n\n3 pasos accionables:\n01. Abre tu cuenta en un instrumento regulado desde $100.\n02. Automatiza una aportación cada quincena.\n03. Deja que el interés compuesto trabaje mientras duermes.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d16_morning_carousel",
+      "dayIndex": 16,
+      "date": "2027-01-04",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-04T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "D_modernFounder",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "bike.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "hook": "no puedes crecer si mezclas tus cuentas",
+        "sub": "Pagar el súper desde tu cuenta de negocio oculta cuánto ganas realmente.",
+        "steps": [
+          "Separa ingresos de negocio y gastos personales hoy mismo",
+          "Págate un sueldo fijo los días 1 y 15",
+          "Aparta 15–20% de impuestos al instante en subcuenta"
+        ],
+        "closing": "El orden financiero no te quita libertad: te permite escalar en paz."
+      },
+      "caption": "No puedes crecer si mezclas tus cuentas.\n\nPagar el súper desde tu cuenta de negocio oculta cuánto ganas realmente.\n\n• 01: Separa ingresos de negocio y gastos personales hoy mismo\n• 02: Págate un sueldo fijo los días 1 y 15\n• 03: Aparta 15–20% de impuestos al instante en subcuenta\n\nEl orden financiero no te quita libertad: te permite escalar en paz.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d16_afternoon_aspirational",
+      "dayIndex": 16,
+      "date": "2027-01-04",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-04T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "D_modernFounder",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "c2Morning.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "titleHtml": "Tu laptop puede ser tu <em>pasaporte</em>.",
+        "sub": "Aprender una habilidad digital hoy cambia dónde y cómo vives en 12 meses.",
+        "note": "El mejor momento para empezar tu portafolio fue hace un año; el segundo mejor es hoy."
+      },
+      "caption": "Tu laptop puede ser tu pasaporte.\n\nAprender una habilidad digital hoy cambia dónde y cómo vives en 12 meses.\n\nEl mejor momento para empezar tu portafolio fue hace un año; el segundo mejor es hoy.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d16_night_advice",
+      "dayIndex": 16,
+      "date": "2027-01-04",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-04T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "D_modernFounder",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "c1Desk.jpg",
+        "reel2.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_02_with_you.mp3",
+      "content": {
+        "voiceText": "No necesitas miles de seguidores para monetizar una habilidad digital. Solo necesitas resolver un problema real.",
+        "cards": [
+          "Elige una habilidad: diseño, copy, edición o asistencia.",
+          "Arma un portafolio de 3 muestras reales esta semana.",
+          "Contacta 5 negocios o vacantes remotas cada día."
+        ]
+      },
+      "caption": "No necesitas miles de seguidores para monetizar una habilidad digital. Solo necesitas resolver un problema real.\n\n3 pasos accionables:\n01. Elige una habilidad: diseño, copy, edición o asistencia.\n02. Arma un portafolio de 3 muestras reales esta semana.\n03. Contacta 5 negocios o vacantes remotas cada día.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d17_morning_carousel",
+      "dayIndex": 17,
+      "date": "2027-01-05",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-05T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c2Morning.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "hook": "empieza a invertir hoy con $100",
+        "sub": "3 rutas reguladas para que tu dinero deje de dormir en el banco.",
+        "steps": [
+          "CETES Directo: punto de partida seguro desde $100 MXN",
+          "SOFIPOs reguladas: liquidez diaria cuidando el límite exento",
+          "ETFs / S&P 500: interés compuesto a largo plazo"
+        ],
+        "closing": "No necesitas mucho dinero para empezar; necesitas empezar para tener mucho."
+      },
+      "caption": "Empieza a invertir hoy con $100.\n\n3 rutas reguladas para que tu dinero deje de dormir en el banco.\n\n• 01: CETES Directo: punto de partida seguro desde $100 MXN\n• 02: SOFIPOs reguladas: liquidez diaria cuidando el límite exento\n• 03: ETFs / S&P 500: interés compuesto a largo plazo\n\nNo necesitas mucho dinero para empezar; necesitas empezar para tener mucho.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d17_afternoon_aspirational",
+      "dayIndex": 17,
+      "date": "2027-01-05",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-05T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "c1Desk.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_03_waves.mp3",
+      "content": {
+        "titleHtml": "La paz de saber que estás <em>cubierta</em>.",
+        "sub": "Un fondo de emergencia transforma tu postura, tus límites y tu tranquilidad.",
+        "note": "Tu paz mental no es un lujo, es tu base."
+      },
+      "caption": "La paz de saber que estás cubierta.\n\nUn fondo de emergencia transforma tu postura, tus límites y tu tranquilidad.\n\nTu paz mental no es un lujo, es tu base.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d17_night_advice",
+      "dayIndex": 17,
+      "date": "2027-01-05",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-05T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Mentalidad & Sistema",
+      "photos": [
+        "c1Msg.jpg",
+        "airplane.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "voiceText": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.",
+        "cards": [
+          "Separa tu ahorro automático el día de pago.",
+          "Deja un monto fijo para gustos sin remordimiento.",
+          "Revisa tus cuentas 10 minutos cada domingo."
+        ]
+      },
+      "caption": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.\n\n3 pasos accionables:\n01. Separa tu ahorro automático el día de pago.\n02. Deja un monto fijo para gustos sin remordimiento.\n03. Revisa tus cuentas 10 minutos cada domingo.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d18_morning_carousel",
+      "dayIndex": 18,
+      "date": "2027-01-06",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-06T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "B_twilightClouds",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "c1Desk.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "hook": "recupera dinero del SAT en tu declaración",
+        "sub": "Gastos médicos, dentales y psicológicos que sí son deducibles.",
+        "steps": [
+          "Pide siempre factura con tu RFC y uso de CFDI correcto",
+          "Paga con tarjeta o transferencia (nunca en efectivo)",
+          "Guarda tus XML en una carpeta mensual en Drive"
+        ],
+        "closing": "Organizar tus facturas toma 10 minutos al mes y te ahorra miles."
+      },
+      "caption": "Recupera dinero del SAT en tu declaración.\n\nGastos médicos, dentales y psicológicos que sí son deducibles.\n\n• 01: Pide siempre factura con tu RFC y uso de CFDI correcto\n• 02: Paga con tarjeta o transferencia (nunca en efectivo)\n• 03: Guarda tus XML en una carpeta mensual en Drive\n\nOrganizar tus facturas toma 10 minutos al mes y te ahorra miles.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d18_afternoon_aspirational",
+      "dayIndex": 18,
+      "date": "2027-01-06",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-06T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "c1Msg.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_05_secret_meetings.mp3",
+      "content": {
+        "titleHtml": "No te compares con quien gasta por <em>aparentar</em>.",
+        "sub": "La riqueza real es silenciosa, ordenada y se nota en la calma con la que vives.",
+        "note": "Elige patrimonio sobre validación."
+      },
+      "caption": "No te compares con quien gasta por aparentar.\n\nLa riqueza real es silenciosa, ordenada y se nota en la calma con la que vives.\n\nElige patrimonio sobre validación.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d18_night_advice",
+      "dayIndex": 18,
+      "date": "2027-01-06",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-06T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "B_twilightClouds",
+      "pillar": "Presupuestos Freelance",
+      "photos": [
+        "c2Clouds.jpg",
+        "bike.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_06_tell_me.mp3",
+      "content": {
+        "voiceText": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.",
+        "cards": [
+          "Saca tu promedio base de los últimos 6 meses.",
+          "En meses altos guarda el excedente en tu colchón.",
+          "Págate la misma quincena fija los días 1 y 15."
+        ]
+      },
+      "caption": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.\n\n3 pasos accionables:\n01. Saca tu promedio base de los últimos 6 meses.\n02. En meses altos guarda el excedente en tu colchón.\n03. Págate la misma quincena fija los días 1 y 15.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d19_morning_carousel",
+      "dayIndex": 19,
+      "date": "2027-01-07",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-07T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "C_espressoCream",
+      "pillar": "Presupuestos & Abundancia",
+      "photos": [
+        "c1Msg.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "hook": "la regla 50/30/20 adaptada a tu vida real",
+        "sub": "Cómo distribuir tu ingreso sin sentir que vives a dieta financiera.",
+        "steps": [
+          "50% fijos esenciales (renta, súper, transporte, servicios)",
+          "30% estilo de vida consciente + cuenta de Play Money",
+          "20% ahorro automático e inversión antes de gastar"
+        ],
+        "closing": "Un presupuesto que sí disfrutas es el único que vas a sostener."
+      },
+      "caption": "La regla 50/30/20 adaptada a tu vida real.\n\nCómo distribuir tu ingreso sin sentir que vives a dieta financiera.\n\n• 01: 50% fijos esenciales (renta, súper, transporte, servicios)\n• 02: 30% estilo de vida consciente + cuenta de Play Money\n• 03: 20% ahorro automático e inversión antes de gastar\n\nUn presupuesto que sí disfrutas es el único que vas a sostener.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d19_afternoon_aspirational",
+      "dayIndex": 19,
+      "date": "2027-01-07",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-07T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "C_espressoCream",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c2Clouds.jpg",
+        "reel1.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "titleHtml": "Tu yo de 45 años te va a <em>agradecer</em> hoy.",
+        "sub": "Cada pequeña inversión a tus 20s o 30s se multiplica por el tiempo.",
+        "note": "El interés compuesto premia a quien empieza antes, no a quien tiene más."
+      },
+      "caption": "Tu yo de 45 años te va a agradecer hoy.\n\nCada pequeña inversión a tus 20s o 30s se multiplica por el tiempo.\n\nEl interés compuesto premia a quien empieza antes, no a quien tiene más.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d19_night_advice",
+      "dayIndex": 19,
+      "date": "2027-01-07",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-07T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "C_espressoCream",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "reel1.jpg",
+        "c2Morning.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_08_fade.mp3",
+      "content": {
+        "voiceText": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.",
+        "cards": [
+          "Guarda el producto en tu lista de deseos.",
+          "Espera 72 horas antes de sacar la tarjeta.",
+          "Si después de 3 días aún lo valoras, evalúa tu presupuesto."
+        ]
+      },
+      "caption": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.\n\n3 pasos accionables:\n01. Guarda el producto en tu lista de deseos.\n02. Espera 72 horas antes de sacar la tarjeta.\n03. Si después de 3 días aún lo valoras, evalúa tu presupuesto.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d20_morning_carousel",
+      "dayIndex": 20,
+      "date": "2027-01-08",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-08T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "D_modernFounder",
+      "pillar": "Presupuestos & Abundancia",
+      "photos": [
+        "c2Clouds.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "hook": "deuda buena vs. deuda mala",
+        "sub": "Cuándo usar crédito a tu favor y cuándo te está robando el futuro.",
+        "steps": [
+          "Deuda mala: pagar meses sin intereses por ansiedad o estatus",
+          "Deuda buena: financiar herramientas o educación que generan retorno",
+          "Regla de oro: paga el total para no generar intereses cada mes"
+        ],
+        "closing": "El crédito es una herramienta, no una extensión de tu sueldo."
+      },
+      "caption": "Deuda buena vs. deuda mala.\n\nCuándo usar crédito a tu favor y cuándo te está robando el futuro.\n\n• 01: Deuda mala: pagar meses sin intereses por ansiedad o estatus\n• 02: Deuda buena: financiar herramientas o educación que generan retorno\n• 03: Regla de oro: paga el total para no generar intereses cada mes\n\nEl crédito es una herramienta, no una extensión de tu sueldo.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d20_afternoon_aspirational",
+      "dayIndex": 20,
+      "date": "2027-01-08",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-08T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "D_modernFounder",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "reel1.jpg",
+        "reel2.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_09_orbit.mp3",
+      "content": {
+        "titleHtml": "Pequeñas decisiones también <em>transforman</em>.",
+        "sub": "Decir no a una compra impulsiva es decir sí a tu próximo viaje o inversión.",
+        "note": "La coherencia diaria construye la vida que quieres."
+      },
+      "caption": "Pequeñas decisiones también transforman.\n\nDecir no a una compra impulsiva es decir sí a tu próximo viaje o inversión.\n\nLa coherencia diaria construye la vida que quieres.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d20_night_advice",
+      "dayIndex": 20,
+      "date": "2027-01-08",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-08T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "D_modernFounder",
+      "pillar": "Finanzas en Pareja",
+      "photos": [
+        "reel2.jpg",
+        "c1Desk.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "voiceText": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.",
+        "cards": [
+          "¿Cómo manejas tus ahorros o deudas actuales?",
+          "¿Qué meta financiera grande quieres lograr este año?",
+          "¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?"
+        ]
+      },
+      "caption": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.\n\n3 pasos accionables:\n01. ¿Cómo manejas tus ahorros o deudas actuales?\n02. ¿Qué meta financiera grande quieres lograr este año?\n03. ¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d21_morning_carousel",
+      "dayIndex": 21,
+      "date": "2027-01-09",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-09T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "reel1.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "hook": "tu fondo de paz mental en 30 días",
+        "sub": "Por qué ganar bien sin ahorros te mantiene a una emergencia del estrés.",
+        "steps": [
+          "Calcula tus gastos básicos de 1 mes (tu primera meta)",
+          "Abre una cuenta separada sin tarjeta física a la mano",
+          "Programa transferencia automática el mismo día que cobras"
+        ],
+        "closing": "Tener respaldo financiero cambia hasta la forma en que negocias."
+      },
+      "caption": "Tu fondo de paz mental en 30 días.\n\nPor qué ganar bien sin ahorros te mantiene a una emergencia del estrés.\n\n• 01: Calcula tus gastos básicos de 1 mes (tu primera meta)\n• 02: Abre una cuenta separada sin tarjeta física a la mano\n• 03: Programa transferencia automática el mismo día que cobras\n\nTener respaldo financiero cambia hasta la forma en que negocias.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d21_afternoon_aspirational",
+      "dayIndex": 21,
+      "date": "2027-01-09",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-09T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Presupuestos & Abundancia",
+      "photos": [
+        "reel2.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_11_apple_juice.mp3",
+      "content": {
+        "titleHtml": "Darte gustos sin <em>culpa</em> también se planea.",
+        "sub": "No necesitas privarte de todo para ahorrar. Necesitas una cuenta de Play Money.",
+        "note": "Regla del 10%: aparta cada mes un monto sagrado solo para disfrutarte en paz."
+      },
+      "caption": "Darte gustos sin culpa también se planea.\n\nNo necesitas privarte de todo para ahorrar. Necesitas una cuenta de Play Money.\n\nRegla del 10%: aparta cada mes un monto sagrado solo para disfrutarte en paz.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d21_night_advice",
+      "dayIndex": 21,
+      "date": "2027-01-09",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-09T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Ventas de Alto Valor",
+      "photos": [
+        "airplane.jpg",
+        "c1Msg.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_12_moods.mp3",
+      "content": {
+        "voiceText": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.",
+        "cards": [
+          "Mantén tu tarifa y ofrece ajustar el alcance del proyecto.",
+          "Explica el retorno y ahorro de tiempo que incluye tu trabajo.",
+          "Recuerda: quien valora tu calidad respeta tu tarifa."
+        ]
+      },
+      "caption": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.\n\n3 pasos accionables:\n01. Mantén tu tarifa y ofrece ajustar el alcance del proyecto.\n02. Explica el retorno y ahorro de tiempo que incluye tu trabajo.\n03. Recuerda: quien valora tu calidad respeta tu tarifa.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d22_morning_carousel",
+      "dayIndex": 22,
+      "date": "2027-01-10",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-10T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "B_twilightClouds",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "reel2.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "hook": "cobra en dólares desde casa",
+        "sub": "Cómo recibir pagos internacionales sin perder en comisiones bancarias.",
+        "steps": [
+          "Usa cuentas receptoras globales en USD con baja comisión",
+          "Cotiza siempre en moneda dura para clientes extranjeros",
+          "Convierte a pesos solo lo que necesites para tu semana"
+        ],
+        "closing": "Tu talento vale igual en cualquier parte del mundo."
+      },
+      "caption": "Cobra en dólares desde casa.\n\nCómo recibir pagos internacionales sin perder en comisiones bancarias.\n\n• 01: Usa cuentas receptoras globales en USD con baja comisión\n• 02: Cotiza siempre en moneda dura para clientes extranjeros\n• 03: Convierte a pesos solo lo que necesites para tu semana\n\nTu talento vale igual en cualquier parte del mundo.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d22_afternoon_aspirational",
+      "dayIndex": 22,
+      "date": "2027-01-10",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-10T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "airplane.jpg",
+        "bike.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "titleHtml": "Tu rutina financiera no necesita ser <em>pesada</em>.",
+        "sub": "Un café, 10 minutos el domingo y claridad total sobre tus números.",
+        "note": "La constancia serena construye más riqueza que los arranques de enero."
+      },
+      "caption": "Tu rutina financiera no necesita ser pesada.\n\nUn café, 10 minutos el domingo y claridad total sobre tus números.\n\nLa constancia serena construye más riqueza que los arranques de enero.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d22_night_advice",
+      "dayIndex": 22,
+      "date": "2027-01-10",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-10T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "B_twilightClouds",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "bike.jpg",
+        "c2Clouds.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_14_pink_champagne.mp3",
+      "content": {
+        "voiceText": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.",
+        "cards": [
+          "Usa una cuenta exclusiva para ingresos de clientes.",
+          "Aparta tu porcentaje de impuestos apenas recibas un pago.",
+          "Respalda tus facturas deducibles cada viernes."
+        ]
+      },
+      "caption": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.\n\n3 pasos accionables:\n01. Usa una cuenta exclusiva para ingresos de clientes.\n02. Aparta tu porcentaje de impuestos apenas recibas un pago.\n03. Respalda tus facturas deducibles cada viernes.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d23_morning_carousel",
+      "dayIndex": 23,
+      "date": "2027-01-11",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-11T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "C_espressoCream",
+      "pillar": "Finanzas en Pareja",
+      "photos": [
+        "airplane.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "hook": "la regla de las 3 cuentas en pareja",
+        "sub": "El método para construir patrimonio juntos sin peleas por dinero.",
+        "steps": [
+          "Cuenta Nuestro: gastos fijos proporcionales al ingreso de cada uno",
+          "Cuenta Tuyo: tu dinero sagrado para consentirte sin pedir permiso",
+          "Cuenta Mío: su dinero personal con total autonomía"
+        ],
+        "closing": "La claridad financiera protege el amor y la tranquilidad."
+      },
+      "caption": "La regla de las 3 cuentas en pareja.\n\nEl método para construir patrimonio juntos sin peleas por dinero.\n\n• 01: Cuenta Nuestro: gastos fijos proporcionales al ingreso de cada uno\n• 02: Cuenta Tuyo: tu dinero sagrado para consentirte sin pedir permiso\n• 03: Cuenta Mío: su dinero personal con total autonomía\n\nLa claridad financiera protege el amor y la tranquilidad.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d23_afternoon_aspirational",
+      "dayIndex": 23,
+      "date": "2027-01-11",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-11T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "C_espressoCream",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "bike.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_15_velvet_rooftop.mp3",
+      "content": {
+        "titleHtml": "Descansar también es parte de tu <em>estrategia</em>.",
+        "sub": "Una mente agotada toma decisiones por impulso; una mente en calma construye patrimonio.",
+        "note": "Cuida tu energía como cuidas tu cuenta bancaria."
+      },
+      "caption": "Descansar también es parte de tu estrategia.\n\nUna mente agotada toma decisiones por impulso; una mente en calma construye patrimonio.\n\nCuida tu energía como cuidas tu cuenta bancaria.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d23_night_advice",
+      "dayIndex": 23,
+      "date": "2027-01-11",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-11T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "C_espressoCream",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c2Morning.jpg",
+        "reel1.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "voiceText": "Tu dinero pierde poder adquisitivo si se queda quieto en una cuenta tradicional. Ponlo a trabajar hoy.",
+        "cards": [
+          "Abre tu cuenta en un instrumento regulado desde $100.",
+          "Automatiza una aportación cada quincena.",
+          "Deja que el interés compuesto trabaje mientras duermes."
+        ]
+      },
+      "caption": "Tu dinero pierde poder adquisitivo si se queda quieto en una cuenta tradicional. Ponlo a trabajar hoy.\n\n3 pasos accionables:\n01. Abre tu cuenta en un instrumento regulado desde $100.\n02. Automatiza una aportación cada quincena.\n03. Deja que el interés compuesto trabaje mientras duermes.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d24_morning_carousel",
+      "dayIndex": 24,
+      "date": "2027-01-12",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-12T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "D_modernFounder",
+      "pillar": "Ventas de Alto Valor",
+      "photos": [
+        "bike.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "hook": "deja de cobrar por hora",
+        "sub": "Cómo empaquetar tu servicio para vender transformación y cobrar mejor.",
+        "steps": [
+          "Define el resultado concreto que resuelves para tu cliente",
+          "Crea 3 paquetes claros en lugar de cotizar horas sueltas",
+          "Presenta una propuesta visual impecable que respalde tu valor"
+        ],
+        "closing": "No cobras por los minutos que tardas, cobras por lo que resuelves."
+      },
+      "caption": "Deja de cobrar por hora.\n\nCómo empaquetar tu servicio para vender transformación y cobrar mejor.\n\n• 01: Define el resultado concreto que resuelves para tu cliente\n• 02: Crea 3 paquetes claros en lugar de cotizar horas sueltas\n• 03: Presenta una propuesta visual impecable que respalde tu valor\n\nNo cobras por los minutos que tardas, cobras por lo que resuelves.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d24_afternoon_aspirational",
+      "dayIndex": 24,
+      "date": "2027-01-12",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-12T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "D_modernFounder",
+      "pillar": "Libertad Financiera",
+      "photos": [
+        "c2Morning.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_02_with_you.mp3",
+      "content": {
+        "titleHtml": "El verdadero lujo es comprar tu <em>tiempo</em>.",
+        "sub": "Trabajar por elección y no por miedo a que no alcance la quincena.",
+        "note": "Cada peso que inviertes hoy compra horas libres de tu futuro."
+      },
+      "caption": "El verdadero lujo es comprar tu tiempo.\n\nTrabajar por elección y no por miedo a que no alcance la quincena.\n\nCada peso que inviertes hoy compra horas libres de tu futuro.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d24_night_advice",
+      "dayIndex": 24,
+      "date": "2027-01-12",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-12T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "D_modernFounder",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "c1Desk.jpg",
+        "reel2.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_03_waves.mp3",
+      "content": {
+        "voiceText": "No necesitas miles de seguidores para monetizar una habilidad digital. Solo necesitas resolver un problema real.",
+        "cards": [
+          "Elige una habilidad: diseño, copy, edición o asistencia.",
+          "Arma un portafolio de 3 muestras reales esta semana.",
+          "Contacta 5 negocios o vacantes remotas cada día."
+        ]
+      },
+      "caption": "No necesitas miles de seguidores para monetizar una habilidad digital. Solo necesitas resolver un problema real.\n\n3 pasos accionables:\n01. Elige una habilidad: diseño, copy, edición o asistencia.\n02. Arma un portafolio de 3 muestras reales esta semana.\n03. Contacta 5 negocios o vacantes remotas cada día.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d25_morning_carousel",
+      "dayIndex": 25,
+      "date": "2027-01-13",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-13T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "c2Morning.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "hook": "qué es el S&P 500 explicado fácil",
+        "sub": "Cómo ser dueña de una fracción de las 500 empresas más grandes de EE.UU.",
+        "steps": [
+          "Diversificación automática en un solo instrumento (ETF)",
+          "Históricamente protege tu dinero contra la inflación a largo plazo",
+          "Aportaciones constantes cada mes sin intentar adivinar el mercado"
+        ],
+        "closing": "El tiempo en el mercado vence a intentar adivinar el momento perfecto."
+      },
+      "caption": "Qué es el S&P 500 explicado fácil.\n\nCómo ser dueña de una fracción de las 500 empresas más grandes de EE.UU.\n\n• 01: Diversificación automática en un solo instrumento (ETF)\n• 02: Históricamente protege tu dinero contra la inflación a largo plazo\n• 03: Aportaciones constantes cada mes sin intentar adivinar el mercado\n\nEl tiempo en el mercado vence a intentar adivinar el momento perfecto.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d25_afternoon_aspirational",
+      "dayIndex": 25,
+      "date": "2027-01-13",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-13T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "c1Desk.jpg",
+        "c1Msg.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "titleHtml": "4 hábitos de mujeres <em>tranquilas</em> con su dinero",
+        "sub": "Domingo de 10 minutos · ahorro automático · regla 72h · ingresos diversificados.",
+        "note": "Empieza con un hábito esta semana y sostenlo."
+      },
+      "caption": "4 hábitos de mujeres tranquilas con su dinero\n\nDomingo de 10 minutos · ahorro automático · regla 72h · ingresos diversificados.\n\nEmpieza con un hábito esta semana y sostenlo.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d25_night_advice",
+      "dayIndex": 25,
+      "date": "2027-01-13",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-13T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Mentalidad & Sistema",
+      "photos": [
+        "c1Msg.jpg",
+        "airplane.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_05_secret_meetings.mp3",
+      "content": {
+        "voiceText": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.",
+        "cards": [
+          "Separa tu ahorro automático el día de pago.",
+          "Deja un monto fijo para gustos sin remordimiento.",
+          "Revisa tus cuentas 10 minutos cada domingo."
+        ]
+      },
+      "caption": "Muchas veces creemos que nos falta disciplina con el dinero, pero es falta de un sistema que no se sienta como castigo.\n\n3 pasos accionables:\n01. Separa tu ahorro automático el día de pago.\n02. Deja un monto fijo para gustos sin remordimiento.\n03. Revisa tus cuentas 10 minutos cada domingo.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d26_morning_carousel",
+      "dayIndex": 26,
+      "date": "2027-01-14",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-14T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "B_twilightClouds",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "c1Desk.jpg",
+        "reel1.jpg",
+        "airplane.jpg"
+      ],
+      "audioTrack": "track_01_floating_vibes.mp3",
+      "content": {
+        "hook": "sana tu culpa por tener dinero",
+        "sub": "El dinero no te cambia: amplifica la mujer generosa y libre que ya eres.",
+        "steps": [
+          "Desarma la idea de que descansar o disfrutar es flojera",
+          "Celebra cada avance financiero sin minimizar tus logros",
+          "Rodéate de conversaciones sanas sobre metas y patrimonio"
+        ],
+        "closing": "Mereces prosperidad con calma, no con agotamiento."
+      },
+      "caption": "Sana tu culpa por tener dinero.\n\nEl dinero no te cambia: amplifica la mujer generosa y libre que ya eres.\n\n• 01: Desarma la idea de que descansar o disfrutar es flojera\n• 02: Celebra cada avance financiero sin minimizar tus logros\n• 03: Rodéate de conversaciones sanas sobre metas y patrimonio\n\nMereces prosperidad con calma, no con agotamiento.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d26_afternoon_aspirational",
+      "dayIndex": 26,
+      "date": "2027-01-14",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-14T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "c1Msg.jpg",
+        "c2Clouds.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_06_tell_me.mp3",
+      "content": {
+        "titleHtml": "Tu laptop puede ser tu <em>pasaporte</em>.",
+        "sub": "Aprender una habilidad digital hoy cambia dónde y cómo vives en 12 meses.",
+        "note": "El mejor momento para empezar tu portafolio fue hace un año; el segundo mejor es hoy."
+      },
+      "caption": "Tu laptop puede ser tu pasaporte.\n\nAprender una habilidad digital hoy cambia dónde y cómo vives en 12 meses.\n\nEl mejor momento para empezar tu portafolio fue hace un año; el segundo mejor es hoy.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d26_night_advice",
+      "dayIndex": 26,
+      "date": "2027-01-14",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-14T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "B_twilightClouds",
+      "pillar": "Presupuestos Freelance",
+      "photos": [
+        "c2Clouds.jpg",
+        "bike.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "voiceText": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.",
+        "cards": [
+          "Saca tu promedio base de los últimos 6 meses.",
+          "En meses altos guarda el excedente en tu colchón.",
+          "Págate la misma quincena fija los días 1 y 15."
+        ]
+      },
+      "caption": "Si tus ingresos cambian cada mes, vivir al ritmo de tus ventas te roba paz. Así creas tu sueldo fijo.\n\n3 pasos accionables:\n01. Saca tu promedio base de los últimos 6 meses.\n02. En meses altos guarda el excedente en tu colchón.\n03. Págate la misma quincena fija los días 1 y 15.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d27_morning_carousel",
+      "dayIndex": 27,
+      "date": "2027-01-15",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-15T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "C_espressoCream",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "c1Msg.jpg",
+        "reel2.jpg",
+        "bike.jpg"
+      ],
+      "audioTrack": "track_04_endless_sunset.mp3",
+      "content": {
+        "hook": "sistema de 10 minutos para tus facturas",
+        "sub": "Cero pánico a fin de mes: deja tu contabilidad limpia cada viernes.",
+        "steps": [
+          "Una sola carpeta en la nube dividida por mes (Ingresos / Gastos)",
+          "Revisa que todas tus facturas emitidas estén cobradas y conciliadas",
+          "Anota tus 3 números clave: venta total, gasto fijo y utilidad libre"
+        ],
+        "closing": "Lo que se mide con calma se puede mejorar sin estrés."
+      },
+      "caption": "Sistema de 10 minutos para tus facturas.\n\nCero pánico a fin de mes: deja tu contabilidad limpia cada viernes.\n\n• 01: Una sola carpeta en la nube dividida por mes (Ingresos / Gastos)\n• 02: Revisa que todas tus facturas emitidas estén cobradas y conciliadas\n• 03: Anota tus 3 números clave: venta total, gasto fijo y utilidad libre\n\nLo que se mide con calma se puede mejorar sin estrés.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d27_afternoon_aspirational",
+      "dayIndex": 27,
+      "date": "2027-01-15",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-15T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "C_espressoCream",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "c2Clouds.jpg",
+        "reel1.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_08_fade.mp3",
+      "content": {
+        "titleHtml": "La paz de saber que estás <em>cubierta</em>.",
+        "sub": "Un fondo de emergencia transforma tu postura, tus límites y tu tranquilidad.",
+        "note": "Tu paz mental no es un lujo, es tu base."
+      },
+      "caption": "La paz de saber que estás cubierta.\n\nUn fondo de emergencia transforma tu postura, tus límites y tu tranquilidad.\n\nTu paz mental no es un lujo, es tu base.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d27_night_advice",
+      "dayIndex": 27,
+      "date": "2027-01-15",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-15T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "C_espressoCream",
+      "pillar": "Ahorro Inteligente",
+      "photos": [
+        "reel1.jpg",
+        "c2Morning.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_09_orbit.mp3",
+      "content": {
+        "voiceText": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.",
+        "cards": [
+          "Guarda el producto en tu lista de deseos.",
+          "Espera 72 horas antes de sacar la tarjeta.",
+          "Si después de 3 días aún lo valoras, evalúa tu presupuesto."
+        ]
+      },
+      "caption": "Antes de comprar algo por impulso hoy, aplica la regla de las 72 horas y observa cuánto dinero conservas.\n\n3 pasos accionables:\n01. Guarda el producto en tu lista de deseos.\n02. Espera 72 horas antes de sacar la tarjeta.\n03. Si después de 3 días aún lo valoras, evalúa tu presupuesto.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d28_morning_carousel",
+      "dayIndex": 28,
+      "date": "2027-01-16",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-16T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T4_T2_T6",
+      "palette": "D_modernFounder",
+      "pillar": "Viajes & Libertad",
+      "photos": [
+        "c2Clouds.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg"
+      ],
+      "audioTrack": "track_07_wine_and_roses.mp3",
+      "content": {
+        "hook": "viaja mejor sin vaciar tus ahorros",
+        "sub": "Cómo usar puntos, seguros incluidos y presupuesto de viaje inteligente.",
+        "steps": [
+          "Activa el seguro de demora y equipaje incluido en tu tarjeta",
+          "Separa un fondo mensual pequeño exclusivo para viajes",
+          "Aprovecha programas de lealtad para upgrades y salas VIP"
+        ],
+        "closing": "Viajar en calma empieza meses antes en tu presupuesto."
+      },
+      "caption": "Viaja mejor sin vaciar tus ahorros.\n\nCómo usar puntos, seguros incluidos y presupuesto de viaje inteligente.\n\n• 01: Activa el seguro de demora y equipaje incluido en tu tarjeta\n• 02: Separa un fondo mensual pequeño exclusivo para viajes\n• 03: Aprovecha programas de lealtad para upgrades y salas VIP\n\nViajar en calma empieza meses antes en tu presupuesto.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d28_afternoon_aspirational",
+      "dayIndex": 28,
+      "date": "2027-01-16",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-16T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "D_modernFounder",
+      "pillar": "Mentalidad & Identidad",
+      "photos": [
+        "reel1.jpg",
+        "reel2.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "titleHtml": "No te compares con quien gasta por <em>aparentar</em>.",
+        "sub": "La riqueza real es silenciosa, ordenada y se nota en la calma con la que vives.",
+        "note": "Elige patrimonio sobre validación."
+      },
+      "caption": "No te compares con quien gasta por aparentar.\n\nLa riqueza real es silenciosa, ordenada y se nota en la calma con la que vives.\n\nElige patrimonio sobre validación.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d28_night_advice",
+      "dayIndex": 28,
+      "date": "2027-01-16",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-16T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "micropodcast_tts",
+      "palette": "D_modernFounder",
+      "pillar": "Finanzas en Pareja",
+      "photos": [
+        "reel2.jpg",
+        "c1Desk.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_11_apple_juice.mp3",
+      "content": {
+        "voiceText": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.",
+        "cards": [
+          "¿Cómo manejas tus ahorros o deudas actuales?",
+          "¿Qué meta financiera grande quieres lograr este año?",
+          "¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?"
+        ]
+      },
+      "caption": "Hablar de dinero a tiempo en pareja evita tensiones futuras. Haz estas tres preguntas desde la calma.\n\n3 pasos accionables:\n01. ¿Cómo manejas tus ahorros o deudas actuales?\n02. ¿Qué meta financiera grande quieres lograr este año?\n03. ¿Cómo prefieres dividir gastos fijos cuando hay ingresos distintos?\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d29_morning_carousel",
+      "dayIndex": 29,
+      "date": "2027-01-17",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-17T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T5_Polaroid_MiniFeed",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Negocios Digitales",
+      "photos": [
+        "reel1.jpg",
+        "bike.jpg",
+        "c1Desk.jpg"
+      ],
+      "audioTrack": "track_10_thoughts.mp3",
+      "content": {
+        "hook": "activos digitales que venden 24/7",
+        "sub": "Cómo convertir lo que ya sabes en una guía, plantilla o mini-curso.",
+        "steps": [
+          "Elige 1 problema específico que te preguntan seguido",
+          "Diseña una plantilla práctica en Notion, Excel o PDF limpio",
+          "Conecta un link de pago automático y compártelo con contenido útil"
+        ],
+        "closing": "Crea una vez con excelencia y deja que trabaje contigo."
+      },
+      "caption": "Activos digitales que venden 24/7.\n\nCómo convertir lo que ya sabes en una guía, plantilla o mini-curso.\n\n• 01: Elige 1 problema específico que te preguntan seguido\n• 02: Diseña una plantilla práctica en Notion, Excel o PDF limpio\n• 03: Conecta un link de pago automático y compártelo con contenido útil\n\nCrea una vez con excelencia y deja que trabaje contigo.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d29_afternoon_aspirational",
+      "dayIndex": 29,
+      "date": "2027-01-17",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-17T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "editorial_serif",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "reel2.jpg",
+        "airplane.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_12_moods.mp3",
+      "content": {
+        "titleHtml": "Tu yo de 45 años te va a <em>agradecer</em> hoy.",
+        "sub": "Cada pequeña inversión a tus 20s o 30s se multiplica por el tiempo.",
+        "note": "El interés compuesto premia a quien empieza antes, no a quien tiene más."
+      },
+      "caption": "Tu yo de 45 años te va a agradecer hoy.\n\nCada pequeña inversión a tus 20s o 30s se multiplica por el tiempo.\n\nEl interés compuesto premia a quien empieza antes, no a quien tiene más.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d29_night_advice",
+      "dayIndex": 29,
+      "date": "2027-01-17",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-17T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_cascade",
+      "palette": "A_darkChocolateSakura",
+      "pillar": "Ventas de Alto Valor",
+      "photos": [
+        "airplane.jpg",
+        "c1Msg.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "voiceText": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.",
+        "cards": [
+          "Mantén tu tarifa y ofrece ajustar el alcance del proyecto.",
+          "Explica el retorno y ahorro de tiempo que incluye tu trabajo.",
+          "Recuerda: quien valora tu calidad respeta tu tarifa."
+        ]
+      },
+      "caption": "Cuando un cliente te pide descuento, no bajes tu precio de inmediato. Protege tu valor con elegancia.\n\n3 pasos accionables:\n01. Mantén tu tarifa y ofrece ajustar el alcance del proyecto.\n02. Explica el retorno y ahorro de tiempo que incluye tu trabajo.\n03. Recuerda: quien valora tu calidad respeta tu tarifa.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d30_morning_carousel",
+      "dayIndex": 30,
+      "date": "2027-01-18",
+      "slot": "morning",
+      "timeCST": "08:30:00",
+      "dueAt": "2027-01-18T08:30:00-06:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo",
+      "template": "T1_T4_Checklist",
+      "palette": "B_twilightClouds",
+      "pillar": "Inversión & Retiro",
+      "photos": [
+        "reel2.jpg",
+        "c2Morning.jpg",
+        "c1Msg.jpg"
+      ],
+      "audioTrack": "track_13_golden_glow.mp3",
+      "content": {
+        "hook": "calcula tu número de libertad financiera",
+        "sub": "La fórmula sencilla para saber cuánto capital necesitas para retirarte.",
+        "steps": [
+          "Multiplica tus gastos mensuales ideales por 12 (gasto anual)",
+          "Multiplica ese monto anual por 25 (regla clásica del 4%)",
+          "Divide la meta en aportaciones mensuales con interés compuesto"
+        ],
+        "closing": "Cuando tu meta tiene número, deja de ser un sueño lejano."
+      },
+      "caption": "Calcula tu número de libertad financiera.\n\nLa fórmula sencilla para saber cuánto capital necesitas para retirarte.\n\n• 01: Multiplica tus gastos mensuales ideales por 12 (gasto anual)\n• 02: Multiplica ese monto anual por 25 (regla clásica del 4%)\n• 03: Divide la meta en aportaciones mensuales con interés compuesto\n\nCuando tu meta tiene número, deja de ser un sueño lejano.\n\nGuarda este carrusel para aplicarlo esta semana, compártelo con una amiga del club y sigue a @richgirlclub_xime para más guías de finanzas con calma.\n\n#RichGirlClub #FinanzasParaMujeres #OrdenPatrimonial #QuietLuxury #EducacionFinanciera",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d30_afternoon_aspirational",
+      "dayIndex": 30,
+      "date": "2027-01-18",
+      "slot": "afternoon",
+      "timeCST": "13:30:00",
+      "dueAt": "2027-01-18T13:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional",
+      "template": "cut_to_the_beat",
+      "palette": "B_twilightClouds",
+      "pillar": "Founder Diaries",
+      "photos": [
+        "airplane.jpg",
+        "bike.jpg",
+        "c1Desk.jpg",
+        "c2Clouds.jpg"
+      ],
+      "audioTrack": "track_14_pink_champagne.mp3",
+      "content": {
+        "titleHtml": "Pequeñas decisiones también <em>transforman</em>.",
+        "sub": "Decir no a una compra impulsiva es decir sí a tu próximo viaje o inversión.",
+        "note": "La coherencia diaria construye la vida que quieres."
+      },
+      "caption": "Pequeñas decisiones también transforman.\n\nDecir no a una compra impulsiva es decir sí a tu próximo viaje o inversión.\n\nLa coherencia diaria construye la vida que quieres.\n\nGuarda este reel como recordatorio, compártelo con quien necesite leerlo hoy y sigue a @richgirlclub_xime.\n\n#RichGirlClub #FounderDiaries #QuietLuxury #MentalidadFinanciera #VidaEnCalma",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    },
+    {
+      "id": "d30_night_advice",
+      "dayIndex": 30,
+      "date": "2027-01-18",
+      "slot": "night",
+      "timeCST": "20:30:00",
+      "dueAt": "2027-01-18T20:30:00-06:00",
+      "format": "reel_9x16",
+      "category": "Reel Consejos Rich Girl",
+      "template": "ios_highlight_pills",
+      "palette": "B_twilightClouds",
+      "pillar": "Contabilidad & Impuestos",
+      "photos": [
+        "bike.jpg",
+        "c2Clouds.jpg",
+        "reel1.jpg"
+      ],
+      "audioTrack": "track_15_velvet_rooftop.mp3",
+      "content": {
+        "voiceText": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.",
+        "cards": [
+          "Usa una cuenta exclusiva para ingresos de clientes.",
+          "Aparta tu porcentaje de impuestos apenas recibas un pago.",
+          "Respalda tus facturas deducibles cada viernes."
+        ]
+      },
+      "caption": "No mezcles tu dinero personal con el de tu negocio. En diez minutos puedes ordenar tus cuentas.\n\n3 pasos accionables:\n01. Usa una cuenta exclusiva para ingresos de clientes.\n02. Aparta tu porcentaje de impuestos apenas recibas un pago.\n03. Respalda tus facturas deducibles cada viernes.\n\nGuarda este consejo para tu próxima quincena, compártelo con tu amiga y sigue a @richgirlclub_xime para no perderte la guía de mañana.\n\n#ConsejosRichGirl #FinanzasPersonales #MujeresInteligentes #AhorroConEstilo #RichGirlClub",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "status": "pending",
+      "bufferPostIds": {}
+    }
+  ]
+}

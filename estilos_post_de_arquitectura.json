@@ -1,0 +1,150 @@
+{
+  "category": "estilos post de arquitectura",
+  "version": "1.0.0",
+  "brand": "InmuebleX",
+  "handle": "@inmueblex4",
+  "whatsapp": "442 376 4776",
+  "website": "https://www.inmueblex.com.mx",
+  "editorialGuard": {
+    "language": "es-MX",
+    "forbiddenTerms": ["PROFECO", "NOM-247", "NOM-247-SE-2021", "SIROC"]
+  },
+  "styles": [
+    {
+      "id": "tablet_portal_obra",
+      "name": "Tablet Portal en Obra (Antes -> Resultado)",
+      "bestFor": ["construccion_personalizada", "autoridad_marca", "instagram_carrusel", "reel_portada"],
+      "aspectRatios": ["4:5", "9:16"],
+      "composition": {
+        "framing": "POV en primera persona desde el centro inferior; una mano sostiene una tablet horizontal/ligeramente inclinada en el primer plano nítido, mientras el fondo muestra obra real en proceso con desenfoque bokeh suave (f/2.0) y dos técnicos trabajando en segundo plano.",
+        "lighting": "Luz natural difusa en obra de fondo; iluminación cálida, brillante y arquitectónica dentro de la pantalla de la tablet.",
+        "focalPoint": "Pantalla de la tablet mostrando el espacio interior terminado (sala, cocina o recámara de lujo en Querétaro)."
+      },
+      "palette": {
+        "primaryText": "#FFFFFF",
+        "cardBackground": "#241D17",
+        "cardText": "#F5F2EB",
+        "accent": "#D4AF37"
+      },
+      "typography": {
+        "headlineTop": "Sans-serif ligera en blanco ('Lo que')",
+        "headlineMid": "Sans-serif bold en blanco ('sintieron al ver')",
+        "headlineAccent": "Serif itálica editorial de gran tamaño en blanco ('resultado') tocando el borde superior de la tablet",
+        "badge": "Sans-serif limpia de 2-3 líneas dentro de tarjeta redondeada oscura en esquina inferior derecha de la tablet"
+      },
+      "elements": [
+        "Mano en primer plano sosteniendo tablet moderna",
+        "Fondo real de obra gris/remodelación con desenfoque gaussiano natural",
+        "Tarjeta flotante oscura con bordes redondeados describiendo el proyecto",
+        "Firma discreta en esquina superior derecha: '• INMUEBLEX'"
+      ],
+      "promptTemplate": "Editorial architectural photography, {aspectRatio} vertical format. First-person POV shot inside a modern residential construction site in Queretaro Mexico with two workers softly blurred in the background (shallow depth of field, soft natural daylight). In the foreground center, a person's hand holds a sleek dark-bezel tablet displaying a bright, ultra-sharp, warmly lit finished luxury {espacio} interior. Clean minimal space above the tablet for editorial typography. Photorealistic 8k, natural skin tones, authentic architectural textures, no gibberish text, no watermarks."
+    },
+    {
+      "id": "chat_social_proof",
+      "name": "Interior Terminado + Prueba Social Chat",
+      "bestFor": ["construccion_personalizada", "catalogo_inmuebles", "instagram_carrusel", "facebook"],
+      "aspectRatios": ["4:5", "9:16"],
+      "composition": {
+        "framing": "Fotografía arquitectónica interior en ángulo 3/4 a altura de ojos, mostrando amplitud, materiales nobles (mármol, madera acanalada, iluminación indirecta cálida) y ventanales con luz natural.",
+        "lighting": "Luz natural suave entrando por ventanales + acentos LED cálidos en espejos o plafones.",
+        "focalPoint": "Espacio principal habitable impecable en el centro; zona inferior derecha despejada para burbujas de conversación."
+      },
+      "palette": {
+        "clientBubbleBg": "#FFFFFF",
+        "clientBubbleText": "#111111",
+        "brandBubbleBg": "#2F2F32",
+        "brandBubbleText": "#FFFFFF"
+      },
+      "typography": {
+        "bubbles": "Sans-serif legible estilo mensajería móvil (iMessage/WhatsApp) en burbujas redondeadas con cola de diálogo"
+      },
+      "elements": [
+        "Fotografía interior editorial de alto nivel sin saturación",
+        "Burbuja blanca superior derecha con comentario auténtico de cliente satisfecho",
+        "Burbuja oscura inferior derecha con respuesta cercana de InmuebleX",
+        "Opcional: botón pill translúcido en esquina inferior izquierda"
+      ],
+      "promptTemplate": "Architectural interior design photograph, {aspectRatio} vertical format, luxury contemporary {espacio} in Queretaro Mexico featuring fluted warm wood panels, marble surfaces, indirect warm LED lighting and large sunlit windows. Clean composition with uncluttered lower-right floor/furniture area suitable for chat bubble overlays. Photorealistic 8k architectural digest style, no text, no watermarks."
+    },
+    {
+      "id": "split_loading_progreso",
+      "name": "Split Vertical Progreso (LOADING 50% -> 100%)",
+      "bestFor": ["construccion_personalizada", "video_blog", "tiktok", "instagram_carrusel"],
+      "aspectRatios": ["4:5", "9:16"],
+      "composition": {
+        "framing": "Exacta misma perspectiva arquitectónica dividida verticalmente 50/50 por una línea blanca delgada (2px) en el centro: mitad izquierda espacio 100% terminado con iluminación cálida y mobiliario; mitad derecha obra gris / losa de concreto y varillas con la misma vista exterior.",
+        "lighting": "Contraste entre iluminación cálida interior (izquierda) y luz cruda de obra real (derecha).",
+        "focalPoint": "Línea divisoria central que demuestra transformación real sin cambiar el ángulo de cámara."
+      },
+      "palette": {
+        "divider": "#FFFFFF",
+        "overlayText": "#FFFFFF",
+        "shadow": "rgba(0,0,0,0.45)"
+      },
+      "typography": {
+        "headline": "Sans-serif geometric bold grande centrada en blanco ('LOADING... 50%' en slide 1 / 'LOADING... 100%' en slide 2)"
+      },
+      "elements": [
+        "Línea divisoria vertical blanca centrada al 50% (en slide 1)",
+        "Círculo indicador pequeño sobre la línea divisoria en la parte inferior",
+        "Slide 2 muestra exactamente el mismo encuadre al 100% terminado"
+      ],
+      "promptTemplate": "Vertical {aspectRatio} architectural split-screen photograph with an exact matching camera perspective. A crisp thin vertical white line divides the frame exactly in half: the left 50% shows a finished luxury {espacio} with warm recessed ceiling LED lighting, wood finishes and modern furniture; the right 50% shows the exact same room in raw unfinished concrete construction stage with exposed slab and rebar, looking out to the same view. Ultra sharp 8k photorealistic, no text, no watermarks."
+    },
+    {
+      "id": "split_horizontal_antes_despues",
+      "name": "Split Horizontal Obra vs Diseño Final",
+      "bestFor": ["autoridad_marca", "construccion_personalizada", "linkedin", "instagram_carrusel"],
+      "aspectRatios": ["4:5", "9:16"],
+      "composition": {
+        "framing": "División horizontal exacta 50/50 con la misma perspectiva arquitectónica: mitad superior muestra obra avanzada (plafones en obra, cables, piso con polvo y luz natural de ventanales); mitad inferior muestra el mismo espacio 100% amueblado, decorado y con iluminación de diseño.",
+        "lighting": "Luz natural fría/neutra en mitad superior (obra); tonos cálidos, cortinas traslúcidas y acentos arquitectónicos en mitad inferior.",
+        "focalPoint": "Transición horizontal en la línea media donde se ubica el titular."
+      },
+      "palette": {
+        "headline": "#FFFFFF",
+        "footer": "#E5E5E5",
+        "tones": ["#D8CFC4", "#8C7A6B", "#1F1D1B"]
+      },
+      "typography": {
+        "headline": "Mix tipográfico elegante centrado en la línea media (sans-serif limpia + palabra clave en serif estilizada, ej. 'Cada hogar COMIENZA CON una idea.')",
+        "footer": "Micro-texto discreto en esquinas inferiores: '@INMUEBLEX4' a la izquierda y '2026' a la derecha"
+      },
+      "elements": [
+        "Split horizontal limpio de arriba (obra) hacia abajo (resultado terminado)",
+        "Titular editorial centrado en el horizonte divisor",
+        "Firma de marca y año minimalistas en el pie"
+      ],
+      "promptTemplate": "Vertical {aspectRatio} top-and-bottom horizontal split architectural photograph with matching perspective. Top half shows a spacious {espacio} under renovation with raw floor, exposed wiring and unfinished ceiling curves; bottom half shows the exact same room completely finished with luxury contemporary interior design, travertine stone, warm curtains, sculptural lighting and designer furniture. Clean transition zone in the middle. 8k photorealistic, no text, no watermarks."
+    },
+    {
+      "id": "lineart_blueprint_overlay",
+      "name": "Obra Real + Ilustración Line-Art Blanca (Blueprint)",
+      "bestFor": ["construccion_personalizada", "autoridad_marca", "linkedin", "google_business", "instagram_carrusel"],
+      "aspectRatios": ["4:5", "9:16"],
+      "composition": {
+        "framing": "Fotografía real de un espacio en etapa de acabados finos (carpintería instalada, iluminación LED encendida, pero piso aún con herramientas, cubeta, polvo de obra o madera en proceso). Sobre la escena real se dibujan siluetas en trazo blanco fino (line-art arquitectónico / CAD) de ingenieros/arquitectos con casco midiendo, revisando planos o instalando.",
+        "lighting": "Iluminación cálida arquitectónica en muebles y plafones contrastando con el piso de obra real.",
+        "focalPoint": "Contraste visual entre acabado de lujo real + polvo/herramientas de obra + trazos blancos técnicos (line-art)."
+      },
+      "palette": {
+        "accentGold": "#F5A623",
+        "headlineWhite": "#FFFFFF",
+        "lineArt": "#FFFFFF",
+        "bodyText": "#F0ECE6"
+      },
+      "typography": {
+        "variantA": "Titular bold en amarillo dorado (#F5A623) arriba a la izquierda + 3 líneas de subtítulo en blanco sans-serif",
+        "variantB": "Titular editorial en serif elegante blanco centrado abajo ('CADA DETALLE TOMA FORMA') + 3 líneas descriptivas centradas"
+      },
+      "elements": [
+        "Escena real de obra en fase de acabados (herramientas o materiales visibles en el piso)",
+        "2 a 3 figuras humanas dibujadas en contorno blanco fino (line-art técnico con casco, escalera o plano)",
+        "Bloque de texto limpio en zona superior izquierda o inferior centrada",
+        "Logo discreto de InmuebleX en esquina superior derecha"
+      ],
+      "promptTemplate": "Editorial architectural construction photograph, {aspectRatio} vertical format, showing a luxury modern {espacio} during final finishing stage with warm LED under-cabinet lighting and wood millwork installed while floor still shows subtle construction dust and tools. Overlaid seamlessly on the photo are crisp, delicate white technical line-art blueprint illustrations of architects/engineers wearing hardhats measuring surfaces, holding architectural blueprints, and working on a ladder. Clean area in {textZone} for typography. Ultra sharp 8k editorial style, no gibberish text, no watermarks."
+    }
+  ]
+}

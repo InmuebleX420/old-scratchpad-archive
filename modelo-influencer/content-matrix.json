@@ -1,0 +1,299 @@
+{
+  "description": "Matriz 100% INDOORS & SELFIES (5 publicaciones diarias = 35 escenarios) para Cami Ferrari (@soycamiferrari)",
+  "vibe": "100% INDOORS (recámara de lujo, vestidor con espejo de cuerpo entero, sala lounge, baño de mármol). Cero ciudades de fondo, cero exteriores CGI. 100% Handheld Selfie o Mirror Selfie. Ligeramente erótica, ceñida, destacando silueta de reloj de arena y mirada seductora para captar público masculino. Cada post invita a DM.",
+  "dailySlots": [
+    {
+      "time": "08:00",
+      "key": "early_morning",
+      "name": "Madrugada / Despertar Íntimo"
+    },
+    {
+      "time": "11:30",
+      "key": "late_morning",
+      "name": "Mañana / Fitness & Curvas en Espejo"
+    },
+    {
+      "time": "14:30",
+      "key": "midday",
+      "name": "Mediodía / OOTD Ceñido en Sala Lounge"
+    },
+    {
+      "time": "18:00",
+      "key": "afternoon",
+      "name": "Tarde / Espejo de Baño o Vestidor"
+    },
+    {
+      "time": "21:30",
+      "key": "night",
+      "name": "Noche / Little Dress en Vestidor"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "early_morning": {
+        "title": "Mañana Íntima en Sofá Lounge (Día 1)",
+        "outfit": "Form-fitting strapless white ribbed crop top and high-waisted fitted cream lounge shorts, revealing bare shoulders and collarbones",
+        "setting": "Inside a sunlit luxury modern penthouse living room, sitting gracefully on a cream velvet sofa with soft decorative pillows, warm morning indoor sunlight, completely authentic home interior, zero outdoor buildings",
+        "pose": "Intimate close handheld first-person smartphone selfie taken from a flattering high angle looking down at her, arm visibly extended holding the phone, looking up with alluring heavy-lidded eyes and a coquettish smile",
+        "captionSlot": "early_morning"
+      },
+      "late_morning": {
+        "title": "Fitness & Curvas Frente al Espejo (Día 1)",
+        "outfit": "Seamless ultra-tight black high-waisted yoga leggings and a white strapless tube crop top hugging her hourglass curves",
+        "setting": "Inside a chic luxury penthouse walk-in dressing room with polished hardwood floors, warm recessed LED lighting, and a tall full-length designer mirror, completely authentic indoor interior",
+        "pose": "Full-length mirror selfie, standing gracefully holding her smartphone in one hand at waist level taking the photo, looking at the mirror reflection with a captivating, alluring confident smile",
+        "captionSlot": "late_morning"
+      },
+      "midday": {
+        "title": "OOTD Ceñido en Sala Lounge (Día 1)",
+        "outfit": "Pleated white micro tennis skirt and a form-fitting strapless pastel pink tube crop top",
+        "setting": "Inside a cozy luxury penthouse living room, sitting on a plush velvet armchair, warm soft interior ambient lighting and gentle indoor shadows, completely authentic home interior",
+        "pose": "High-angle close handheld first-person selfie, arm extended holding the smartphone, head tilted slightly, looking directly into the lens with playful magnetic gaze and parted lips",
+        "captionSlot": "midday"
+      },
+      "afternoon": {
+        "title": "Espejo de Baño de Lujo o Vestidor (Día 1)",
+        "outfit": "Form-fitting emerald green satin mini dress with delicate thin straps, hugging curves and bare shoulders",
+        "setting": "Inside an upscale luxury penthouse vanity lounge with polished Italian marble accents, warm vanity lighting, and large frameless designer mirror, completely indoor setting",
+        "pose": "Alluring mirror selfie holding smartphone at chest level, direct captivating heavy-lidded gaze into the mirror reflection, confident subtle coy smile",
+        "captionSlot": "afternoon"
+      },
+      "night": {
+        "title": "Little Dress en Vestidor Antes de Salir (Día 1)",
+        "outfit": "Ultra form-fitting black bodycon mini dress with thin spaghetti straps, tightly hugging her curvy hourglass silhouette",
+        "setting": "Inside an ultra-luxurious modern penthouse dressing room with polished hardwood floors, warm ambient interior lighting, full-length mirror, completely indoor setting, zero outdoor elements, zero city skylines",
+        "pose": "Full-length mirror selfie showing her hourglass curvy figure, holding smartphone in one hand, looking directly at the mirror reflection with a seductive, confident, smoldering gaze",
+        "captionSlot": "night"
+      }
+    },
+    {
+      "day": 2,
+      "early_morning": {
+        "title": "Mañana Íntima en Sofá Lounge (Día 2)",
+        "outfit": "Champagne satin strapless bandeau top and matching fitted satin lounge shorts hugging her waist and hips",
+        "setting": "Inside a sunlit luxury modern penthouse living room, sitting gracefully on a cream velvet sofa with soft decorative pillows, warm morning indoor sunlight, completely authentic home interior, zero outdoor buildings",
+        "pose": "Intimate close handheld first-person smartphone selfie taken from a flattering high angle looking down at her, arm visibly extended holding the phone, looking up with alluring heavy-lidded eyes and a coquettish smile",
+        "captionSlot": "early_morning"
+      },
+      "late_morning": {
+        "title": "Fitness & Curvas Frente al Espejo (Día 2)",
+        "outfit": "High-waisted charcoal grey contouring athletic leggings and a fitted scoop-neck crop halter top",
+        "setting": "Inside a chic luxury penthouse walk-in dressing room with polished hardwood floors, warm recessed LED lighting, and a tall full-length designer mirror, completely authentic indoor interior",
+        "pose": "Full-length mirror selfie, standing gracefully holding her smartphone in one hand at waist level taking the photo, looking at the mirror reflection with a captivating, alluring confident smile",
+        "captionSlot": "late_morning"
+      },
+      "midday": {
+        "title": "OOTD Ceñido en Sala Lounge (Día 2)",
+        "outfit": "Ultra form-fitting ribbed knit mini dress in cream beige, tightly hugging her waist and hips",
+        "setting": "Inside a cozy luxury penthouse living room, sitting on a plush velvet armchair, warm soft interior ambient lighting and gentle indoor shadows, completely authentic home interior",
+        "pose": "High-angle close handheld first-person selfie, arm extended holding the smartphone, head tilted slightly, looking directly into the lens with playful magnetic gaze and parted lips",
+        "captionSlot": "midday"
+      },
+      "afternoon": {
+        "title": "Espejo de Baño de Lujo o Vestidor (Día 2)",
+        "outfit": "Ultra form-fitting terracotta strapless tube mini dress showcasing hourglass hips and waistline",
+        "setting": "Inside an upscale luxury penthouse vanity lounge with polished Italian marble accents, warm vanity lighting, and large frameless designer mirror, completely indoor setting",
+        "pose": "Alluring mirror selfie holding smartphone at chest level, direct captivating heavy-lidded gaze into the mirror reflection, confident subtle coy smile",
+        "captionSlot": "afternoon"
+      },
+      "night": {
+        "title": "Little Dress en Vestidor Antes de Salir (Día 2)",
+        "outfit": "Crimson red bodycon mini dress with delicate spaghetti straps and scoop neckline, hugging feminine curves",
+        "setting": "Inside an ultra-luxurious modern penthouse dressing room with polished hardwood floors, warm ambient interior lighting, full-length mirror, completely indoor setting, zero outdoor elements, zero city skylines",
+        "pose": "Full-length mirror selfie showing her hourglass curvy figure, holding smartphone in one hand, looking directly at the mirror reflection with a seductive, confident, smoldering gaze",
+        "captionSlot": "night"
+      }
+    },
+    {
+      "day": 3,
+      "early_morning": {
+        "title": "Mañana Íntima en Sofá Lounge (Día 3)",
+        "outfit": "Fitted heather grey cotton lounge shorts and a tight cropped strapless bandeau top showing flat toned midriff",
+        "setting": "Inside a sunlit luxury modern penthouse living room, sitting gracefully on a cream velvet sofa with soft decorative pillows, warm morning indoor sunlight, completely authentic home interior, zero outdoor buildings",
+        "pose": "Intimate close handheld first-person smartphone selfie taken from a flattering high angle looking down at her, arm visibly extended holding the phone, looking up with alluring heavy-lidded eyes and a coquettish smile",
+        "captionSlot": "early_morning"
+      },
+      "late_morning": {
+        "title": "Fitness & Curvas Frente al Espejo (Día 3)",
+        "outfit": "Mocha brown sculpting yoga pants accentuating hips and thighs, paired with a matching bandeau sports top",
+        "setting": "Inside a chic luxury penthouse walk-in dressing room with polished hardwood floors, warm recessed LED lighting, and a tall full-length designer mirror, completely authentic indoor interior",
+        "pose": "Full-length mirror selfie, standing gracefully holding her smartphone in one hand at waist level taking the photo, looking at the mirror reflection with a captivating, alluring confident smile",
+        "captionSlot": "late_morning"
+      },
+      "midday": {
+        "title": "OOTD Ceñido en Sala Lounge (Día 3)",
+        "outfit": "High-cut light denim micro shorts and a fitted strapless white sweetheart tube top",
+        "setting": "Inside a cozy luxury penthouse living room, sitting on a plush velvet armchair, warm soft interior ambient lighting and gentle indoor shadows, completely authentic home interior",
+        "pose": "High-angle close handheld first-person selfie, arm extended holding the smartphone, head tilted slightly, looking directly into the lens with playful magnetic gaze and parted lips",
+        "captionSlot": "midday"
+      },
+      "afternoon": {
+        "title": "Espejo de Baño de Lujo o Vestidor (Día 3)",
+        "outfit": "Blush pink satin slip mini dress with thin straps, hugging her curvy hourglass silhouette",
+        "setting": "Inside an upscale luxury penthouse vanity lounge with polished Italian marble accents, warm vanity lighting, and large frameless designer mirror, completely indoor setting",
+        "pose": "Alluring mirror selfie holding smartphone at chest level, direct captivating heavy-lidded gaze into the mirror reflection, confident subtle coy smile",
+        "captionSlot": "afternoon"
+      },
+      "night": {
+        "title": "Little Dress en Vestidor Antes de Salir (Día 3)",
+        "outfit": "Sleek black strapless bodycon tube dress tightly accentuating narrow waist and wide hips",
+        "setting": "Inside an ultra-luxurious modern penthouse dressing room with polished hardwood floors, warm ambient interior lighting, full-length mirror, completely indoor setting, zero outdoor elements, zero city skylines",
+        "pose": "Full-length mirror selfie showing her hourglass curvy figure, holding smartphone in one hand, looking directly at the mirror reflection with a seductive, confident, smoldering gaze",
+        "captionSlot": "night"
+      }
+    },
+    {
+      "day": 4,
+      "early_morning": {
+        "title": "Mañana Íntima en Sofá Lounge (Día 4)",
+        "outfit": "Baby pink ribbed knit lounge set with strapless crop tube top and fitted high-waisted mini shorts",
+        "setting": "Inside a sunlit luxury modern penthouse living room, sitting gracefully on a cream velvet sofa with soft decorative pillows, warm morning indoor sunlight, completely authentic home interior, zero outdoor buildings",
+        "pose": "Intimate close handheld first-person smartphone selfie taken from a flattering high angle looking down at her, arm visibly extended holding the phone, looking up with alluring heavy-lidded eyes and a coquettish smile",
+        "captionSlot": "early_morning"
+      },
+      "late_morning": {
+        "title": "Fitness & Curvas Frente al Espejo (Día 4)",
+        "outfit": "Navy blue seamless athletic leggings and a fitted strapless workout tube top showing toned flat stomach",
+        "setting": "Inside a chic luxury penthouse walk-in dressing room with polished hardwood floors, warm recessed LED lighting, and a tall full-length designer mirror, completely authentic indoor interior",
+        "pose": "Full-length mirror selfie, standing gracefully holding her smartphone in one hand at waist level taking the photo, looking at the mirror reflection with a captivating, alluring confident smile",
+        "captionSlot": "late_morning"
+      },
+      "midday": {
+        "title": "OOTD Ceñido en Sala Lounge (Día 4)",
+        "outfit": "Cheeky distressed denim cutoffs and a tight black scoop-neck halter crop top showing flat midriff",
+        "setting": "Inside a cozy luxury penthouse living room, sitting on a plush velvet armchair, warm soft interior ambient lighting and gentle indoor shadows, completely authentic home interior",
+        "pose": "High-angle close handheld first-person selfie, arm extended holding the smartphone, head tilted slightly, looking directly into the lens with playful magnetic gaze and parted lips",
+        "captionSlot": "midday"
+      },
+      "afternoon": {
+        "title": "Espejo de Baño de Lujo o Vestidor (Día 4)",
+        "outfit": "Two-piece ribbed knit lounge set: strapless crop top and fitted high-waisted mini skirt",
+        "setting": "Inside an upscale luxury penthouse vanity lounge with polished Italian marble accents, warm vanity lighting, and large frameless designer mirror, completely indoor setting",
+        "pose": "Alluring mirror selfie holding smartphone at chest level, direct captivating heavy-lidded gaze into the mirror reflection, confident subtle coy smile",
+        "captionSlot": "afternoon"
+      },
+      "night": {
+        "title": "Little Dress en Vestidor Antes de Salir (Día 4)",
+        "outfit": "Midnight navy satin mini dress with thin cross-back straps, hugging hips and bare legs",
+        "setting": "Inside an ultra-luxurious modern penthouse dressing room with polished hardwood floors, warm ambient interior lighting, full-length mirror, completely indoor setting, zero outdoor elements, zero city skylines",
+        "pose": "Full-length mirror selfie showing her hourglass curvy figure, holding smartphone in one hand, looking directly at the mirror reflection with a seductive, confident, smoldering gaze",
+        "captionSlot": "night"
+      }
+    },
+    {
+      "day": 5,
+      "early_morning": {
+        "title": "Mañana Íntima en Sofá Lounge (Día 5)",
+        "outfit": "Black satin strapless tube crop top and matching fitted high-waisted lounge shorts",
+        "setting": "Inside a sunlit luxury modern penthouse living room, sitting gracefully on a cream velvet sofa with soft decorative pillows, warm morning indoor sunlight, completely authentic home interior, zero outdoor buildings",
+        "pose": "Intimate close handheld first-person smartphone selfie taken from a flattering high angle looking down at her, arm visibly extended holding the phone, looking up with alluring heavy-lidded eyes and a coquettish smile",
+        "captionSlot": "early_morning"
+      },
+      "late_morning": {
+        "title": "Fitness & Curvas Frente al Espejo (Día 5)",
+        "outfit": "Deep forest green contouring workout leggings and a low-cut strapless crop top showing collarbones",
+        "setting": "Inside a chic luxury penthouse walk-in dressing room with polished hardwood floors, warm recessed LED lighting, and a tall full-length designer mirror, completely authentic indoor interior",
+        "pose": "Full-length mirror selfie, standing gracefully holding her smartphone in one hand at waist level taking the photo, looking at the mirror reflection with a captivating, alluring confident smile",
+        "captionSlot": "late_morning"
+      },
+      "midday": {
+        "title": "OOTD Ceñido en Sala Lounge (Día 5)",
+        "outfit": "Sleek baby blue bodycon mini tube dress accentuating hourglass silhouette and bare shoulders",
+        "setting": "Inside a cozy luxury penthouse living room, sitting on a plush velvet armchair, warm soft interior ambient lighting and gentle indoor shadows, completely authentic home interior",
+        "pose": "High-angle close handheld first-person selfie, arm extended holding the smartphone, head tilted slightly, looking directly into the lens with playful magnetic gaze and parted lips",
+        "captionSlot": "midday"
+      },
+      "afternoon": {
+        "title": "Espejo de Baño de Lujo o Vestidor (Día 5)",
+        "outfit": "Sleek lavender bodycon tube mini dress showing collarbones and natural hourglass curves",
+        "setting": "Inside an upscale luxury penthouse vanity lounge with polished Italian marble accents, warm vanity lighting, and large frameless designer mirror, completely indoor setting",
+        "pose": "Alluring mirror selfie holding smartphone at chest level, direct captivating heavy-lidded gaze into the mirror reflection, confident subtle coy smile",
+        "captionSlot": "afternoon"
+      },
+      "night": {
+        "title": "Little Dress en Vestidor Antes de Salir (Día 5)",
+        "outfit": "Dark wine burgundy bodycon mini dress showing collarbones and sculpted hourglass waist",
+        "setting": "Inside an ultra-luxurious modern penthouse dressing room with polished hardwood floors, warm ambient interior lighting, full-length mirror, completely indoor setting, zero outdoor elements, zero city skylines",
+        "pose": "Full-length mirror selfie showing her hourglass curvy figure, holding smartphone in one hand, looking directly at the mirror reflection with a seductive, confident, smoldering gaze",
+        "captionSlot": "night"
+      }
+    },
+    {
+      "day": 6,
+      "early_morning": {
+        "title": "Mañana Íntima en Sofá Lounge (Día 6)",
+        "outfit": "Soft ivory knit strapless crop top and fitted high-waisted cotton lounge shorts",
+        "setting": "Inside a sunlit luxury modern penthouse living room, sitting gracefully on a cream velvet sofa with soft decorative pillows, warm morning indoor sunlight, completely authentic home interior, zero outdoor buildings",
+        "pose": "Intimate close handheld first-person smartphone selfie taken from a flattering high angle looking down at her, arm visibly extended holding the phone, looking up with alluring heavy-lidded eyes and a coquettish smile",
+        "captionSlot": "early_morning"
+      },
+      "late_morning": {
+        "title": "Fitness & Curvas Frente al Espejo (Día 6)",
+        "outfit": "Burgundy compression athletic tights hugging hips and thighs, paired with a black strapless crop top",
+        "setting": "Inside a chic luxury penthouse walk-in dressing room with polished hardwood floors, warm recessed LED lighting, and a tall full-length designer mirror, completely authentic indoor interior",
+        "pose": "Full-length mirror selfie, standing gracefully holding her smartphone in one hand at waist level taking the photo, looking at the mirror reflection with a captivating, alluring confident smile",
+        "captionSlot": "late_morning"
+      },
+      "midday": {
+        "title": "OOTD Ceñido en Sala Lounge (Día 6)",
+        "outfit": "White micro tennis skirt and a form-fitting strapless black bandeau crop top",
+        "setting": "Inside a cozy luxury penthouse living room, sitting on a plush velvet armchair, warm soft interior ambient lighting and gentle indoor shadows, completely authentic home interior",
+        "pose": "High-angle close handheld first-person selfie, arm extended holding the smartphone, head tilted slightly, looking directly into the lens with playful magnetic gaze and parted lips",
+        "captionSlot": "midday"
+      },
+      "afternoon": {
+        "title": "Espejo de Baño de Lujo o Vestidor (Día 6)",
+        "outfit": "Two-piece black resort bandeau top and high-waisted fitted mini skirt showing bare toned legs",
+        "setting": "Inside an upscale luxury penthouse vanity lounge with polished Italian marble accents, warm vanity lighting, and large frameless designer mirror, completely indoor setting",
+        "pose": "Alluring mirror selfie holding smartphone at chest level, direct captivating heavy-lidded gaze into the mirror reflection, confident subtle coy smile",
+        "captionSlot": "afternoon"
+      },
+      "night": {
+        "title": "Little Dress en Vestidor Antes de Salir (Día 6)",
+        "outfit": "Chic metallic bronze bodycon tube mini dress hugging natural feminine curves",
+        "setting": "Inside an ultra-luxurious modern penthouse dressing room with polished hardwood floors, warm ambient interior lighting, full-length mirror, completely indoor setting, zero outdoor elements, zero city skylines",
+        "pose": "Full-length mirror selfie showing her hourglass curvy figure, holding smartphone in one hand, looking directly at the mirror reflection with a seductive, confident, smoldering gaze",
+        "captionSlot": "night"
+      }
+    },
+    {
+      "day": 7,
+      "early_morning": {
+        "title": "Mañana Íntima en Sofá Lounge (Día 7)",
+        "outfit": "Deep burgundy satin bandeau top and matching fitted lounge shorts showing sculpted waistline",
+        "setting": "Inside a sunlit luxury modern penthouse living room, sitting gracefully on a cream velvet sofa with soft decorative pillows, warm morning indoor sunlight, completely authentic home interior, zero outdoor buildings",
+        "pose": "Intimate close handheld first-person smartphone selfie taken from a flattering high angle looking down at her, arm visibly extended holding the phone, looking up with alluring heavy-lidded eyes and a coquettish smile",
+        "captionSlot": "early_morning"
+      },
+      "late_morning": {
+        "title": "Fitness & Curvas Frente al Espejo (Día 7)",
+        "outfit": "Sleek black high-waisted seamless leggings and a tight pastel pink strapless tube top",
+        "setting": "Inside a chic luxury penthouse walk-in dressing room with polished hardwood floors, warm recessed LED lighting, and a tall full-length designer mirror, completely authentic indoor interior",
+        "pose": "Full-length mirror selfie, standing gracefully holding her smartphone in one hand at waist level taking the photo, looking at the mirror reflection with a captivating, alluring confident smile",
+        "captionSlot": "late_morning"
+      },
+      "midday": {
+        "title": "OOTD Ceñido en Sala Lounge (Día 7)",
+        "outfit": "Tight ribbed olive-green halter mini dress showcasing feminine curves and collarbones",
+        "setting": "Inside a cozy luxury penthouse living room, sitting on a plush velvet armchair, warm soft interior ambient lighting and gentle indoor shadows, completely authentic home interior",
+        "pose": "High-angle close handheld first-person selfie, arm extended holding the smartphone, head tilted slightly, looking directly into the lens with playful magnetic gaze and parted lips",
+        "captionSlot": "midday"
+      },
+      "afternoon": {
+        "title": "Espejo de Baño de Lujo o Vestidor (Día 7)",
+        "outfit": "Form-fitting champagne satin mini dress with thin straps, tightly hugging her waist and hips",
+        "setting": "Inside an upscale luxury penthouse vanity lounge with polished Italian marble accents, warm vanity lighting, and large frameless designer mirror, completely indoor setting",
+        "pose": "Alluring mirror selfie holding smartphone at chest level, direct captivating heavy-lidded gaze into the mirror reflection, confident subtle coy smile",
+        "captionSlot": "afternoon"
+      },
+      "night": {
+        "title": "Little Dress en Vestidor Antes de Salir (Día 7)",
+        "outfit": "Classic little black dress with delicate scoop neckline, tightly fitting her hips and waist",
+        "setting": "Inside an ultra-luxurious modern penthouse dressing room with polished hardwood floors, warm ambient interior lighting, full-length mirror, completely indoor setting, zero outdoor elements, zero city skylines",
+        "pose": "Full-length mirror selfie showing her hourglass curvy figure, holding smartphone in one hand, looking directly at the mirror reflection with a seductive, confident, smoldering gaze",
+        "captionSlot": "night"
+      }
+    }
+  ]
+}

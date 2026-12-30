@@ -1,0 +1,94 @@
+{
+  "projectName": "Rich Girl Club",
+  "handle": "@richgirlclub_xime",
+  "tagline": "Finanzas inteligentes, calma patrimonial y estilo de vida para mujeres que construyen su libertad",
+  "audience": "Mujeres de 20 a 35 años (Quiet Luxury Cálido, Soft Sakura & Modern Founder Editorial)",
+  "timezone": "America/Mexico_City",
+  "timezoneOffset": "-06:00",
+  "dailySchedule": {
+    "morning": {
+      "time": "08:30:00",
+      "format": "carousel_4x5",
+      "category": "Carrusel Educativo / Orden Patrimonial (4:5 IG/FB + 9:16 Video Carrusel TikTok)",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "afternoon": {
+      "time": "13:30:00",
+      "format": "reel_9x16",
+      "category": "Reel Aspiracional (Quiet Luxury / Founder Diaries)",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ]
+    },
+    "night": {
+      "time": "20:30:00",
+      "format": "reel_9x16",
+      "category": "Reel de Consejos Rich Girl (Accionable / Micro-Podcast)",
+      "channels": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ]
+    }
+  },
+  "contentPillars": [
+    "Mentalidad financiera e identidad de abundancia",
+    "Finanzas personales, ahorro y presupuestos inteligentes",
+    "Inversión, retiro y libertad financiera",
+    "Finanzas en pareja y acuerdos patrimoniales",
+    "Contabilidad práctica e impuestos sin estrés",
+    "Negocios remotos, ventas de alto valor y habilidades digitales"
+  ],
+  "visualMood": {
+    "aesthetic": "Quiet Luxury Cálido, Dark Chocolate & Sakura, Twilight Clouds, Modern Founder Editorial",
+    "palettes": {
+      "A_darkChocolateSakura": {
+        "darkChocolate": "#443025",
+        "aloewood": "#7F5836",
+        "milkTea": "#AA7F66",
+        "sakura": "#EC9C9D",
+        "mistyRose": "#F4D5D7"
+      },
+      "B_twilightClouds": {
+        "twilightMauve": "#7E7285",
+        "dustyMauve": "#B38D98",
+        "antiqueRose": "#C98A91",
+        "blushCloud": "#E8B2B8",
+        "roseMist": "#F5DCDE"
+      },
+      "C_espressoCream": {
+        "espresso": "#2C1E18",
+        "warmTaupe": "#8C7260",
+        "oatBeige": "#E8DFD5",
+        "warmCream": "#F7F1E8",
+        "offWhite": "#FAF8F5"
+      },
+      "D_modernFounder": {
+        "softSkyBlue": "#DCEBF7",
+        "deepBurgundy": "#5C212C",
+        "butterYellow": "#F7F1A9",
+        "softPinkUi": "#F4B8D4",
+        "warmCharcoal": "#181615"
+      }
+    },
+    "carouselAspect": "4:5",
+    "reelAspect": "9:16",
+    "reelDurationSec": 10
+  },
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "token": "",
+    "organizationId": "6b03c2e6159681095f52ab5d",
+    "channels": {
+      "tiktok": "6b03c41c8541f09ecb701d21",
+      "facebook": "6b03c33f8541f09ecb7017ad",
+      "instagram": "6b03c3188541f09ecb7016b1"
+    }
+  }
+}

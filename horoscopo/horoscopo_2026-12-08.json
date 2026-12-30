@@ -1,0 +1,172 @@
+{
+  "brand": "Mi Zodiaco Hoy",
+  "handle": "@mizodiacohoy",
+  "dateInfo": {
+    "fullDateText": "Martes, 8 de Diciembre de 2026",
+    "shortDateText": "Martes 8 de Diciembre",
+    "diaSem": "Martes",
+    "diaNum": 8,
+    "mesNom": "Diciembre",
+    "anio": 2026
+  },
+  "astralContent": {
+    "dateTitle": "Martes 8 de Diciembre",
+    "hook": "El universo se mueve con fuerza este Martes 8 de Diciembre. Un cambio de destino y una noticia transformadora impactan directamente en tu signo. Escucha con atención lo que el cosmos tiene preparado para ti.",
+    "signs": [
+      {
+        "monthNumber": 1,
+        "sign": "Capricornio",
+        "symbol": "♑",
+        "dates": "22 Dic - 19 Ene",
+        "element": "Tierra",
+        "prediction": "Una auditoría pendiente o un trámite burocrático se resuelve a tu favor, liberando una suma de dinero que dabas por retenida. En el amor, exiges claridad absoluta y pones límites firmes.",
+        "luckyColor": "Verde esmeralda",
+        "luckyNumber": 42,
+        "shortAdvice": "La disciplina trae recompensas financieras.",
+        "season": "Invierno"
+      },
+      {
+        "monthNumber": 2,
+        "sign": "Acuario",
+        "symbol": "♒",
+        "dates": "20 Ene - 18 Feb",
+        "element": "Aire",
+        "prediction": "Recibes una invitación inesperada para liderar un proyecto tecnológico o digital que cambiará tu rumbo profesional. Alguien de tu pasado intenta regresar, pero tu mirada está puesta en el futuro.",
+        "luckyColor": "Azul eléctrico",
+        "luckyNumber": 19,
+        "shortAdvice": "Apuesta por tu independencia total.",
+        "season": "Invierno"
+      },
+      {
+        "monthNumber": 3,
+        "sign": "Piscis",
+        "symbol": "♓",
+        "dates": "19 Feb - 20 Mar",
+        "element": "Agua",
+        "prediction": "Un sueño premonitorio te revela la verdadera intención de un colega. En el ámbito afectivo, una conversación nocturna disipa todas tus dudas y sella un pacto de complicidad profunda.",
+        "luckyColor": "Violeta profundo",
+        "luckyNumber": 77,
+        "shortAdvice": "Confía ciegamente en tu intuición.",
+        "season": "Invierno"
+      },
+      {
+        "monthNumber": 4,
+        "sign": "Aries",
+        "symbol": "♈",
+        "dates": "21 Mar - 19 Abr",
+        "element": "Fuego",
+        "prediction": "Tu paciencia rinde frutos cuando ese cliente exigente acepta tus condiciones sin rechistar. Un viaje corto relámpago se cruza en tu camino y trae una propuesta económica muy lucrativa.",
+        "luckyColor": "Rojo carmesí",
+        "luckyNumber": 8,
+        "shortAdvice": "Tu liderazgo hoy es imparable.",
+        "season": "Primavera"
+      },
+      {
+        "monthNumber": 5,
+        "sign": "Tauro",
+        "symbol": "♉",
+        "dates": "20 Abr - 20 May",
+        "element": "Tierra",
+        "prediction": "Decides reestructurar tus inversiones inmobiliarias o la economía de tu hogar. Una revelación familiar te otorga la paz mental que buscabas desde hace semanas para avanzar.",
+        "luckyColor": "Terracota",
+        "luckyNumber": 33,
+        "shortAdvice": "Protege tu paz por encima de todo.",
+        "season": "Primavera"
+      },
+      {
+        "monthNumber": 6,
+        "sign": "Géminis",
+        "symbol": "♊",
+        "dates": "21 May - 20 Jun",
+        "element": "Aire",
+        "prediction": "Tu teléfono no deja de sonar con propuestas comerciales atractivas; selecciona solo una para no dispersar tu energía. En el amor, un mensaje inesperado acelera tus latidos.",
+        "luckyColor": "Amarillo sol",
+        "luckyNumber": 55,
+        "shortAdvice": "Enfoca tu mente en una meta.",
+        "season": "Primavera"
+      },
+      {
+        "monthNumber": 7,
+        "sign": "Cáncer",
+        "symbol": "♋",
+        "dates": "21 Jun - 22 Jul",
+        "element": "Agua",
+        "prediction": "Sanación emocional contundente. Dejas ir un resentimiento laboral que te pesaba en los hombros. Una figura de autoridad reconoce públicamente tu esfuerzo y te asigna más responsabilidades.",
+        "luckyColor": "Blanco perla",
+        "luckyNumber": 12,
+        "shortAdvice": "El pasado ya no te define.",
+        "season": "Verano"
+      },
+      {
+        "monthNumber": 8,
+        "sign": "Leo",
+        "symbol": "♌",
+        "dates": "23 Jul - 22 Ago",
+        "element": "Fuego",
+        "prediction": "Tu carisma magnético atrae una oportunidad dorada en el ámbito artístico o de medios. Un gasto impulsivo se presenta, pero logras frenarlo a tiempo para priorizar tus ahorros.",
+        "luckyColor": "Dorado brillante",
+        "luckyNumber": 91,
+        "shortAdvice": "Brilla sin pedir permiso.",
+        "season": "Verano"
+      },
+      {
+        "monthNumber": 9,
+        "sign": "Virgo",
+        "symbol": "♍",
+        "dates": "23 Ago - 22 Sep",
+        "element": "Tierra",
+        "prediction": "Detectas un error en un contrato que nadie más vio, salvando una situación crítica. Tu salud mejora notablemente al cambiar un hábito matutino. Alguien te demuestra su lealtad.",
+        "luckyColor": "Gris plata",
+        "luckyNumber": 4,
+        "shortAdvice": "Tu atención al detalle es infalible.",
+        "season": "Verano"
+      },
+      {
+        "monthNumber": 10,
+        "sign": "Libra",
+        "symbol": "♎",
+        "dates": "23 Sep - 22 Oct",
+        "element": "Aire",
+        "prediction": "Tomas una decisión drástica sobre una sociedad o relación que ya no te aporta crecimiento. El equilibrio regresa a tu vida económica mediante un pago que llega exactamente a tiempo.",
+        "luckyColor": "Rosa pastel",
+        "luckyNumber": 68,
+        "shortAdvice": "Elige tu propia balanza.",
+        "season": "Otoño"
+      },
+      {
+        "monthNumber": 11,
+        "sign": "Escorpio",
+        "symbol": "♏",
+        "dates": "23 Oct - 21 Nov",
+        "element": "Agua",
+        "prediction": "Un secreto sale a la luz y te da el poder absoluto en una negociación tensa. Tu magnetismo atrae a alguien totalmente diferente a tus gustos habituales, generando una chispa inmediata.",
+        "luckyColor": "Negro obsidiana",
+        "luckyNumber": 13,
+        "shortAdvice": "Usa tu poder con sabiduría.",
+        "season": "Otoño"
+      },
+      {
+        "monthNumber": 12,
+        "sign": "Sagitario",
+        "symbol": "♐",
+        "dates": "22 Nov - 21 Dic",
+        "element": "Fuego",
+        "prediction": "Se concretan los trámites para un viaje de larga distancia o un cambio de residencia que llevas meses planeando. Tu optimismo contagia a un equipo que estaba al borde del colapso.",
+        "luckyColor": "Naranja fuego",
+        "luckyNumber": 50,
+        "shortAdvice": "La aventura llama a tu puerta.",
+        "season": "Otoño"
+      }
+    ],
+    "cta": "Comenta 'Hecho está' y tu signo para decretar este cambio energético, y síguenos en @mizodiacohoy para no perderte tu destino diario."
+  },
+  "narrationText": "El universo se mueve con fuerza este Martes 8 de Diciembre. Un cambio de destino y una noticia transformadora impactan directamente en tu signo. Escucha con atención lo que el cosmos tiene preparado para ti. Capricornio. Una auditoría pendiente o un trámite burocrático se resuelve a tu favor, liberando una suma de dinero que dabas por retenida. En el amor, exiges claridad absoluta y pones límites firmes. Tu color de poder es Verde esmeralda, y tu número cósmico el 42. Acuario. Recibes una invitación inesperada para liderar un proyecto tecnológico o digital que cambiará tu rumbo profesional. Alguien de tu pasado intenta regresar, pero tu mirada está puesta en el futuro. Tu color de poder es Azul eléctrico, y tu número cósmico el 19. Piscis. Un sueño premonitorio te revela la verdadera intención de un colega. En el ámbito afectivo, una conversación nocturna disipa todas tus dudas y sella un pacto de complicidad profunda. Tu color de poder es Violeta profundo, y tu número cósmico el 77. Aries. Tu paciencia rinde frutos cuando ese cliente exigente acepta tus condiciones sin rechistar. Un viaje corto relámpago se cruza en tu camino y trae una propuesta económica muy lucrativa. Tu color de poder es Rojo carmesí, y tu número cósmico el 8. Tauro. Decides reestructurar tus inversiones inmobiliarias o la economía de tu hogar. Una revelación familiar te otorga la paz mental que buscabas desde hace semanas para avanzar. Tu color de poder es Terracota, y tu número cósmico el 33. Géminis. Tu teléfono no deja de sonar con propuestas comerciales atractivas; selecciona solo una para no dispersar tu energía. En el amor, un mensaje inesperado acelera tus latidos. Tu color de poder es Amarillo sol, y tu número cósmico el 55. Cáncer. Sanación emocional contundente. Dejas ir un resentimiento laboral que te pesaba en los hombros. Una figura de autoridad reconoce públicamente tu esfuerzo y te asigna más responsabilidades. Tu color de poder es Blanco perla, y tu número cósmico el 12. Leo. Tu carisma magnético atrae una oportunidad dorada en el ámbito artístico o de medios. Un gasto impulsivo se presenta, pero logras frenarlo a tiempo para priorizar tus ahorros. Tu color de poder es Dorado brillante, y tu número cósmico el 91. Virgo. Detectas un error en un contrato que nadie más vio, salvando una situación crítica. Tu salud mejora notablemente al cambiar un hábito matutino. Alguien te demuestra su lealtad. Tu color de poder es Gris plata, y tu número cósmico el 4. Libra. Tomas una decisión drástica sobre una sociedad o relación que ya no te aporta crecimiento. El equilibrio regresa a tu vida económica mediante un pago que llega exactamente a tiempo. Tu color de poder es Rosa pastel, y tu número cósmico el 68. Escorpio. Un secreto sale a la luz y te da el poder absoluto en una negociación tensa. Tu magnetismo atrae a alguien totalmente diferente a tus gustos habituales, generando una chispa inmediata. Tu color de poder es Negro obsidiana, y tu número cósmico el 13. Sagitario. Se concretan los trámites para un viaje de larga distancia o un cambio de residencia que llevas meses planeando. Tu optimismo contagia a un equipo que estaba al borde del colapso. Tu color de poder es Naranja fuego, y tu número cósmico el 50. Comenta 'Hecho está' y tu signo para decretar este cambio energético, y síguenos en @mizodiacohoy para no perderte tu destino diario.",
+  "socialCaption": "🔮 PREDICCIÓN CÓSMICA • MARTES, 8 DE DICIEMBRE DE 2026 ✨\n\nEl cosmos revela las energías que marcarán tu día. Busca tu signo y decreta tu abundancia 👇\n\n♑ CAPRICORNIO: Una auditoría pendiente o un trámite burocrático se resuelve a tu favor, liberando una suma de dinero que dabas por retenida.\n🍀 Color: Verde esmeralda | Nº: 42\n\n♒ ACUARIO: Recibes una invitación inesperada para liderar un proyecto tecnológico o digital que cambiará tu rumbo profesional.\n🍀 Color: Azul eléctrico | Nº: 19\n\n♓ PISCIS: Un sueño premonitorio te revela la verdadera intención de un colega.\n🍀 Color: Violeta profundo | Nº: 77\n\n♈ ARIES: Tu paciencia rinde frutos cuando ese cliente exigente acepta tus condiciones sin rechistar.\n🍀 Color: Rojo carmesí | Nº: 8\n\n♉ TAURO: Decides reestructurar tus inversiones inmobiliarias o la economía de tu hogar.\n🍀 Color: Terracota | Nº: 33\n\n♊ GÉMINIS: Tu teléfono no deja de sonar con propuestas comerciales atractivas; selecciona solo una para no dispersar tu energía.\n🍀 Color: Amarillo sol | Nº: 55\n\n♋ CÁNCER: Sanación emocional contundente.\n🍀 Color: Blanco perla | Nº: 12\n\n♌ LEO: Tu carisma magnético atrae una oportunidad dorada en el ámbito artístico o de medios.\n🍀 Color: Dorado brillante | Nº: 91\n\n♍ VIRGO: Detectas un error en un contrato que nadie más vio, salvando una situación crítica.\n🍀 Color: Gris plata | Nº: 4\n\n♎ LIBRA: Tomas una decisión drástica sobre una sociedad o relación que ya no te aporta crecimiento.\n🍀 Color: Rosa pastel | Nº: 68\n\n♏ ESCORPIO: Un secreto sale a la luz y te da el poder absoluto en una negociación tensa.\n🍀 Color: Negro obsidiana | Nº: 13\n\n♐ SAGITARIO: Se concretan los trámites para un viaje de larga distancia o un cambio de residencia que llevas meses planeando.\n🍀 Color: Naranja fuego | Nº: 50\n\n💫 DECRETO DE HOY:\nComenta \"HECHO ESTÁ\" y tu signo para activar la energía cósmica ✨\n\n⏰ Síguenos en @mizodiacohoy para tu guía diaria a las 6:00 AM CST.\n\n#MiZodiacoHoy #HoroscopoDiario #Astrologia #SignosDelZodiaco #Horoscopo #Zodiaco #PrediccionDiaria",
+  "elementCaptions": {
+    "Fuego": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Martes 8 de Diciembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Tu paciencia rinde frutos cuando ese cliente exigente acepta tus condiciones sin rechistar. Un viaje corto relámpago se cruza en tu camino y trae una propuesta económica muy lucrativa.\n🍀 Color: Rojo carmesí | Nº: 8\n\n♌ LEO: Tu carisma magnético atrae una oportunidad dorada en el ámbito artístico o de medios. Un gasto impulsivo se presenta, pero logras frenarlo a tiempo para priorizar tus ahorros.\n🍀 Color: Dorado brillante | Nº: 91\n\n♐ SAGITARIO: Se concretan los trámites para un viaje de larga distancia o un cambio de residencia que llevas meses planeando. Tu optimismo contagia a un equipo que estaba al borde del colapso.\n🍀 Color: Naranja fuego | Nº: 50\n\n💫 DECRETO DE FUEGO:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Tierra": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Martes 8 de Diciembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Una auditoría pendiente o un trámite burocrático se resuelve a tu favor, liberando una suma de dinero que dabas por retenida. En el amor, exiges claridad absoluta y pones límites firmes.\n🍀 Color: Verde esmeralda | Nº: 42\n\n♉ TAURO: Decides reestructurar tus inversiones inmobiliarias o la economía de tu hogar. Una revelación familiar te otorga la paz mental que buscabas desde hace semanas para avanzar.\n🍀 Color: Terracota | Nº: 33\n\n♍ VIRGO: Detectas un error en un contrato que nadie más vio, salvando una situación crítica. Tu salud mejora notablemente al cambiar un hábito matutino. Alguien te demuestra su lealtad.\n🍀 Color: Gris plata | Nº: 4\n\n💫 DECRETO DE TIERRA:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Aire": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Martes 8 de Diciembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Recibes una invitación inesperada para liderar un proyecto tecnológico o digital que cambiará tu rumbo profesional. Alguien de tu pasado intenta regresar, pero tu mirada está puesta en el futuro.\n🍀 Color: Azul eléctrico | Nº: 19\n\n♊ GÉMINIS: Tu teléfono no deja de sonar con propuestas comerciales atractivas; selecciona solo una para no dispersar tu energía. En el amor, un mensaje inesperado acelera tus latidos.\n🍀 Color: Amarillo sol | Nº: 55\n\n♎ LIBRA: Tomas una decisión drástica sobre una sociedad o relación que ya no te aporta crecimiento. El equilibrio regresa a tu vida económica mediante un pago que llega exactamente a tiempo.\n🍀 Color: Rosa pastel | Nº: 68\n\n💫 DECRETO DE AIRE:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Agua": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Martes 8 de Diciembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: Un sueño premonitorio te revela la verdadera intención de un colega. En el ámbito afectivo, una conversación nocturna disipa todas tus dudas y sella un pacto de complicidad profunda.\n🍀 Color: Violeta profundo | Nº: 77\n\n♋ CÁNCER: Sanación emocional contundente. Dejas ir un resentimiento laboral que te pesaba en los hombros. Una figura de autoridad reconoce públicamente tu esfuerzo y te asigna más responsabilidades.\n🍀 Color: Blanco perla | Nº: 12\n\n♏ ESCORPIO: Un secreto sale a la luz y te da el poder absoluto en una negociación tensa. Tu magnetismo atrae a alguien totalmente diferente a tus gustos habituales, generando una chispa inmediata.\n🍀 Color: Negro obsidiana | Nº: 13\n\n💫 DECRETO DE AGUA:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco"
+  },
+  "generatedAt": "2026-12-08T00:33:01.778Z"
+}

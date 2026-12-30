@@ -1,0 +1,77 @@
+name: Ximena Clothes 100% Cloud Autopilot
+
+on:
+  schedule:
+    # 1. Principal nocturna (02:30 CST / 08:30 UTC): genera y programa los 3 posts del día (09:00, 14:00, 20:00 CST)
+    - cron: '30 8 * * *'
+    # 2. Watchdog matutino (06:35 CST / 12:35 UTC): respaldo antes del Reel de las 09:00 AM CST
+    - cron: '35 12 * * *'
+    # 3. Watchdog mediodía (11:50 CST / 17:50 UTC): respaldo antes de las 14:00 y 20:00 CST
+    - cron: '50 17 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Fecha objetivo YYYY-MM-DD (vacío = hoy en America/Mexico_City)'
+        required: false
+        default: ''
+
+concurrency:
+  group: ximena-clothes-autopilot
+  cancel-in-progress: false
+
+jobs:
+  autopilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 Clonar Repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 📦 Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: 🎥 Instalar FFmpeg, Fuentes y Chromium Headless
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium-browser >/dev/null 2>&1 && ! command -v chromium >/dev/null 2>&1; then
+            sudo apt-get install -y -qq chromium-browser || sudo apt-get install -y -qq chromium
+          fi
+
+      - name: 📥 Instalar Dependencias Node
+        run: npm install --omit=optional
+
+      - name: 📡 Actualizar Radar Gratuito de Tendencias
+        run: node ximena-clothes/trends-updater.js || true
+
+      - name: ✨ Generar y Programar 3 Posts del Día en Buffer
+        env:
+          XIMENA_BUFFER_TOKEN: ${{ secrets.XIMENA_BUFFER_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            node ximena-clothes/cloud-autopilot.js --date=${{ github.event.inputs.date }}
+          else
+            node ximena-clothes/cloud-autopilot.js
+          fi
+
+      - name: 💾 Persistir Estado en Git
+        run: |
+          git config --global user.name "Ximena Clothes Cloud Bot"
+          git config --global user.email "ximena.clothes03@gmail.com"
+          git pull --rebase origin main || true
+          git add ximena-clothes/content_calendar.json ximena-clothes/trends_latest.json
+          if git diff --staged --quiet; then
+            echo "Sin cambios pendientes."
+          else
+            git commit -m "chore(ximena-clothes): programar lote diario en Buffer [skip ci]"
+            git push origin main
+          fi

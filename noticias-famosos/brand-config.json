@@ -1,0 +1,119 @@
+{
+  "projectName": "Radar Chismecito",
+  "handle": "@radarchismecito",
+  "tagline": "Tu radar 24/7 de exclusivas, alfombra roja y polémica de celebridades",
+  "watermarkText": "Radar Chismecito",
+  "branding": {
+    "colors": {
+      "primary": "#FF007F",
+      "accent": "#FFE600",
+      "darkBackground": "#111115",
+      "text": "#FFFFFF"
+    },
+    "typography": {
+      "headline": "Impact / Montserrat Black / Bebas Neue",
+      "badge": "Montserrat Bold Upper"
+    }
+  },
+  "profiles": {
+    "facebook": {
+      "pageName": "Radar Chismecito",
+      "bio": "📡 Tu radar 24/7 del espectáculo. Exclusivas, alfombra roja, dramas virales y todo lo que tus famosos favoritos no quieren que sepas. ¡El chisme con pruebas! ☕✨",
+      "category": "Sitio web de noticias y medios de comunicación"
+    },
+    "instagram": {
+      "username": "@radarchismecito",
+      "bio": "📡 Tu radar 24/7 del espectáculo y cultura pop\n🔥 Exclusivas • Alfombra Roja • Polémica\n☕ El chismecito caliente todos los días\n👇 ¡Entérate de la última bomba aquí!",
+      "linkPlaceholder": "https://linktr.ee/radarchismecito"
+    },
+    "tiktok": {
+      "username": "@radarchismecito",
+      "bio": "📡 El chismecito de tus famosos en 60 segundos. Primicias, drama y alfombra roja 🍿✨"
+    }
+  },
+  "scheduleSlots": [
+    {
+      "time": "06:00",
+      "label": "Madrugada (06:00 AM CST)",
+      "pillar": "MADRUGUETE_FARANDULA",
+      "description": "La primera primicia antes que nadie se despierte"
+    },
+    {
+      "time": "08:00",
+      "label": "Mañana (08:00 AM CST)",
+      "pillar": "DESAYUNO_CON_VENENO",
+      "description": "La noticia bomba con la que abren los matutinos"
+    },
+    {
+      "time": "10:00",
+      "label": "Media Mañana (10:00 AM CST)",
+      "pillar": "BOMBA_MATUTINA",
+      "description": "Exclusiva viral de última hora"
+    },
+    {
+      "time": "12:00",
+      "label": "Mediodía (12:00 PM CST)",
+      "pillar": "FUEGO_DEL_MEDIODIA",
+      "description": "Declaraciones, respuestas y audios filtrados"
+    },
+    {
+      "time": "14:00",
+      "label": "Sobremesa (02:00 PM CST)",
+      "pillar": "SOBREMESA_DE_FAMOSOS",
+      "description": "Paparazzis, romances y rupturas inesperadas"
+    },
+    {
+      "time": "16:00",
+      "label": "Tarde (04:00 PM CST)",
+      "pillar": "POLEMICA_DE_LA_TARDE",
+      "description": "Escándalos en redes, pleitos y revelaciones"
+    },
+    {
+      "time": "18:00",
+      "label": "Hora Pico (06:00 PM CST)",
+      "pillar": "HORA_PICO_VIRAL",
+      "description": "El tema del que todo el mundo está hablando al salir del trabajo"
+    },
+    {
+      "time": "20:00",
+      "label": "Prime Time (08:00 PM CST)",
+      "pillar": "ALFOMBRA_ROJA_Y_GLAMOUR",
+      "description": "Conciertos, cine, alfombra roja y looks estelares"
+    },
+    {
+      "time": "22:00",
+      "label": "Noche (10:00 PM CST)",
+      "pillar": "CIERRE_CANDENTE_NOCTURNO",
+      "description": "Debate nocturno y el chisme más explosivo para cerrar el día"
+    }
+  ],
+  "format": "REELS_VERTICALES_9_16",
+  "satellites": {
+    "count": 1,
+    "delayMinutes": 60
+  },
+  "editorialStyle": {
+    "headlineBadge": "ÚLTIMA HORA • RADAR CHISMECITO",
+    "tone": "Periodismo de entretenimiento dinámico, polémico, directo y atrapante",
+    "callToAction": "¡Pásale este video a tu amix más chismosa y déjame tu teoría en los comentarios! 👇",
+    "hashtags": [
+      "#RadarChismecito",
+      "#Famosos",
+      "#Farandula",
+      "#ChismeViral",
+      "#Espectaculos",
+      "#Celebridades",
+      "#NoticiasDeFamosos"
+    ]
+  },
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "token": "",
+    "organizationId": "6b03874a40458756add8090c",
+    "channels": {
+      "instagram": "6b0397668541f09ecb6e53a4",
+      "facebook": "6b0397858541f09ecb6e5474",
+      "tiktok": "6b03979c8541f09ecb6e5541"
+    }
+  }
+}

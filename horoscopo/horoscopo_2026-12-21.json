@@ -1,0 +1,172 @@
+{
+  "brand": "Mi Zodiaco Hoy",
+  "handle": "@mizodiacohoy",
+  "dateInfo": {
+    "fullDateText": "Lunes, 21 de Diciembre de 2026",
+    "shortDateText": "Lunes 21 de Diciembre",
+    "diaSem": "Lunes",
+    "diaNum": 21,
+    "mesNom": "Diciembre",
+    "anio": 2026
+  },
+  "astralContent": {
+    "dateTitle": "Lunes 21 de Diciembre",
+    "hook": "La energía de este lunes rompe todas las reglas: una verdad sale a la luz y cambia el juego para tu signo.",
+    "signs": [
+      {
+        "monthNumber": 1,
+        "sign": "Capricornio",
+        "symbol": "♑",
+        "dates": "22 Dic - 19 Ene",
+        "element": "Tierra",
+        "prediction": "Un documento o contrato laboral que dabas por estancado avanza de forma sorpresiva a tu favor. Alguien de tu pasado intenta regresar, pero tu madurez exige hechos reales y no promesas vacías.",
+        "luckyColor": "Verde esmeralda",
+        "luckyNumber": 48,
+        "shortAdvice": "Firma solo con total seguridad.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 2,
+        "sign": "Acuario",
+        "symbol": "♒",
+        "dates": "20 Ene - 18 Feb",
+        "element": "Aire",
+        "prediction": "Tu magnetismo personal está en su punto máximo; una conversación casual en redes o en la calle se transforma en una propuesta de negocio inesperada. No dejes que el miedo al qué dirán frene tu libertad financiera.",
+        "luckyColor": "Turquesa eléctrico",
+        "luckyNumber": 19,
+        "shortAdvice": "Di que sí a lo nuevo.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 3,
+        "sign": "Piscis",
+        "symbol": "♓",
+        "dates": "19 Feb - 20 Mar",
+        "element": "Agua",
+        "prediction": "Una corazonada nocturna te revela la verdadera intención de una amistad cercana. En el amor, un giro inesperado disipa las dudas y te demuestra que por fin estás recibiendo la reciprocidad que mereces.",
+        "luckyColor": "Violeta profundo",
+        "luckyNumber": 33,
+        "shortAdvice": "Confía ciegamente en tu intuición.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 4,
+        "sign": "Aries",
+        "symbol": "♈",
+        "dates": "21 Mar - 19 Abr",
+        "element": "Fuego",
+        "prediction": "Una crítica malintencionada de un compañero de trabajo se convierte en tu mejor trampolín para destacar. Tu iniciativa resolutiva hoy atrae una ganancia económica extra que no tenías presupuestada.",
+        "luckyColor": "Rojo carmesí",
+        "luckyNumber": 7,
+        "shortAdvice": "Usa el enojo como motor.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 5,
+        "sign": "Tauro",
+        "symbol": "♉",
+        "dates": "20 Abr - 20 May",
+        "element": "Tierra",
+        "prediction": "Un ingreso económico sorpresivo alivia por completo la tensión de tus finanzas. En el plano afectivo, una charla sincera pone fin a un malentendido prolongado y restaura la paz en tu hogar.",
+        "luckyColor": "Marrón chocolate",
+        "luckyNumber": 52,
+        "shortAdvice": "Disfruta el fruto de tu esfuerzo.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 6,
+        "sign": "Géminis",
+        "symbol": "♊",
+        "dates": "21 May - 20 Jun",
+        "element": "Aire",
+        "prediction": "Tu habilidad para comunicar te abre puertas con personas de influencia. Una noticia repentina sobre un viaje o mudanza altera tus planes, pero te coloca exactamente en el camino correcto hacia tu expansión.",
+        "luckyColor": "Amarillo oro",
+        "luckyNumber": 84,
+        "shortAdvice": "Adapta tu agenda sin estresar.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 7,
+        "sign": "Cáncer",
+        "symbol": "♋",
+        "dates": "21 Jun - 22 Jul",
+        "element": "Agua",
+        "prediction": "Un secreto familiar o laboral sale a la luz, liberándote de una carga emocional pesada. En el amor, alguien demuestra con acciones contundentes el valor que tiene para ti; déjate cuidar sin reservas.",
+        "luckyColor": "Plata brillante",
+        "luckyNumber": 12,
+        "shortAdvice": "Suelta el control y descansa.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 8,
+        "sign": "Leo",
+        "symbol": "♌",
+        "dates": "23 Jul - 22 Ago",
+        "element": "Fuego",
+        "prediction": "Una oportunidad de liderazgo brilla frente a ti; alguien con poder nota tu talento y te ofrece un rol protagónico. En lo sentimental, evita caer en provocaciones y elige la elegancia del silencio.",
+        "luckyColor": "Dorado solar",
+        "luckyNumber": 91,
+        "shortAdvice": "Brilla sin pedir permiso.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 9,
+        "sign": "Virgo",
+        "symbol": "♍",
+        "dates": "23 Ago - 22 Sep",
+        "element": "Tierra",
+        "prediction": "Un error administrativo del pasado se resuelve por fin a tu favor, devolviéndote la tranquilidad. Tu enfoque detallista hoy descubre una oportunidad de ahorro o inversión que protegerá tu patrimonio.",
+        "luckyColor": "Azul marino",
+        "luckyNumber": 26,
+        "shortAdvice": "Revisa cada letra pequeña hoy.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 10,
+        "sign": "Libra",
+        "symbol": "♎",
+        "dates": "23 Sep - 22 Oct",
+        "element": "Aire",
+        "prediction": "Una decisión pendiente sobre tu entorno social o pareja se toma hoy de manera definitiva. Tu encanto natural atrae una propuesta romántica inesperada que reavivará tu ilusión y alegría.",
+        "luckyColor": "Rosa pastel",
+        "luckyNumber": 65,
+        "shortAdvice": "Elige tu propia paz mental.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 11,
+        "sign": "Escorpio",
+        "symbol": "♏",
+        "dates": "23 Oct - 21 Nov",
+        "element": "Agua",
+        "prediction": "Caen las caretas: descubres la verdadera cara de alguien que fingía ser tu aliado. Esta revelación te da el poder absoluto para reestructurar tus proyectos y asegurar una ganancia financiera muy jugosa.",
+        "luckyColor": "Negro azabache",
+        "luckyNumber": 77,
+        "shortAdvice": "Usa tu poder con sabiduría.",
+        "fecha": "21 de Diciembre de 2026"
+      },
+      {
+        "monthNumber": 12,
+        "sign": "Sagitario",
+        "symbol": "♐",
+        "dates": "22 Nov - 21 Dic",
+        "element": "Fuego",
+        "prediction": "La abundancia sorpresiva toca a tu puerta a través de un pago pendiente o un regalo inesperado. Tu espíritu aventurero te impulsa a planear un cambio radical de aires que transformará tu futuro próximo.",
+        "luckyColor": "Naranja fuego",
+        "luckyNumber": 3,
+        "shortAdvice": "Expande tus horizontes sin miedo.",
+        "fecha": "21 de Diciembre de 2026"
+      }
+    ],
+    "cta": "Comenta 'Hecho está' con tu signo, comparte este video con alguien que necesite esta señal y sigue a Mi Zodiaco Hoy."
+  },
+  "narrationText": "La energía de este lunes rompe todas las reglas: una verdad sale a la luz y cambia el juego para tu signo. Capricornio. Un documento o contrato laboral que dabas por estancado avanza de forma sorpresiva a tu favor. Alguien de tu pasado intenta regresar, pero tu madurez exige hechos reales y no promesas vacías. Tu color de poder es Verde esmeralda, y tu número cósmico el 48. Acuario. Tu magnetismo personal está en su punto máximo; una conversación casual en redes o en la calle se transforma en una propuesta de negocio inesperada. No dejes que el miedo al qué dirán frene tu libertad financiera. Tu color de poder es Turquesa eléctrico, y tu número cósmico el 19. Piscis. Una corazonada nocturna te revela la verdadera intención de una amistad cercana. En el amor, un giro inesperado disipa las dudas y te demuestra que por fin estás recibiendo la reciprocidad que mereces. Tu color de poder es Violeta profundo, y tu número cósmico el 33. Aries. Una crítica malintencionada de un compañero de trabajo se convierte en tu mejor trampolín para destacar. Tu iniciativa resolutiva hoy atrae una ganancia económica extra que no tenías presupuestada. Tu color de poder es Rojo carmesí, y tu número cósmico el 7. Tauro. Un ingreso económico sorpresivo alivia por completo la tensión de tus finanzas. En el plano afectivo, una charla sincera pone fin a un malentendido prolongado y restaura la paz en tu hogar. Tu color de poder es Marrón chocolate, y tu número cósmico el 52. Géminis. Tu habilidad para comunicar te abre puertas con personas de influencia. Una noticia repentina sobre un viaje o mudanza altera tus planes, pero te coloca exactamente en el camino correcto hacia tu expansión. Tu color de poder es Amarillo oro, y tu número cósmico el 84. Cáncer. Un secreto familiar o laboral sale a la luz, liberándote de una carga emocional pesada. En el amor, alguien demuestra con acciones contundentes el valor que tiene para ti; déjate cuidar sin reservas. Tu color de poder es Plata brillante, y tu número cósmico el 12. Leo. Una oportunidad de liderazgo brilla frente a ti; alguien con poder nota tu talento y te ofrece un rol protagónico. En lo sentimental, evita caer en provocaciones y elige la elegancia del silencio. Tu color de poder es Dorado solar, y tu número cósmico el 91. Virgo. Un error administrativo del pasado se resuelve por fin a tu favor, devolviéndote la tranquilidad. Tu enfoque detallista hoy descubre una oportunidad de ahorro o inversión que protegerá tu patrimonio. Tu color de poder es Azul marino, y tu número cósmico el 26. Libra. Una decisión pendiente sobre tu entorno social o pareja se toma hoy de manera definitiva. Tu encanto natural atrae una propuesta romántica inesperada que reavivará tu ilusión y alegría. Tu color de poder es Rosa pastel, y tu número cósmico el 65. Escorpio. Caen las caretas: descubres la verdadera cara de alguien que fingía ser tu aliado. Esta revelación te da el poder absoluto para reestructurar tus proyectos y asegurar una ganancia financiera muy jugosa. Tu color de poder es Negro azabache, y tu número cósmico el 77. Sagitario. La abundancia sorpresiva toca a tu puerta a través de un pago pendiente o un regalo inesperado. Tu espíritu aventurero te impulsa a planear un cambio radical de aires que transformará tu futuro próximo. Tu color de poder es Naranja fuego, y tu número cósmico el 3. Comenta 'Hecho está' con tu signo, comparte este video con alguien que necesite esta señal y sigue a Mi Zodiaco Hoy.",
+  "socialCaption": "🔮 PREDICCIÓN CÓSMICA • LUNES, 21 DE DICIEMBRE DE 2026 ✨\n\nEl cosmos revela las energías que marcarán tu día. Busca tu signo y decreta tu abundancia 👇\n\n♑ CAPRICORNIO: Un documento o contrato laboral que dabas por estancado avanza de forma sorpresiva a tu favor.\n🍀 Color: Verde esmeralda | Nº: 48\n\n♒ ACUARIO: Tu magnetismo personal está en su punto máximo; una conversación casual en redes o en la calle se transforma en una propuesta de negocio inesperada.\n🍀 Color: Turquesa eléctrico | Nº: 19\n\n♓ PISCIS: Una corazonada nocturna te revela la verdadera intención de una amistad cercana.\n🍀 Color: Violeta profundo | Nº: 33\n\n♈ ARIES: Una crítica malintencionada de un compañero de trabajo se convierte en tu mejor trampolín para destacar.\n🍀 Color: Rojo carmesí | Nº: 7\n\n♉ TAURO: Un ingreso económico sorpresivo alivia por completo la tensión de tus finanzas.\n🍀 Color: Marrón chocolate | Nº: 52\n\n♊ GÉMINIS: Tu habilidad para comunicar te abre puertas con personas de influencia.\n🍀 Color: Amarillo oro | Nº: 84\n\n♋ CÁNCER: Un secreto familiar o laboral sale a la luz, liberándote de una carga emocional pesada.\n🍀 Color: Plata brillante | Nº: 12\n\n♌ LEO: Una oportunidad de liderazgo brilla frente a ti; alguien con poder nota tu talento y te ofrece un rol protagónico.\n🍀 Color: Dorado solar | Nº: 91\n\n♍ VIRGO: Un error administrativo del pasado se resuelve por fin a tu favor, devolviéndote la tranquilidad.\n🍀 Color: Azul marino | Nº: 26\n\n♎ LIBRA: Una decisión pendiente sobre tu entorno social o pareja se toma hoy de manera definitiva.\n🍀 Color: Rosa pastel | Nº: 65\n\n♏ ESCORPIO: Caen las caretas: descubres la verdadera cara de alguien que fingía ser tu aliado.\n🍀 Color: Negro azabache | Nº: 77\n\n♐ SAGITARIO: La abundancia sorpresiva toca a tu puerta a través de un pago pendiente o un regalo inesperado.\n🍀 Color: Naranja fuego | Nº: 3\n\n💫 DECRETO DE HOY:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para activar tu energía ✨\n🔁 Compártelo con alguien que necesite escuchar su señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu guía diaria a las 6:00 AM CST.\n\n#MiZodiacoHoy #HoroscopoDiario #Astrologia #SignosDelZodiaco #Horoscopo #Zodiaco #PrediccionDiaria",
+  "elementCaptions": {
+    "Fuego": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Lunes 21 de Diciembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Una crítica malintencionada de un compañero de trabajo se convierte en tu mejor trampolín para destacar. Tu iniciativa resolutiva hoy atrae una ganancia económica extra que no tenías presupuestada.\n🍀 Color: Rojo carmesí | Nº: 7\n\n♌ LEO: Una oportunidad de liderazgo brilla frente a ti; alguien con poder nota tu talento y te ofrece un rol protagónico. En lo sentimental, evita caer en provocaciones y elige la elegancia del silencio.\n🍀 Color: Dorado solar | Nº: 91\n\n♐ SAGITARIO: La abundancia sorpresiva toca a tu puerta a través de un pago pendiente o un regalo inesperado. Tu espíritu aventurero te impulsa a planear un cambio radical de aires que transformará tu futuro próximo.\n🍀 Color: Naranja fuego | Nº: 3\n\n💫 DECRETO DE FUEGO:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n🔁 Mándaselo a alguien de Aries, Leo, Sagitario que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Tierra": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Lunes 21 de Diciembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Un documento o contrato laboral que dabas por estancado avanza de forma sorpresiva a tu favor. Alguien de tu pasado intenta regresar, pero tu madurez exige hechos reales y no promesas vacías.\n🍀 Color: Verde esmeralda | Nº: 48\n\n♉ TAURO: Un ingreso económico sorpresivo alivia por completo la tensión de tus finanzas. En el plano afectivo, una charla sincera pone fin a un malentendido prolongado y restaura la paz en tu hogar.\n🍀 Color: Marrón chocolate | Nº: 52\n\n♍ VIRGO: Un error administrativo del pasado se resuelve por fin a tu favor, devolviéndote la tranquilidad. Tu enfoque detallista hoy descubre una oportunidad de ahorro o inversión que protegerá tu patrimonio.\n🍀 Color: Azul marino | Nº: 26\n\n💫 DECRETO DE TIERRA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n🔁 Mándaselo a alguien de Capricornio, Tauro, Virgo que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Aire": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Lunes 21 de Diciembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Tu magnetismo personal está en su punto máximo; una conversación casual en redes o en la calle se transforma en una propuesta de negocio inesperada. No dejes que el miedo al qué dirán frene tu libertad financiera.\n🍀 Color: Turquesa eléctrico | Nº: 19\n\n♊ GÉMINIS: Tu habilidad para comunicar te abre puertas con personas de influencia. Una noticia repentina sobre un viaje o mudanza altera tus planes, pero te coloca exactamente en el camino correcto hacia tu expansión.\n🍀 Color: Amarillo oro | Nº: 84\n\n♎ LIBRA: Una decisión pendiente sobre tu entorno social o pareja se toma hoy de manera definitiva. Tu encanto natural atrae una propuesta romántica inesperada que reavivará tu ilusión y alegría.\n🍀 Color: Rosa pastel | Nº: 65\n\n💫 DECRETO DE AIRE:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n🔁 Mándaselo a alguien de Acuario, Géminis, Libra que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Agua": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Lunes 21 de Diciembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: Una corazonada nocturna te revela la verdadera intención de una amistad cercana. En el amor, un giro inesperado disipa las dudas y te demuestra que por fin estás recibiendo la reciprocidad que mereces.\n🍀 Color: Violeta profundo | Nº: 33\n\n♋ CÁNCER: Un secreto familiar o laboral sale a la luz, liberándote de una carga emocional pesada. En el amor, alguien demuestra con acciones contundentes el valor que tiene para ti; déjate cuidar sin reservas.\n🍀 Color: Plata brillante | Nº: 12\n\n♏ ESCORPIO: Caen las caretas: descubres la verdadera cara de alguien que fingía ser tu aliado. Esta revelación te da el poder absoluto para reestructurar tus proyectos y asegurar una ganancia financiera muy jugosa.\n🍀 Color: Negro azabache | Nº: 77\n\n💫 DECRETO DE AGUA:\n💬 Comenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n🔁 Mándaselo a alguien de Piscis, Cáncer, Escorpio que necesite esta señal hoy.\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco"
+  },
+  "generatedAt": "2026-12-21T12:00:21.391Z"
+}

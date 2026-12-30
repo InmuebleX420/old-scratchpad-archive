@@ -1,0 +1,63 @@
+{
+  "projectName": "Modelo Influencer IA",
+  "persona": {
+    "name": "Cami Ferrari",
+    "handle": "@soycamiferrari",
+    "age": 24,
+    "nationality": "Latina / Mexicana",
+    "niche": "Estilo de vida, fitness, moda sexy, bikinis y viajes",
+    "personality": "Seductora, cercana, auténtica, disciplinada y motivadora",
+    "referenceImage": "assets/cami_ferrari_reference.jpg",
+    "identityConfig": "identity.json"
+  },
+  "dailyPostsCount": 5,
+  "scheduleSlots": [
+    {
+      "time": "08:00",
+      "slotKey": "early_morning",
+      "label": "Madrugada / Despertando (08:00 AM CST)",
+      "theme": "Cama, pijama corta de seda o algodón, despertar natural, café matutino"
+    },
+    {
+      "time": "11:30",
+      "slotKey": "late_morning",
+      "label": "Mañana / Fitness (11:30 AM CST)",
+      "theme": "Gimnasio boutique, yoga pants ceñidos, top deportivo escotado, post-workout glow"
+    },
+    {
+      "time": "14:30",
+      "slotKey": "midday",
+      "label": "Mediodía / OOTD (02:30 PM CST)",
+      "theme": "Outfit revelador de día: mini shorts de mezclilla, faldas cortas de tenis, paseo"
+    },
+    {
+      "time": "18:00",
+      "slotKey": "afternoon",
+      "label": "Tarde / Golden Hour (06:00 PM CST)",
+      "theme": "Atardecer dorado en terraza, café aesthetic o bikini en piscina de lujo"
+    },
+    {
+      "time": "21:30",
+      "slotKey": "night",
+      "label": "Noche / Salida o Relax (09:30 PM CST)",
+      "theme": "Little Black Dress escotado, vestido ceñido en rooftop, cena o lounge set en sofá"
+    }
+  ],
+  "format": "REEL_VERTICAL_9_16",
+  "visualPipeline": {
+    "consistencyMethod": "MASTER_SEED_AND_LORA",
+    "aspectRatio": "9:16",
+    "videoStyle": "STATIC_PHOTO_REEL",
+    "musicGenre": "TRENDING_LOFI_POP"
+  },
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "token": "",
+    "organizationId": "6b03a09bc16256a90a110fe9",
+    "channels": {
+      "instagram": "6b03a4f18541f09ecb6ed701",
+      "facebook": "6b03a62c8541f09ecb6ee031",
+      "tiktok": "6b03a64f8541f09ecb6ee123"
+    }
+  }
+}

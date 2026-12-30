@@ -1,0 +1,375 @@
+{
+  "current_pillar_index": 0,
+  "pillars_order": [
+    "catalogo_inmuebles",
+    "construccion_personalizada",
+    "video_blog",
+    "autoridad_marca"
+  ],
+  "construccion_personalizada": [
+    {
+      "id": "cp_01_app_clientes",
+      "titulo": "App para Clientes: Supervisión de Obra en tu Celular",
+      "tag": "CONSTRUCCIÓN • TECNOLOGÍA",
+      "headline": "Bitácora Digital en Tiempo Real",
+      "sub1": "Fotos semanales supervisadas por DRO",
+      "sub2": "Control de avances por etapa",
+      "url": "https://www.inmueblex.com.mx/construccion",
+      "script_scenes": [
+        {
+          "speech": "Construir tu casa no debe ser un dolor de cabeza. En InmuebleX supervisas cada avance desde tu celular con nuestra App para clientes.",
+          "tag": "APP INMUEBLEX",
+          "title": "Supervisión Digital en Obra",
+          "sub1": "Control de Avance desde tu Celular",
+          "sub2": "Transparencia Total de Obra"
+        },
+        {
+          "speech": "Recibe reportes semanales con fotografías de alta resolución avaladas directamente por el Director Responsable de Obra.",
+          "tag": "SUPERVISIÓN DRO",
+          "title": "Bitácora Semanal Verificada",
+          "sub1": "Reportes Fotográficos por Etapa",
+          "sub2": "Validación Técnica Oficial"
+        },
+        {
+          "speech": "Revisa calendario de obra, estimaciones y cumplimiento de contrato en tiempo real sin sorpresas ni retrasos.",
+          "tag": "CONTROL TOTAL",
+          "title": "Calendario y Entregas en Línea",
+          "sub1": "Seguimiento Financiero y Físico",
+          "sub2": "Cero Incertidumbre"
+        },
+        {
+          "speech": "Cotiza tu proyecto a precio alzado con IVA incluido en segundos en inmueblex.com.mx diagonal construccion o contáctanos por WhatsApp al 442 376 4776.",
+          "tag": "INMUEBLEX CONSTRUCCIÓN",
+          "title": "Cotiza en Segundos",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx/construccion"
+        }
+      ],
+      "copy": "📲 App InmuebleX: Supervisión de obra en tiempo real desde tu celular.\n\nUno de los mayores riesgos al construir una casa es la falta de transparencia en los avances y la ausencia de supervisión técnica calificada.\n\nEn InmuebleX División Arquitectura y Construcción transformamos la experiencia de obra con tecnología:\n• Bitácora Digital en tiempo real: Monitorea el progreso físico de tu casa desde cualquier dispositivo.\n• Reportes semanales fotográficos: Supervisión avalada por Director Responsable de Obra (DRO).\n• Cumplimiento contractual garantizado: Seguimiento estricto a calendario de obra y especificaciones técnicas.\n• Contrato a Precio Alzado con IVA incluido: Cero cobros sorpresa ni ajustes imprevistos.\n\n📍 Cobertura de construcción: Querétaro, El Marqués, Corregidora y Juriquilla.\n📲 Consulta y asesoría técnica directa vía WhatsApp: 442 376 4776\n🌐 Cotiza tu proyecto en segundos: https://www.inmueblex.com.mx/construccion\n\nTodos los proyectos se formalizan con contrato a precio alzado por escrito y respaldo jurídico integral.\n\n#InmuebleX #ConstruccionQueretaro #AppInmuebleX #ArquitecturaQueretaro #ContratoPrecioAlzado #SupervisionDRO #Queretaro"
+    },
+    {
+      "id": "cp_02_cotizador_segundos",
+      "titulo": "Cotizador Online en Segundos con Precios Claros por m²",
+      "tag": "COTIZADOR ONLINE",
+      "headline": "Presupuesto Real por Metro Cuadrado",
+      "sub1": "Paquetes desde $12,827/m² con IVA",
+      "sub2": "Contrato a Precio Alzado",
+      "url": "https://www.inmueblex.com.mx/construccion",
+      "script_scenes": [
+        {
+          "speech": "Descubre cuánto cuesta construir la casa que necesitas en Querétaro con nuestro cotizador en línea en segundos.",
+          "tag": "COTIZADOR ONLINE",
+          "title": "Cotiza en Segundos",
+          "sub1": "Cálculo Paramétrico en Tiempo Real",
+          "sub2": "inmueblex.com.mx/construccion"
+        },
+        {
+          "speech": "Paquetes transparentes con IVA incluido: Obra Gris desde 12 mil 827 pesos por metro cuadrado, Básico desde 16 mil 763 y Residencial desde 21 mil 136.",
+          "tag": "PAQUETES POR M²",
+          "title": "Costos Transparentes con IVA",
+          "sub1": "Obra Gris: $12,827/m² • Básico: $16,763/m²",
+          "sub2": "Residencial: $21,136/m² • Luxury: $23,177/m²"
+        },
+        {
+          "speech": "Calcula bardeo perimetral, alberca, terrazas y acabados con total certeza financiera y contrato a precio alzado.",
+          "tag": "PRESUPUESTO FIJO",
+          "title": "Contrato a Precio Alzado",
+          "sub1": "Presupuesto Cerrado sin Aumentos",
+          "sub2": "Contrato formalizado por escrito"
+        },
+        {
+          "speech": "Ingresa a inmueblex.com.mx diagonal construccion y obtén tu presupuesto técnico al instante. WhatsApp 442 376 4776.",
+          "tag": "INMUEBLEX CONSTRUCCIÓN",
+          "title": "Inicia tu Proyecto Hoy",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx/construccion"
+        }
+      ],
+      "copy": "📐 ¿Cuánto cuesta construir tu casa en Querétaro? Cotiza en segundos con números reales.\n\nEn InmuebleX eliminamos la incertidumbre presupuestal con nuestro cotizador paramétrico en tiempo real y Contrato a Precio Alzado.\n\nNUESTROS PAQUETES POR M² (16% DE IVA INCLUIDO):\n🧱 Obra Gris: Desde $12,827 / m² (Estructura básica e instalaciones primarias).\n🏠 Básico: Desde $16,763 / m² (Acabados duraderos y funcionales).\n✨ Residencial: Desde $21,136 / m² (Materiales de alta durabilidad y detalles de diseño).\n💎 Luxury: Desde $23,177 / m² (Máximo confort y especificaciones premium).\n\nBENEFICIOS TÉCNICOS:\n• Presupuesto fijo garantizado: Sin costos ocultos ni aumentos durante la obra.\n• Supervisión profesional: Firma y seguimiento por Director Responsable de Obra (DRO).\n• Transparencia contractual total y certeza financiera en cada etapa.\n\n📍 Cobertura: Querétaro, El Marqués, Corregidora, Juriquilla y Zibatá.\n📲 Asesoría personalizada por WhatsApp: 442 376 4776\n🌐 Cotiza tu terreno en línea: https://www.inmueblex.com.mx/construccion\n\n#InmuebleX #CostosConstruccion #ConstruccionQueretaro #PreciosPorMetroCuadrado #ArquitecturaQueretaro #Zibata #Juriquilla"
+    },
+    {
+      "id": "cp_03_ley_antilavado_iva",
+      "titulo": "Cumplimiento Fiscal y Ley Antilavado: Certeza y Facturación 100% en Construcción",
+      "tag": "CERTEZA FISCAL",
+      "headline": "Cumplimiento Legal y Ley Antilavado",
+      "sub1": "100% de IVA Facturado y Deducible",
+      "sub2": "Seguridad Jurídica y Notarial",
+      "url": "https://www.inmueblex.com.mx/construccion",
+      "script_scenes": [
+        {
+          "speech": "La Ley Antilavado y el Código Fiscal exigen total transparencia en las operaciones de edificación inmobiliaria en México.",
+          "tag": "LEY ANTILAVADO",
+          "title": "Cumplimiento Fiscal Estricto",
+          "sub1": "Operaciones Transparentes ante SAT",
+          "sub2": "Seguridad Jurídica Total"
+        },
+        {
+          "speech": "En InmuebleX todos los proyectos incluyen el dieciséis por ciento de IVA facturado, garantizando deducibilidad y respaldo legal ante notario.",
+          "tag": "IVA INCLUIDO",
+          "title": "Facturación 100% Deducible",
+          "sub1": "Comprobantes Fiscales Oficiales (CFDI)",
+          "sub2": "Acreditación de Costo de Obra"
+        },
+        {
+          "speech": "Evita multas, clausuras o problemas en la futura venta de tu propiedad construyendo con contratos formalizados conforme a la ley.",
+          "tag": "BLINDAJE JURÍDICO",
+          "title": "Respaldo en tu Escrituración",
+          "sub1": "Licencias y Permisos en Regla",
+          "sub2": "Certeza Jurídica y Técnica"
+        },
+        {
+          "speech": "Construye tu patrimonio con absoluta tranquilidad jurídica. Consulta los paquetes en inmueblex.com.mx diagonal construccion o vía WhatsApp al 442 376 4776.",
+          "tag": "INMUEBLEX CONSTRUCCIÓN",
+          "title": "Certeza Patrimonial",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx/construccion"
+        }
+      ],
+      "copy": "⚖️ Ley Antilavado e Impuesto al Valor Agregado en la Construcción: Por qué la transparencia protege tu patrimonio.\n\nContratar obra sin formalidad fiscal no solo pone en riesgo la calidad estructural de tu inmueble, sino que puede generarte graves contingencias ante el SAT, la UIF y problemas severos al momento de escriturar o acreditar el costo comprobado de adquisición para exentar ISR en el futuro.\n\nEN INMUEBLEX CONSTRUCCIÓN OPERAMOS CON BLINDAJE JURÍDICO:\n• Facturación al 100% con IVA incluido conforme a la legislación fiscal vigente.\n• Contrato a Precio Alzado formalizado por escrito con respaldo jurídico.\n• Expediente técnico completo para aviso de terminación de obra y traslado de dominio.\n• Gestión y firma de Director Responsable de Obra (DRO) y licencias municipales.\n\n📍 Operamos en Querétaro, El Marqués, Corregidora y Huimilpan.\n📲 Asesoría técnica y legal vía WhatsApp: 442 376 4776\n🌐 Cotizador en línea: https://www.inmueblex.com.mx/construccion\n\n#InmuebleX #LeyAntilavado #ConstruccionLegal #SatMexico #BienesRaicesQueretaro #ConstruccionQueretaro #CertezaJuridica"
+    },
+    {
+      "id": "cp_04_tecnologia_vr_ia",
+      "titulo": "Tecnología VR y Asistencia de IA en Obra: El Futuro de la Construcción",
+      "tag": "INNOVACIÓN • VR & IA",
+      "headline": "Realidad Virtual e Inteligencia Artificial",
+      "sub1": "Recorre tu proyecto antes de construir",
+      "sub2": "Optimización paramétrica de cronograma",
+      "url": "https://www.inmueblex.com.mx/construccion",
+      "script_scenes": [
+        {
+          "speech": "Camina dentro de tu casa antes de colocar el primer ladrillo. Con la tecnología de realidad virtual de InmuebleX validas cada espacio en tres dimensiones.",
+          "tag": "REALIDAD VIRTUAL",
+          "title": "Recorridos VR Inmersivos",
+          "sub1": "Experimenta tus Espacios en 3D",
+          "sub2": "Ajusta Acabados antes de Iniciar"
+        },
+        {
+          "speech": "Nuestra asistencia de inteligencia artificial optimiza el cálculo de insumos, prevé cuellos de botella y supervisa los rendimientos de obra.",
+          "tag": "IA EN OBRA",
+          "title": "Optimización Paramétrica con IA",
+          "sub1": "Control de Insumos y Rendimientos",
+          "sub2": "Cero Mermas Presupuestales"
+        },
+        {
+          "speech": "Menos desperdicio, ejecución en menor tiempo y calidad milimétrica en cada etapa constructiva con respaldo DRO.",
+          "tag": "EFICIENCIA TOTAL",
+          "title": "Precisión y Cumplimiento",
+          "sub1": "Supervisión Técnica Rigurosa",
+          "sub2": "Garantía Estructural por Escrito"
+        },
+        {
+          "speech": "Descubre la nueva era del diseño y construcción en Querétaro. Cotiza en inmueblex.com.mx diagonal construccion o WhatsApp 442 376 4776.",
+          "tag": "INMUEBLEX INNOVACIÓN",
+          "title": "Construye con Tecnología",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx/construccion"
+        }
+      ],
+      "copy": "👓 Realidad Virtual e Inteligencia Artificial en la Construcción Residencial de Querétaro.\n\n¿Te imaginas caminar dentro de tu sala, cocina y recámaras antes de iniciar la cimentación? \n\nEn InmuebleX División Arquitectura aplicamos herramientas avanzadas para que tomes decisiones informadas con cero margen de error:\n🥽 Recorridos en Realidad Virtual (VR): Experimenta las dimensiones reales, iluminación natural y distribución de acabados antes de colocar un solo tabique.\n🤖 Asistencia de Inteligencia Artificial en Obra: Algoritmos de control paramétrico que monitorean insumos, compras programadas y cumplimiento de tiempos de obra.\n📋 Supervisión por DRO: Director Responsable de Obra certificado que audita la estabilidad y seguridad estructural de tu hogar.\n💼 Contrato a Precio Alzado con IVA: Presupuesto cerrado, sin ajustes inflacionarios sorpresa.\n\n📍 Cobertura: Querétaro, El Marqués, Corregidora, Juriquilla y Zibatá.\n📲 Agenda tu sesión de diseño por WhatsApp: 442 376 4776\n🌐 Cotizador en línea: https://www.inmueblex.com.mx/construccion\n\nCumplimiento estricto de la certeza jurídica.\n\n#InmuebleX #RealidadVirtual #ArquitecturaVR #IAenConstruccion #ConstruccionQueretaro #CasasAMedida #Juriquilla #Zibata"
+    }
+  ],
+  "video_blog": [
+    {
+      "id": "vb_01_gastos_notariales_isai",
+      "titulo": "Gastos Notariales e Impuesto ISAI en Querétaro 2026",
+      "tag": "VIDEO BLOG • GUÍA NOTARIAL",
+      "slug": "guia-completa-gastos-notariales-impuesto-isai-queretaro-2026-porcentajes-calculo",
+      "url": "https://www.inmueblex.com.mx/blog",
+      "script_scenes": [
+        {
+          "speech": "¿Sabías que los gastos notariales al comprar casa en Querétaro representan entre el 5 y el 8 por ciento del valor del inmueble?",
+          "tag": "GASTOS NOTARIALES",
+          "title": "¿Cuánto se Paga al Escriturar?",
+          "sub1": "Entre 5% y 8% del Valor de Compra",
+          "sub2": "Cálculo Real en Querétaro"
+        },
+        {
+          "speech": "El impuesto sobre adquisición de inmuebles, o ISAI, es municipal y se calcula con tasas progresivas según el municipio de Querétaro, El Marqués o Corregidora.",
+          "tag": "IMPUESTO ISAI",
+          "title": "Impuesto sobre Adquisición (ISAI)",
+          "sub1": "Tabuladores Municipales",
+          "sub2": "Querétaro, El Marqués y Corregidora"
+        },
+        {
+          "speech": "A esto se suman derechos de Registro Público, avalúo fiscal y honorarios del notario debidamente facturados.",
+          "tag": "DESGLOSE NOTARIAL",
+          "title": "Derechos y Avalúo Fiscal",
+          "sub1": "Inscripción en Registro Público",
+          "sub2": "Facturación de Honorarios Notariales"
+        },
+        {
+          "speech": "Conoce la guía completa de cálculo y requisitos en nuestro blog en inmueblex.com.mx diagonal blog. Asesoría técnica por WhatsApp al 442 376 4776.",
+          "tag": "INMUEBLEX BLOG",
+          "title": "Ficha Notarial Completa",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx/blog"
+        }
+      ],
+      "copy": "📚 Guía Notarial e Impuesto ISAI en Querétaro: Cómo calcular tus gastos de escrituración.\n\nAl comprar una propiedad, el desembolso no termina con el precio del inmueble. Prever los costos de escrituración es fundamental para evitar desbalances financieros.\n\nDESGLOSE GENERAL EN EL ESTADO DE QUERÉTARO:\n🏛️ Impuesto sobre Adquisición de Inmuebles (ISAI): Impuesto municipal que varía entre el 2% y hasta el 5.5% sobre la base gravable en municipios como Querétaro, El Marqués o Corregidora.\n📑 Derechos de Registro Público de la Propiedad: Arancel oficial para inscribir la escritura a tu nombre.\n🔍 Avalúo Fiscal y Certificados: Certificado de libertad de gravamen y avalúo pericial obligatorio.\n⚖️ Honorarios Notariales: Conforme al arancel del Colegio de Notarios del Estado de Querétaro más IVA.\n\nEn promedio, debes apartar entre el 5.5% y el 8% del valor total de la operación para cubrir estos conceptos.\n\n📲 Asesoría jurídica y notarial personalizada en WhatsApp: 442 376 4776\n🌐 Lee el análisis detallado con ejemplos de cálculo en: https://www.inmueblex.com.mx/blog\n\nTe entregamos el desglose estimativo completo de gastos de escrituración previo a la firma de contrato.\n\n#InmuebleX #GastosNotariales #ISAIQueretaro #Escrituracion #BienesRaicesQueretaro #NotariasQueretaro #EducacionInmobiliaria"
+    },
+    {
+      "id": "vb_02_zonas_plusvalia",
+      "titulo": "Las Zonas con Mayor Plusvalía para Invertir en Querétaro",
+      "tag": "VIDEO BLOG • MERCADO",
+      "slug": "7-zonas-con-mayor-plusvalia-comprar-casa-invertir-queretaro-2026",
+      "url": "https://www.inmueblex.com.mx/blog",
+      "script_scenes": [
+        {
+          "speech": "Querétaro mantiene un ritmo de crecimiento inmobiliario sostenido impulsado por conectividad, parques industriales y calidad de vida.",
+          "tag": "MERCADO QUERÉTARO",
+          "title": "Crecimiento Inmobiliario",
+          "sub1": "Desarrollo Industrial y Residencial",
+          "sub2": "Alta Demanda Habitacional"
+        },
+        {
+          "speech": "Zonas como Zibatá, El Mirador, Juriquilla y el corredor de El Marqués lideran la plusvalía anual con incrementos superiores al promedio nacional.",
+          "tag": "CORREDORES CLAVE",
+          "title": "Zonas de Alto Rendimiento",
+          "sub1": "Zibatá, El Mirador, Juriquilla",
+          "sub2": "Corredor Data Centers El Marqués"
+        },
+        {
+          "speech": "La llegada de data centers globales y proyectos de movilidad estructurada fortalecen la rentabilidad en esquemas de renta tradicional y plusvalía de capital.",
+          "tag": "IMPULSO ECONÓMICO",
+          "title": "Infraestructura y Tecnología",
+          "sub1": "Inversión en Centros de Datos",
+          "sub2": "Retorno de Inversión (Cap Rate)"
+        },
+        {
+          "speech": "Revisa el análisis comparativo de precios por metro cuadrado y rentabilidad en inmueblex.com.mx diagonal blog. WhatsApp 442 376 4776.",
+          "tag": "INMUEBLEX BLOG",
+          "title": "Análisis de Plusvalía",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx/blog"
+        }
+      ],
+      "copy": "📈 Análisis de Mercado: Zonas con mayor plusvalía y proyección de inversión en Querétaro.\n\nLa elección de la ubicación define el comportamiento patrimonial de tu inversión a mediano y largo plazo. \n\nFACTORES CLAVE QUE IMPULSAN EL MERCADO QUERETANO:\n🏙️ Zibatá y Zakia: Comunidades planeadas con alta demanda de arrendamiento para profesionistas y familias jóvenes.\n📍 El Mirador y Cumbres del Cimatario: Conectividad inmediata a Bernardo Quintana y Centro Sur.\n🏢 Corredor El Marqués: El hub de Data Centers más relevante de México (AWS, Microsoft, CloudHQ) generando atracción de talento de alta especialidad.\n🌳 Juriquilla: Consolidación educativa y de servicios premium.\n\nEn InmuebleX analizamos números reales, absorción de mercado y rentabilidades de arrendamiento para ayudarte a tomar una decisión fundamentada y legalmente blindada.\n\n📲 Asesoría en inversiones patrimoniales vía WhatsApp: 442 376 4776\n🌐 Consulta el estudio completo en nuestro blog: https://www.inmueblex.com.mx/blog\n\nInformación de análisis orientativa conforme a certeza jurídica. Rendimientos sujetos a condiciones de mercado y administración del activo.\n\n#InmuebleX #PlusvaliaQueretaro #InversionInmobiliaria #Zibata #ElMarques #Juriquilla #BienesRaicesMexico #Queretaro"
+    },
+    {
+      "id": "vb_03_creditos_hipotecarios",
+      "titulo": "Crédito Bancario vs Infonavit vs Cofinavit en Querétaro",
+      "tag": "VIDEO BLOG • FINANZAS",
+      "slug": "mejores-creditos-hipotecarios-queretaro-2026-comparativa-bancario-infonavit-cofinavit",
+      "url": "https://www.inmueblex.com.mx/blog",
+      "script_scenes": [
+        {
+          "speech": "¿Cuál es la mejor opción financiera para comprar tu casa: crédito bancario tradicional, Infonavit o esquema Cofinavit?",
+          "tag": "CRÉDITOS HIPOTECARIOS",
+          "title": "Bancario vs Infonavit vs Cofinavit",
+          "sub1": "Comparativa de Tasas y CAT",
+          "sub2": "Elige la Mejor Alternativa"
+        },
+        {
+          "speech": "Los bancos ofrecen tasas competitivas para perfiles con buen historial crediticio, mientras que Infonavit permite aprovechar el saldo de tu subcuenta de vivienda.",
+          "tag": "ESTRATEGIAS",
+          "title": "Aprovecha tu Subcuenta",
+          "sub1": "Tasas Fijas Bancarias",
+          "sub2": "Aportaciones Patronales"
+        },
+        {
+          "speech": "El esquema Cofinavit combina ambas alternativas, permitiéndote aumentar tu capacidad de compra y reducir el enganche inicial necesario.",
+          "tag": "COFINAVIT",
+          "title": "Esquema Mixto Cofinavit",
+          "sub1": "Mayor Capacidad de Compra",
+          "sub2": "Optimización de Enganche"
+        },
+        {
+          "speech": "Aprende a comparar el Costo Anual Total en nuestro blog en inmueblex.com.mx diagonal blog. WhatsApp de asesoría: 442 376 4776.",
+          "tag": "INMUEBLEX BLOG",
+          "title": "Asesoría Financiera",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx/blog"
+        }
+      ],
+      "copy": "💳 Crédito Bancario vs. Infonavit vs. Cofinavit: Cómo elegir el esquema ideal en Querétaro.\n\nComprar casa con financiamiento hipotecario requiere analizar no solo la tasa de interés, sino el Costo Anual Total (CAT), seguros obligatorios y costos de originación.\n\nCOMPARATIVA BÁSICA:\n🏦 Crédito Bancario Tradicional: Tasas fijas en pesos, plazos de 5 a 20 años y condiciones preferenciales para clientes con buen historial en Buró de Crédito.\n🏠 Crédito Tradicional Infonavit: Utiliza el saldo de la Subcuenta de Vivienda y las aportaciones patronales del 5% van directo a capital.\n🤝 Cofinavit (Bancario + Infonavit): Ideal para utilizar el 100% de la Subcuenta de Vivienda para pagar enganche y gastos de escrituración, complementando con financiamiento bancario.\n\nEn InmuebleX te asesoramos de forma integral para que compares corridas financieras reales antes de comprometer tu patrimonio.\n\n📲 Agenda una asesoría hipotecaria sin costo vía WhatsApp: 442 376 4776\n🌐 Consulta el análisis completo: https://www.inmueblex.com.mx/blog\n\nLos créditos hipotecarios están sujetos a aprobación de cada institución financiera.\n\n#InmuebleX #CreditoHipotecario #Infonavit #Cofinavit #BienesRaicesQueretaro #FinanzasPersonales #ComprarCasa"
+    }
+  ],
+  "autoridad_marca": [
+    {
+      "id": "am_01_certeza_juridica",
+      "titulo": "Por qué InmuebleX es tu mejor compañía al tomar una decisión importante",
+      "tag": "CERTEZA PATRIMONIAL",
+      "headline": "Tu Patrimonio Merece Certeza, No Improvisaciones",
+      "sub1": "Ingeniería Legal y Supervisión Técnica",
+      "sub2": "Acompañamiento Profesional en Querétaro",
+      "url": "https://www.inmueblex.com.mx",
+      "script_scenes": [
+        {
+          "speech": "Comprar, vender o construir una casa representa la decisión patrimonial más importante para tu familia. No se puede dejar al azar.",
+          "tag": "DECISIÓN PATRIMONIAL",
+          "title": "Una Decisión Trascendental",
+          "sub1": "El Patrimonio Más Importante",
+          "sub2": "Cero Margen de Error"
+        },
+        {
+          "speech": "En InmuebleX unimos ingeniería legal, supervisión técnica con directores responsables de obra y certeza jurídica en cada contrato.",
+          "tag": "RESPALDO TÉCNICO",
+          "title": "Ingeniería Legal y Técnica",
+          "sub1": "Supervisión DRO Certificada",
+          "sub2": "Certeza Jurídica y Técnica"
+        },
+        {
+          "speech": "Auditamos gravámenes, licencias y contratos antes de que desembolses un solo peso. Te hablamos con números reales, sin falsas promesas.",
+          "tag": "TRANSPARENCIA",
+          "title": "Auditoría Jurídica Previa",
+          "sub1": "Verificación de Títulos y Licencias",
+          "sub2": "Cero Especulaciones"
+        },
+        {
+          "speech": "Tu patrimonio merece certeza y respaldo profesional. Conoce nuestro catálogo y servicios en inmueblex.com.mx o contáctanos por WhatsApp al 442 376 4776.",
+          "tag": "INMUEBLEX QUERÉTARO",
+          "title": "InmuebleX: Certeza Inmobiliaria",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx"
+        }
+      ],
+      "copy": "🛡️ Por qué InmuebleX será siempre tu mejor compañía a la hora de tomar una decisión importante.\n\nAdquirir o construir una propiedad no es una compra común: es el fruto de años de trabajo y la base del patrimonio familiar. En un mercado lleno de ofertas ambiguas y promesas sin sustento legal, la certeza técnica y jurídica marca la diferencia entre el éxito patrimonial y una contingencia costosa.\n\n¿POR QUÉ ELEGIR INMUEBLEX?\n⚖️ Ingeniería Jurídica Preventiva: Revisamos a fondo certificados de libertad de gravamen, antecedentes registrales y contratos de adhesión formales por escrito con respaldo jurídico antes de cualquier apartado.\n🏗️ Supervisión Técnica Real: En nuestra División de Construcción contamos con Directores Responsables de Obra (DRO), bitácora digital y contratos a precio alzado con IVA incluido.\n📊 Asesoría Basada en Datos Objetivos: Te hablamos con costos por metro cuadrado reales, tabuladores notariales exactos y avalúos profesionales, erradicando la especulación.\n🤝 Acompañamiento Humano y Transparente: Estamos contigo desde la primera visita o trazado de planos hasta la entrega física de llaves y firma notarial.\n\n📍 Cobertura integral en Querétaro y zona metropolitana.\n📲 WhatsApp de atención directa (Solo mensajes): 442 376 4776\n🌐 Visita nuestro portal oficial: https://www.inmueblex.com.mx\n\nInmuebleX: Certeza jurídica, excelencia técnica y transparencia total.\n\n#InmuebleX #BienesRaicesQueretaro #CertezaPatrimonial #ConstruccionQueretaro #InmobiliariaQueretaro #Juriquilla #Zibata #ElMarques"
+    },
+    {
+      "id": "am_02_honestidad_tecnica",
+      "titulo": "Honestidad Técnica y Contratos a Precio Alzado",
+      "tag": "VALOR INMUEBLEX",
+      "headline": "Números Claros y Respaldo Técnico",
+      "sub1": "Sin Cobros Ocultos ni Variaciones",
+      "sub2": "Seguridad Contractual en Querétaro",
+      "url": "https://www.inmueblex.com.mx",
+      "script_scenes": [
+        {
+          "speech": "¿Por qué tantas obras y operaciones inmobiliarias terminan en sobrecostos? Porque se basan en presupuestos abiertos y promesas verbales.",
+          "tag": "EL PROBLEMA",
+          "title": "¿Por Qué Hay Sobrecostos?",
+          "sub1": "Presupuestos Abiertos",
+          "sub2": "Promesas sin Sustento Contractual"
+        },
+        {
+          "speech": "En InmuebleX trabajamos bajo Contratos a Precio Alzado formalizados por escrito. El precio firmado es el precio que pagas.",
+          "tag": "PRECIO CERRADO",
+          "title": "Contrato a Precio Alzado",
+          "sub1": "Presupuesto Fijo Garantizado",
+          "sub2": "formalizado por escrito"
+        },
+        {
+          "speech": "Integramos planos ejecutivos, catálogo de conceptos detallado y supervisión continua para que tu inversión esté 100% protegida.",
+          "tag": "BLINDAJE TÉCNICO",
+          "title": "Catálogo de Conceptos Claro",
+          "sub1": "Planos Ejecutivos Completos",
+          "sub2": "Supervisión DRO Continua"
+        },
+        {
+          "speech": "Construye o adquiere con la certeza que mereces. Encuentra todas nuestras opciones en inmueblex.com.mx o escríbenos por WhatsApp al 442 376 4776.",
+          "tag": "INMUEBLEX QUERÉTARO",
+          "title": "InmuebleX: Honestidad Técnica",
+          "sub1": "WhatsApp: 442 376 4776",
+          "sub2": "inmueblex.com.mx"
+        }
+      ],
+      "copy": "📐 Honestidad Técnica: La diferencia entre un presupuesto estimado y un Contrato a Precio Alzado.\n\nEn el sector inmobiliario y de construcción, la frase \"puede variar según la obra\" suele traducirse en sobrecostos de entre el 20% y el 40% sobre el presupuesto original.\n\nEn InmuebleX trabajamos con una metodología contraria:\n✅ Contrato a Precio Alzado formalizado por escrito.\n✅ Catálogo de conceptos cerrado con especificaciones de materiales y marcas por escrito.\n✅ Todos los costos desglosados con el 16% de IVA por estricto cumplimiento fiscal.\n✅ Bitácora de seguimiento semanal supervisada por Director Responsable de Obra.\n\nLa confianza no se pide, se demuestra con contratos claros, números transparentes y respaldo jurídico integral.\n\n📍 Proyectos en Querétaro, El Marqués, Corregidora y Juriquilla.\n📲 Consulta técnica directa en WhatsApp: 442 376 4776\n🌐 Cotizaciones y catálogo: https://www.inmueblex.com.mx\n\n#InmuebleX #HonestidadTecnica #ContratoPrecioAlzado #ConstruccionQueretaro #BienesRaicesQueretaro #CertezaInmobiliaria"
+    }
+  ],
+  "ultimo_despacho": "2026-12-24T00:33:36.316Z",
+  "construccion_cursor": 0,
+  "blog_cursor": 0,
+  "autoridad_cursor": 0,
+  "ultimo_youtube_dia": "2026-12-18",
+  "architecture_carousel_cursor": 3
+}

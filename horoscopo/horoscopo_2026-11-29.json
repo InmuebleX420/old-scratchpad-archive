@@ -1,0 +1,160 @@
+{
+  "brand": "Mi Zodiaco Hoy",
+  "handle": "@mizodiacohoy",
+  "dateInfo": {
+    "fullDateText": "Domingo, 29 de Noviembre de 2026",
+    "shortDateText": "Domingo 29 de Noviembre",
+    "diaSem": "Domingo",
+    "diaNum": 29,
+    "mesNom": "Noviembre",
+    "anio": 2026
+  },
+  "astralContent": {
+    "dateTitle": "Domingo 29 de Noviembre",
+    "hook": "El universo tiene un mensaje urgente para ti este Domingo 29 de Noviembre. Quédate hasta escuchar tu signo porque hay una revelación que debes escuchar.",
+    "signs": [
+      {
+        "monthNumber": 1,
+        "sign": "Capricornio",
+        "symbol": "♑",
+        "dates": "22 Dic - 19 Ene",
+        "element": "Tierra",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Verde Esmeralda",
+        "luckyNumber": 89,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 2,
+        "sign": "Acuario",
+        "symbol": "♒",
+        "dates": "20 Ene - 18 Feb",
+        "element": "Aire",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Azul Turquesa",
+        "luckyNumber": 72,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 3,
+        "sign": "Piscis",
+        "symbol": "♓",
+        "dates": "19 Feb - 20 Mar",
+        "element": "Agua",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Azul Zafiro",
+        "luckyNumber": 73,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 4,
+        "sign": "Aries",
+        "symbol": "♈",
+        "dates": "21 Mar - 19 Abr",
+        "element": "Fuego",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Rojo Rubí",
+        "luckyNumber": 23,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 5,
+        "sign": "Tauro",
+        "symbol": "♉",
+        "dates": "20 Abr - 20 May",
+        "element": "Tierra",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Verde Esmeralda",
+        "luckyNumber": 12,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 6,
+        "sign": "Géminis",
+        "symbol": "♊",
+        "dates": "21 May - 20 Jun",
+        "element": "Aire",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Azul Turquesa",
+        "luckyNumber": 25,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 7,
+        "sign": "Cáncer",
+        "symbol": "♋",
+        "dates": "21 Jun - 22 Jul",
+        "element": "Agua",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Azul Zafiro",
+        "luckyNumber": 43,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 8,
+        "sign": "Leo",
+        "symbol": "♌",
+        "dates": "23 Jul - 22 Ago",
+        "element": "Fuego",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Rojo Rubí",
+        "luckyNumber": 39,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 9,
+        "sign": "Virgo",
+        "symbol": "♍",
+        "dates": "23 Ago - 22 Sep",
+        "element": "Tierra",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Verde Esmeralda",
+        "luckyNumber": 12,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 10,
+        "sign": "Libra",
+        "symbol": "♎",
+        "dates": "23 Sep - 22 Oct",
+        "element": "Aire",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Azul Turquesa",
+        "luckyNumber": 31,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 11,
+        "sign": "Escorpio",
+        "symbol": "♏",
+        "dates": "23 Oct - 21 Nov",
+        "element": "Agua",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Azul Zafiro",
+        "luckyNumber": 93,
+        "shortAdvice": "Confía en tu voz interior"
+      },
+      {
+        "monthNumber": 12,
+        "sign": "Sagitario",
+        "symbol": "♐",
+        "dates": "22 Nov - 21 Dic",
+        "element": "Fuego",
+        "prediction": "Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.",
+        "luckyColor": "Rojo Rubí",
+        "luckyNumber": 48,
+        "shortAdvice": "Confía en tu voz interior"
+      }
+    ],
+    "cta": "Decreta comentando 'Hecho está' y tu signo. Síguenos en Mi Zodiaco Hoy para recibir tu guía cada mañana a las 6:00 AM."
+  },
+  "narrationText": "El universo tiene un mensaje urgente para ti este Domingo 29 de Noviembre. Quédate hasta escuchar tu signo porque hay una revelación que debes escuchar. Capricornio. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Verde Esmeralda, y tu número cósmico el 89. Acuario. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Azul Turquesa, y tu número cósmico el 72. Piscis. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Azul Zafiro, y tu número cósmico el 73. Aries. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Rojo Rubí, y tu número cósmico el 23. Tauro. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Verde Esmeralda, y tu número cósmico el 12. Géminis. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Azul Turquesa, y tu número cósmico el 25. Cáncer. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Azul Zafiro, y tu número cósmico el 43. Leo. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Rojo Rubí, y tu número cósmico el 39. Virgo. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Verde Esmeralda, y tu número cósmico el 12. Libra. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Azul Turquesa, y tu número cósmico el 31. Escorpio. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Azul Zafiro, y tu número cósmico el 93. Sagitario. Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy. Tu color de poder es Rojo Rubí, y tu número cósmico el 48. Decreta comentando 'Hecho está' y tu signo. Síguenos en Mi Zodiaco Hoy para recibir tu guía cada mañana a las 6:00 AM.",
+  "socialCaption": "🔮 PREDICCIÓN CÓSMICA • DOMINGO, 29 DE NOVIEMBRE DE 2026 ✨\n\nEl cosmos revela las energías que marcarán tu día. Busca tu signo y decreta tu abundancia 👇\n\n♑ CAPRICORNIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Verde Esmeralda | Nº: 89\n\n♒ ACUARIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Azul Turquesa | Nº: 72\n\n♓ PISCIS: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Azul Zafiro | Nº: 73\n\n♈ ARIES: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Rojo Rubí | Nº: 23\n\n♉ TAURO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Verde Esmeralda | Nº: 12\n\n♊ GÉMINIS: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Azul Turquesa | Nº: 25\n\n♋ CÁNCER: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Azul Zafiro | Nº: 43\n\n♌ LEO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Rojo Rubí | Nº: 39\n\n♍ VIRGO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Verde Esmeralda | Nº: 12\n\n♎ LIBRA: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Azul Turquesa | Nº: 31\n\n♏ ESCORPIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Azul Zafiro | Nº: 93\n\n♐ SAGITARIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales.\n🍀 Color: Rojo Rubí | Nº: 48\n\n💫 DECRETO DE HOY:\nComenta \"HECHO ESTÁ\" y tu signo para activar la energía cósmica ✨\n\n⏰ Síguenos en @mizodiacohoy para tu guía diaria a las 6:00 AM CST.\n\n#MiZodiacoHoy #HoroscopoDiario #Astrologia #SignosDelZodiaco #Horoscopo #Zodiaco #PrediccionDiaria",
+  "elementCaptions": {
+    "Fuego": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Domingo 29 de Noviembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Rojo Rubí | Nº: 23\n\n♌ LEO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Rojo Rubí | Nº: 39\n\n♐ SAGITARIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Rojo Rubí | Nº: 48\n\n💫 DECRETO DE FUEGO:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Tierra": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Domingo 29 de Noviembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Verde Esmeralda | Nº: 89\n\n♉ TAURO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Verde Esmeralda | Nº: 12\n\n♍ VIRGO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Verde Esmeralda | Nº: 12\n\n💫 DECRETO DE TIERRA:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Aire": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Domingo 29 de Noviembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Azul Turquesa | Nº: 72\n\n♊ GÉMINIS: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Azul Turquesa | Nº: 25\n\n♎ LIBRA: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Azul Turquesa | Nº: 31\n\n💫 DECRETO DE AIRE:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Agua": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Domingo 29 de Noviembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Azul Zafiro | Nº: 73\n\n♋ CÁNCER: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Azul Zafiro | Nº: 43\n\n♏ ESCORPIO: Las vibraciones astrales de hoy potencian tu intuición y determinan nuevas oportunidades en proyectos personales. Confía en las decisiones que tomes hoy.\n🍀 Color: Azul Zafiro | Nº: 93\n\n💫 DECRETO DE AGUA:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco"
+  },
+  "generatedAt": "2026-11-28T18:07:43.465Z"
+}

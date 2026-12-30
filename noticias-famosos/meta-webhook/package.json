@@ -1,0 +1,9 @@
+{
+  "name": "radar-chismecito-meta-webhook",
+  "version": "1.0.0",
+  "description": "Webhook 24/7 para responder DMs y Comentarios de Instagram y Facebook con Gemini 3.8 Flash",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

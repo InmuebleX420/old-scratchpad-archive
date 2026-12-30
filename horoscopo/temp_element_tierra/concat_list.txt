@@ -1,0 +1,5 @@
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_tierra/clip_intro_tierra.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_tierra/clip_01_capricornio.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_tierra/clip_02_tauro.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_tierra/clip_03_virgo.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_tierra/clip_outro_tierra.mp4'

@@ -1,0 +1,167 @@
+[
+  {
+    "n": 1,
+    "file": "track_01_probador_dorado.mp3",
+    "title": "Probador Dorado",
+    "bpm": 92,
+    "key": "C mayor/menor jazzy",
+    "mood": "Bossa lounge elegante",
+    "use": "Outfit breakdown, hauls y looks de oficina",
+    "seconds": 33,
+    "bars": 12
+  },
+  {
+    "n": 2,
+    "file": "track_02_vitrina_soleada.mp3",
+    "title": "Vitrina Soleada",
+    "bpm": 112,
+    "key": "F mayor/menor jazzy",
+    "mood": "Nu-disco ligero y luminoso",
+    "use": "Nueva colección, reveals y transiciones rápidas",
+    "seconds": 36,
+    "bars": 16
+  },
+  {
+    "n": 3,
+    "file": "track_03_percha_rosa.mp3",
+    "title": "Percha Rosa",
+    "bpm": 76,
+    "key": "Eb mayor/menor jazzy",
+    "mood": "Lo-fi suave y soft girl",
+    "use": "GRWM, skincare y maquillaje relajado",
+    "seconds": 40,
+    "bars": 12
+  },
+  {
+    "n": 4,
+    "file": "track_04_boutique_matinal.mp3",
+    "title": "Boutique Matinal",
+    "bpm": 100,
+    "key": "G mayor/menor jazzy",
+    "mood": "Pop acústico fresco y alegre",
+    "use": "Picnic, outfits de día y mañanas de compras",
+    "seconds": 31,
+    "bars": 12
+  },
+  {
+    "n": 5,
+    "file": "track_05_espejo_terciopelo.mp3",
+    "title": "Espejo de Terciopelo",
+    "bpm": 72,
+    "key": "Bb mayor/menor jazzy",
+    "mood": "Jazz de salón nocturno",
+    "use": "Looks de noche, mirror selfie y cierres elegantes",
+    "seconds": 28,
+    "bars": 8
+  },
+  {
+    "n": 6,
+    "file": "track_06_nueva_coleccion.mp3",
+    "title": "Nueva Colección",
+    "bpm": 120,
+    "key": "A mayor/menor jazzy",
+    "mood": "Deep house de pasarela",
+    "use": "Lanzamientos, \"outfit del día\" con ritmo",
+    "seconds": 34,
+    "bars": 16
+  },
+  {
+    "n": 7,
+    "file": "track_07_tarde_de_compras.mp3",
+    "title": "Tarde de Compras",
+    "bpm": 98,
+    "key": "D mayor/menor jazzy",
+    "mood": "Bossa alegre de centro comercial",
+    "use": "Vlogs de compras, hauls de SHEIN",
+    "seconds": 31,
+    "bars": 12
+  },
+  {
+    "n": 8,
+    "file": "track_08_maniqui_chic.mp3",
+    "title": "Maniquí Chic",
+    "bpm": 104,
+    "key": "E mayor/menor jazzy",
+    "mood": "Funk ligero y juguetón",
+    "use": "Zoom a detalles, antes y después",
+    "seconds": 29,
+    "bars": 12
+  },
+  {
+    "n": 9,
+    "file": "track_09_cafe_de_esquina.mp3",
+    "title": "Café de Esquina",
+    "bpm": 82,
+    "key": "C mayor/menor jazzy",
+    "mood": "Lo-fi jazz de cafetería",
+    "use": "Tarde de café, museo y looks casual chic",
+    "seconds": 37,
+    "bars": 12
+  },
+  {
+    "n": 10,
+    "file": "track_10_hilo_de_seda.mp3",
+    "title": "Hilo de Seda",
+    "bpm": 74,
+    "key": "F mayor/menor jazzy",
+    "mood": "Dream pop suave y delicado",
+    "use": "Cámara lenta, detalles de telas y joyería",
+    "seconds": 28,
+    "bars": 8
+  },
+  {
+    "n": 11,
+    "file": "track_11_escaparate.mp3",
+    "title": "Escaparate",
+    "bpm": 118,
+    "key": "D mayor/menor jazzy",
+    "mood": "Pop-disco con energía",
+    "use": "Reels de transición y cápsulas de looks",
+    "seconds": 34,
+    "bars": 16
+  },
+  {
+    "n": 12,
+    "file": "track_12_domingo_de_outlet.mp3",
+    "title": "Domingo de Outlet",
+    "bpm": 88,
+    "key": "A mayor/menor jazzy",
+    "mood": "Chillhop relajado",
+    "use": "Tips, listas y contenido educativo",
+    "seconds": 35,
+    "bars": 12
+  },
+  {
+    "n": 13,
+    "file": "track_13_probador_de_verano.mp3",
+    "title": "Probador de Verano",
+    "bpm": 108,
+    "key": "G mayor/menor jazzy",
+    "mood": "Tropical suave y veraniego",
+    "use": "Looks de playa, vacaciones y colores vivos",
+    "seconds": 37,
+    "bars": 16
+  },
+  {
+    "n": 14,
+    "file": "track_14_perlas_y_denim.mp3",
+    "title": "Perlas & Denim",
+    "bpm": 96,
+    "key": "C mayor/menor jazzy",
+    "mood": "Folk-pop con swing ligero",
+    "use": "Estilo Tumblr 2012, mezclilla y accesorios",
+    "seconds": 32,
+    "bars": 12
+  },
+  {
+    "n": 15,
+    "file": "track_15_cierre_de_tienda.mp3",
+    "title": "Cierre de Tienda",
+    "bpm": 66,
+    "key": "Eb mayor/menor jazzy",
+    "mood": "Piano ambiental de despedida",
+    "use": "Finales de carrusel, CTA y agradecimientos",
+    "seconds": 31,
+    "bars": 8
+  }
+]

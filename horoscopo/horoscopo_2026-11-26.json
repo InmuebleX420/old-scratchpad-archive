@@ -1,0 +1,160 @@
+{
+  "brand": "Mi Zodiaco Hoy",
+  "handle": "@mizodiacohoy",
+  "dateInfo": {
+    "fullDateText": "Jueves, 26 de Noviembre de 2026",
+    "shortDateText": "Jueves 26 de Noviembre",
+    "diaSem": "Jueves",
+    "diaNum": 26,
+    "mesNom": "Noviembre",
+    "anio": 2026
+  },
+  "astralContent": {
+    "dateTitle": "Jueves 26 de Noviembre",
+    "hook": "El cosmos alinea sus portales hoy y tiene una revelación transformadora e impostergable reservada exclusivamente para tu signo.",
+    "signs": [
+      {
+        "monthNumber": 1,
+        "sign": "Capricornio",
+        "symbol": "♑",
+        "dates": "22 Dic - 19 Ene",
+        "element": "Tierra",
+        "prediction": "Tus esfuerzos silenciosos comienzan a materializarse en recompensas tangibles. Confía plenamente en tu constancia; una oportunidad económica inesperada se manifestará si mantienes tu visión firme y tu corazón receptivo al cambio.",
+        "luckyColor": "Verde esmeralda",
+        "luckyNumber": 4,
+        "shortAdvice": "Confía en tu propia grandeza."
+      },
+      {
+        "monthNumber": 2,
+        "sign": "Acuario",
+        "symbol": "♒",
+        "dates": "20 Ene - 18 Feb",
+        "element": "Aire",
+        "prediction": "Una idea brillante iluminará tu camino profesional y abrirá puertas que creías clausuradas. Libera viejos apegos emocionales; tu espíritu vanguardista necesita espacio libre para crear el destino próspero que mereces vivir.",
+        "luckyColor": "Azul eléctrico",
+        "luckyNumber": 11,
+        "shortAdvice": "Abraza tu originalidad sin temores."
+      },
+      {
+        "monthNumber": 3,
+        "sign": "Piscis",
+        "symbol": "♓",
+        "dates": "19 Feb - 20 Mar",
+        "element": "Agua",
+        "prediction": "Tu intuición se encuentra en su punto más elevado y revelará verdades ocultas en tus relaciones. Déjate guiar por tus corazonadas; un ciclo de sanación profunda y amor sincero florece en tu vida.",
+        "luckyColor": "Violeta místico",
+        "luckyNumber": 7,
+        "shortAdvice": "Escucha siempre tu voz interior."
+      },
+      {
+        "monthNumber": 4,
+        "sign": "Aries",
+        "symbol": "♈",
+        "dates": "21 Mar - 19 Abr",
+        "element": "Fuego",
+        "prediction": "Tu fuego interno arde con fuerza creadora para derribar cualquier obstáculo laboral. Canaliza esa intensa pasión hacia proyectos constructivos y evita confrontaciones innecesarias; el liderazgo sabio será tu mayor victoria hoy.",
+        "luckyColor": "Rojo carmesí",
+        "luckyNumber": 9,
+        "shortAdvice": "Dirige tu fuerza con sabiduría."
+      },
+      {
+        "monthNumber": 5,
+        "sign": "Tauro",
+        "symbol": "♉",
+        "dates": "20 Abr - 20 May",
+        "element": "Tierra",
+        "prediction": "La estabilidad financiera que tanto has buscado comienza a consolidarse con pasos firmes. Permítete disfrutar de los placeres simples y abre los brazos a nuevas propuestas que traerán calma y abundancia duradera.",
+        "luckyColor": "Ocre dorado",
+        "luckyNumber": 6,
+        "shortAdvice": "Construye sobre bases muy sólidas."
+      },
+      {
+        "monthNumber": 6,
+        "sign": "Géminis",
+        "symbol": "♊",
+        "dates": "21 May - 20 Jun",
+        "element": "Aire",
+        "prediction": "Tu palabra tiene un poder magnético capaz de convencer y sanar vínculos distantes. Utiliza tu elocuencia para negociar acuerdos favorables y expresar tus sentimientos; recibirás respuestas claras que disiparán cualquier incertidumbre persistente.",
+        "luckyColor": "Amarillo brillante",
+        "luckyNumber": 5,
+        "shortAdvice": "Comunica desde la verdad absoluta."
+      },
+      {
+        "monthNumber": 7,
+        "sign": "Cáncer",
+        "symbol": "♋",
+        "dates": "21 Jun - 22 Jul",
+        "element": "Agua",
+        "prediction": "Un halo de protección celestial envuelve tu hogar y tus afectos más íntimos. Es tiempo de establecer límites saludables para preservar tu paz mental; tu bienestar emocional es el pilar de tus logros futuros.",
+        "luckyColor": "Blanco perla",
+        "luckyNumber": 2,
+        "shortAdvice": "Protege tu valiosa paz mental."
+      },
+      {
+        "monthNumber": 8,
+        "sign": "Leo",
+        "symbol": "♌",
+        "dates": "23 Jul - 22 Ago",
+        "element": "Fuego",
+        "prediction": "Tu brillo natural atraerá admiración y posibilidades extraordinarias de crecimiento personal. No temas colocarte en el centro del escenario; comparte tu calidez con generosidad y el universo te retribuirá con creces y gratitud.",
+        "luckyColor": "Dorado radiante",
+        "luckyNumber": 1,
+        "shortAdvice": "Brilla e ilumina a otros."
+      },
+      {
+        "monthNumber": 9,
+        "sign": "Virgo",
+        "symbol": "♍",
+        "dates": "23 Ago - 22 Sep",
+        "element": "Tierra",
+        "prediction": "El orden que imprimes en tu rutina desbloqueará una valiosa claridad mental para resolver desafíos complejos. Suelta el perfeccionismo excesivo y reconoce tus valiosos avances diarios; estás más cerca del éxito de lo imaginado.",
+        "luckyColor": "Azul marino",
+        "luckyNumber": 14,
+        "shortAdvice": "Valora cada uno de tus pasos."
+      },
+      {
+        "monthNumber": 10,
+        "sign": "Libra",
+        "symbol": "♎",
+        "dates": "23 Sep - 22 Oct",
+        "element": "Aire",
+        "prediction": "La armonía regresa a tus vínculos afectivos tras conversaciones sinceras y reconciliadoras. Encuentra el equilibrio entre dar y recibir; una propuesta laboral creativa encenderá nuevamente tu entusiasmo y motivación por crecer profesionalmente.",
+        "luckyColor": "Rosa cuarzo",
+        "luckyNumber": 15,
+        "shortAdvice": "Busca siempre el justo equilibrio."
+      },
+      {
+        "monthNumber": 11,
+        "sign": "Escorpio",
+        "symbol": "♏",
+        "dates": "23 Oct - 21 Nov",
+        "element": "Agua",
+        "prediction": "Atraviesas una poderosa metamorfosis que disuelve viejos miedos e inseguridades. Tu magnetismo personal conquistará metas que parecían inalcanzables; renaces de tus propias cenizas con una determinación imparable hacia la verdadera prosperidad.",
+        "luckyColor": "Borgoña intenso",
+        "luckyNumber": 13,
+        "shortAdvice": "Renace con determinación y coraje."
+      },
+      {
+        "monthNumber": 12,
+        "sign": "Sagitario",
+        "symbol": "♐",
+        "dates": "22 Nov - 21 Dic",
+        "element": "Fuego",
+        "prediction": "Nuevos horizontes se vislumbran para expandir tu sabiduría y tus proyectos más ambiciosos. Mantén encendido tu optimismo inquebrantable; una aventura o aprendizaje transformador marcará el inicio de una etapa llena de bendiciones.",
+        "luckyColor": "Púrpura real",
+        "luckyNumber": 3,
+        "shortAdvice": "Cree en tus infinitas posibilidades."
+      }
+    ],
+    "cta": "Comenta 'Hecho está' junto a tu signo para decretar esta bendición y sigue a Mi Zodiaco Hoy para recibir tu guía cósmica diaria."
+  },
+  "narrationText": "El cosmos alinea sus portales hoy y tiene una revelación transformadora e impostergable reservada exclusivamente para tu signo. Capricornio. Tus esfuerzos silenciosos comienzan a materializarse en recompensas tangibles. Confía plenamente en tu constancia; una oportunidad económica inesperada se manifestará si mantienes tu visión firme y tu corazón receptivo al cambio. Tu color de poder es Verde esmeralda, y tu número cósmico el 4. Acuario. Una idea brillante iluminará tu camino profesional y abrirá puertas que creías clausuradas. Libera viejos apegos emocionales; tu espíritu vanguardista necesita espacio libre para crear el destino próspero que mereces vivir. Tu color de poder es Azul eléctrico, y tu número cósmico el 11. Piscis. Tu intuición se encuentra en su punto más elevado y revelará verdades ocultas en tus relaciones. Déjate guiar por tus corazonadas; un ciclo de sanación profunda y amor sincero florece en tu vida. Tu color de poder es Violeta místico, y tu número cósmico el 7. Aries. Tu fuego interno arde con fuerza creadora para derribar cualquier obstáculo laboral. Canaliza esa intensa pasión hacia proyectos constructivos y evita confrontaciones innecesarias; el liderazgo sabio será tu mayor victoria hoy. Tu color de poder es Rojo carmesí, y tu número cósmico el 9. Tauro. La estabilidad financiera que tanto has buscado comienza a consolidarse con pasos firmes. Permítete disfrutar de los placeres simples y abre los brazos a nuevas propuestas que traerán calma y abundancia duradera. Tu color de poder es Ocre dorado, y tu número cósmico el 6. Géminis. Tu palabra tiene un poder magnético capaz de convencer y sanar vínculos distantes. Utiliza tu elocuencia para negociar acuerdos favorables y expresar tus sentimientos; recibirás respuestas claras que disiparán cualquier incertidumbre persistente. Tu color de poder es Amarillo brillante, y tu número cósmico el 5. Cáncer. Un halo de protección celestial envuelve tu hogar y tus afectos más íntimos. Es tiempo de establecer límites saludables para preservar tu paz mental; tu bienestar emocional es el pilar de tus logros futuros. Tu color de poder es Blanco perla, y tu número cósmico el 2. Leo. Tu brillo natural atraerá admiración y posibilidades extraordinarias de crecimiento personal. No temas colocarte en el centro del escenario; comparte tu calidez con generosidad y el universo te retribuirá con creces y gratitud. Tu color de poder es Dorado radiante, y tu número cósmico el 1. Virgo. El orden que imprimes en tu rutina desbloqueará una valiosa claridad mental para resolver desafíos complejos. Suelta el perfeccionismo excesivo y reconoce tus valiosos avances diarios; estás más cerca del éxito de lo imaginado. Tu color de poder es Azul marino, y tu número cósmico el 14. Libra. La armonía regresa a tus vínculos afectivos tras conversaciones sinceras y reconciliadoras. Encuentra el equilibrio entre dar y recibir; una propuesta laboral creativa encenderá nuevamente tu entusiasmo y motivación por crecer profesionalmente. Tu color de poder es Rosa cuarzo, y tu número cósmico el 15. Escorpio. Atraviesas una poderosa metamorfosis que disuelve viejos miedos e inseguridades. Tu magnetismo personal conquistará metas que parecían inalcanzables; renaces de tus propias cenizas con una determinación imparable hacia la verdadera prosperidad. Tu color de poder es Borgoña intenso, y tu número cósmico el 13. Sagitario. Nuevos horizontes se vislumbran para expandir tu sabiduría y tus proyectos más ambiciosos. Mantén encendido tu optimismo inquebrantable; una aventura o aprendizaje transformador marcará el inicio de una etapa llena de bendiciones. Tu color de poder es Púrpura real, y tu número cósmico el 3. Comenta 'Hecho está' junto a tu signo para decretar esta bendición y sigue a Mi Zodiaco Hoy para recibir tu guía cósmica diaria.",
+  "socialCaption": "🔮 PREDICCIÓN CÓSMICA • JUEVES, 26 DE NOVIEMBRE DE 2026 ✨\n\nEl cosmos revela las energías que marcarán tu día. Busca tu signo y decreta tu abundancia 👇\n\n♑ CAPRICORNIO: Tus esfuerzos silenciosos comienzan a materializarse en recompensas tangibles.\n🍀 Color: Verde esmeralda | Nº: 4\n\n♒ ACUARIO: Una idea brillante iluminará tu camino profesional y abrirá puertas que creías clausuradas.\n🍀 Color: Azul eléctrico | Nº: 11\n\n♓ PISCIS: Tu intuición se encuentra en su punto más elevado y revelará verdades ocultas en tus relaciones.\n🍀 Color: Violeta místico | Nº: 7\n\n♈ ARIES: Tu fuego interno arde con fuerza creadora para derribar cualquier obstáculo laboral.\n🍀 Color: Rojo carmesí | Nº: 9\n\n♉ TAURO: La estabilidad financiera que tanto has buscado comienza a consolidarse con pasos firmes.\n🍀 Color: Ocre dorado | Nº: 6\n\n♊ GÉMINIS: Tu palabra tiene un poder magnético capaz de convencer y sanar vínculos distantes.\n🍀 Color: Amarillo brillante | Nº: 5\n\n♋ CÁNCER: Un halo de protección celestial envuelve tu hogar y tus afectos más íntimos.\n🍀 Color: Blanco perla | Nº: 2\n\n♌ LEO: Tu brillo natural atraerá admiración y posibilidades extraordinarias de crecimiento personal.\n🍀 Color: Dorado radiante | Nº: 1\n\n♍ VIRGO: El orden que imprimes en tu rutina desbloqueará una valiosa claridad mental para resolver desafíos complejos.\n🍀 Color: Azul marino | Nº: 14\n\n♎ LIBRA: La armonía regresa a tus vínculos afectivos tras conversaciones sinceras y reconciliadoras.\n🍀 Color: Rosa cuarzo | Nº: 15\n\n♏ ESCORPIO: Atraviesas una poderosa metamorfosis que disuelve viejos miedos e inseguridades.\n🍀 Color: Borgoña intenso | Nº: 13\n\n♐ SAGITARIO: Nuevos horizontes se vislumbran para expandir tu sabiduría y tus proyectos más ambiciosos.\n🍀 Color: Púrpura real | Nº: 3\n\n💫 DECRETO DE HOY:\nComenta \"HECHO ESTÁ\" y tu signo para activar la energía cósmica ✨\n\n⏰ Síguenos en @mizodiacohoy para tu guía diaria a las 6:00 AM CST.\n\n#MiZodiacoHoy #HoroscopoDiario #Astrologia #SignosDelZodiaco #Horoscopo #Zodiaco #PrediccionDiaria",
+  "elementCaptions": {
+    "Fuego": "🔥 MENSAJE URGENTE • SIGNOS DE FUEGO ✨\n📅 Jueves 26 de Noviembre\n\nEl universo tiene revelaciones clave para Aries, Leo, Sagitario hoy 👇\n\n♈ ARIES: Tu fuego interno arde con fuerza creadora para derribar cualquier obstáculo laboral. Canaliza esa intensa pasión hacia proyectos constructivos y evita confrontaciones innecesarias; el liderazgo sabio será tu mayor victoria hoy.\n🍀 Color: Rojo carmesí | Nº: 9\n\n♌ LEO: Tu brillo natural atraerá admiración y posibilidades extraordinarias de crecimiento personal. No temas colocarte en el centro del escenario; comparte tu calidez con generosidad y el universo te retribuirá con creces y gratitud.\n🍀 Color: Dorado radiante | Nº: 1\n\n♐ SAGITARIO: Nuevos horizontes se vislumbran para expandir tu sabiduría y tus proyectos más ambiciosos. Mantén encendido tu optimismo inquebrantable; una aventura o aprendizaje transformador marcará el inicio de una etapa llena de bendiciones.\n🍀 Color: Púrpura real | Nº: 3\n\n💫 DECRETO DE FUEGO:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🔥✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeFuego #Aries #Leo #Sagitario #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Tierra": "🌿 MENSAJE URGENTE • SIGNOS DE TIERRA ✨\n📅 Jueves 26 de Noviembre\n\nEl universo tiene revelaciones clave para Capricornio, Tauro, Virgo hoy 👇\n\n♑ CAPRICORNIO: Tus esfuerzos silenciosos comienzan a materializarse en recompensas tangibles. Confía plenamente en tu constancia; una oportunidad económica inesperada se manifestará si mantienes tu visión firme y tu corazón receptivo al cambio.\n🍀 Color: Verde esmeralda | Nº: 4\n\n♉ TAURO: La estabilidad financiera que tanto has buscado comienza a consolidarse con pasos firmes. Permítete disfrutar de los placeres simples y abre los brazos a nuevas propuestas que traerán calma y abundancia duradera.\n🍀 Color: Ocre dorado | Nº: 6\n\n♍ VIRGO: El orden que imprimes en tu rutina desbloqueará una valiosa claridad mental para resolver desafíos complejos. Suelta el perfeccionismo excesivo y reconoce tus valiosos avances diarios; estás más cerca del éxito de lo imaginado.\n🍀 Color: Azul marino | Nº: 14\n\n💫 DECRETO DE TIERRA:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌿✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeTierra #Capricornio #Tauro #Virgo #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Aire": "💨 MENSAJE URGENTE • SIGNOS DE AIRE ✨\n📅 Jueves 26 de Noviembre\n\nEl universo tiene revelaciones clave para Acuario, Géminis, Libra hoy 👇\n\n♒ ACUARIO: Una idea brillante iluminará tu camino profesional y abrirá puertas que creías clausuradas. Libera viejos apegos emocionales; tu espíritu vanguardista necesita espacio libre para crear el destino próspero que mereces vivir.\n🍀 Color: Azul eléctrico | Nº: 11\n\n♊ GÉMINIS: Tu palabra tiene un poder magnético capaz de convencer y sanar vínculos distantes. Utiliza tu elocuencia para negociar acuerdos favorables y expresar tus sentimientos; recibirás respuestas claras que disiparán cualquier incertidumbre persistente.\n🍀 Color: Amarillo brillante | Nº: 5\n\n♎ LIBRA: La armonía regresa a tus vínculos afectivos tras conversaciones sinceras y reconciliadoras. Encuentra el equilibrio entre dar y recibir; una propuesta laboral creativa encenderá nuevamente tu entusiasmo y motivación por crecer profesionalmente.\n🍀 Color: Rosa cuarzo | Nº: 15\n\n💫 DECRETO DE AIRE:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 💨✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAire #Acuario #Geminis #Libra #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco",
+    "Agua": "🌊 MENSAJE URGENTE • SIGNOS DE AGUA ✨\n📅 Jueves 26 de Noviembre\n\nEl universo tiene revelaciones clave para Piscis, Cáncer, Escorpio hoy 👇\n\n♓ PISCIS: Tu intuición se encuentra en su punto más elevado y revelará verdades ocultas en tus relaciones. Déjate guiar por tus corazonadas; un ciclo de sanación profunda y amor sincero florece en tu vida.\n🍀 Color: Violeta místico | Nº: 7\n\n♋ CÁNCER: Un halo de protección celestial envuelve tu hogar y tus afectos más íntimos. Es tiempo de establecer límites saludables para preservar tu paz mental; tu bienestar emocional es el pilar de tus logros futuros.\n🍀 Color: Blanco perla | Nº: 2\n\n♏ ESCORPIO: Atraviesas una poderosa metamorfosis que disuelve viejos miedos e inseguridades. Tu magnetismo personal conquistará metas que parecían inalcanzables; renaces de tus propias cenizas con una determinación imparable hacia la verdadera prosperidad.\n🍀 Color: Borgoña intenso | Nº: 13\n\n💫 DECRETO DE AGUA:\nComenta \"HECHO ESTÁ\" y tu signo para reclamar tu abundancia 🌊✨\n\n⏰ Síguenos en @mizodiacohoy para tu predicción diaria cada mañana.\n\n#SignosDeAgua #Piscis #Cancer #Escorpio #MiZodiacoHoy #HoroscopoDiario #Astrologia #Zodiaco #ReelsZodiaco"
+  },
+  "generatedAt": "2026-11-26T03:53:23.535Z"
+}

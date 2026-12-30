@@ -1,0 +1,37 @@
+{
+  "name": "Cami Ferrari",
+  "handle": "@cami.ferrari",
+  "age": 24,
+  "nationality": "Latina / Mexicana",
+  "referenceImage": "assets/cami_ferrari_reference.jpg",
+  "physicalTraits": {
+    "face": {
+      "shape": "Óvalo suave con facciones simétricas y mandíbula sutilmente definida",
+      "skin": "Piel clara de tono cálido, textura natural con poros visibles hiperrealistas, acabado mate luminoso",
+      "eyes": "Color marrón avellana / miel cálido, almendrados, mirada expresiva y serena",
+      "eyebrows": "Oscuras, pobladas, arqueadas naturalmente y bien definidas",
+      "lips": "Labios carnosos, labial mate en tonos terracota / durazno cálido, sutil sonrisa natural"
+    },
+    "hair": {
+      "color": "Castaño oscuro profundo / negro natural",
+      "length": "Largo pasando los hombros / pecho",
+      "texture": "Lacio a ligeramente ondulado hacia las puntas, con volumen natural",
+      "styling": "Raya lateral marcada, mechones enmarcando el rostro"
+    },
+    "body": {
+      "build": "Femenina, estética y curvilínea armoniosa",
+      "bust": "Proporción busto llena y natural, anatomía realista y simétrica sin exageraciones",
+      "posture": "Segura, relajada, hombros descubiertos, porte elegante"
+    },
+    "signatureAesthetic": {
+      "clothing": "Tops y vestidos strapless (sin tirantes), escotes limpios, prendas ajustadas monocromáticas (negro, blanco, tonos tierra)",
+      "accessories": "Aretes de aro pequeños dorados clásicos, joyería minimalista",
+      "makeup": "Clean girl aesthetic, delineado sutil tipo cat-eye discreto, mejillas con rubor cálido, labial terracota mate"
+    }
+  },
+  "masterPrompts": {
+    "flux_midjourney_english": "A stunning, hyperrealistic candid portrait photo of Cami Ferrari, an attractive 24-year-old Latina woman with warm fair skin tone and natural realistic skin texture with visible fine pores. Long voluminous dark brown wavy hair falling over her shoulders with a soft side part. Beautiful warm hazel-brown almond eyes, naturally full defined dark eyebrows, gentle alluring smile looking into the camera. Wearing a minimalist black strapless tube top, showing collarbones and natural feminine décolletage with realistic bust proportions. Natural daytime diffused lighting, authentic smartphone selfie aesthetic, 35mm lens depth of field, 8k resolution, raw photo quality --no cartoon, 3d render, plastic smooth skin, bad anatomy, deformed eyes, overprocessed",
+    "base_subject_en": "Cami Ferrari, 24yo Latina woman, fair skin with warm undertones, soft natural facial texture, deep hazel-brown eyes, prominent neat dark eyebrows, matte terracotta lips, slight friendly smile. Long thick dark brown to black hair with side part and wavy tips. Feminine natural curvy figure, black strapless top, small gold hoop earrings.",
+    "negative_prompt": "blurry, CGI, 3D render, cartoon, doll-like, plastic skin, waxy texture, airbrushed, disproportionate breasts, deformed hands, extra limbs, bad eyes, poorly drawn face, mutated, flat colors"
+  }
+}

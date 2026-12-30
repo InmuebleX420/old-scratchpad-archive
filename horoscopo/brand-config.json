@@ -1,0 +1,146 @@
+{
+  "projectName": "Mi Zodiaco Hoy",
+  "brandHandle": "@mizodiacohoy",
+  "tagline": "Tu guía astral diaria: Amor, Dinero, Salud y Consejo Cósmico",
+  "watermarkText": "Mi Zodiaco Hoy",
+  "scheduleSlots": [
+    {
+      "time": "06:00",
+      "label": "Madrugada / Despertar (06:00 AM CST)"
+    }
+  ],
+  "format": "REEL_VERTICAL_9_16",
+  "palette": {
+    "backgroundDeep": "#0B0D1B",
+    "backgroundNebula": "#1E1035",
+    "goldPrimary": "#E5C07B",
+    "goldGlow": "#F5D061",
+    "textWhite": "#F8F9FA"
+  },
+  "astrologyRules": {
+    "groupingMode": "CALENDAR_MONTHS",
+    "signsByMonth": [
+      {
+        "monthNumber": 1,
+        "monthName": "Enero",
+        "sign": "Capricornio",
+        "symbol": "♑",
+        "dates": "22 Dic - 19 Ene",
+        "element": "Tierra",
+        "color": "#2E8B57"
+      },
+      {
+        "monthNumber": 2,
+        "monthName": "Febrero",
+        "sign": "Acuario",
+        "symbol": "♒",
+        "dates": "20 Ene - 18 Feb",
+        "element": "Aire",
+        "color": "#00BFFF"
+      },
+      {
+        "monthNumber": 3,
+        "monthName": "Marzo",
+        "sign": "Piscis",
+        "symbol": "♓",
+        "dates": "19 Feb - 20 Mar",
+        "element": "Agua",
+        "color": "#4169E1"
+      },
+      {
+        "monthNumber": 4,
+        "monthName": "Abril",
+        "sign": "Aries",
+        "symbol": "♈",
+        "dates": "21 Mar - 19 Abr",
+        "element": "Fuego",
+        "color": "#FF4500"
+      },
+      {
+        "monthNumber": 5,
+        "monthName": "Mayo",
+        "sign": "Tauro",
+        "symbol": "♉",
+        "dates": "20 Abr - 20 May",
+        "element": "Tierra",
+        "color": "#2E8B57"
+      },
+      {
+        "monthNumber": 6,
+        "monthName": "Junio",
+        "sign": "Géminis",
+        "symbol": "♊",
+        "dates": "21 May - 20 Jun",
+        "element": "Aire",
+        "color": "#00BFFF"
+      },
+      {
+        "monthNumber": 7,
+        "monthName": "Julio",
+        "sign": "Cáncer",
+        "symbol": "♋",
+        "dates": "21 Jun - 22 Jul",
+        "element": "Agua",
+        "color": "#4169E1"
+      },
+      {
+        "monthNumber": 8,
+        "monthName": "Agosto",
+        "sign": "Leo",
+        "symbol": "♌",
+        "dates": "23 Jul - 22 Ago",
+        "element": "Fuego",
+        "color": "#FF4500"
+      },
+      {
+        "monthNumber": 9,
+        "monthName": "Septiembre",
+        "sign": "Virgo",
+        "symbol": "♍",
+        "dates": "23 Ago - 22 Sep",
+        "element": "Tierra",
+        "color": "#2E8B57"
+      },
+      {
+        "monthNumber": 10,
+        "monthName": "Octubre",
+        "sign": "Libra",
+        "symbol": "♎",
+        "dates": "23 Sep - 22 Oct",
+        "element": "Aire",
+        "color": "#00BFFF"
+      },
+      {
+        "monthNumber": 11,
+        "monthName": "Noviembre",
+        "sign": "Escorpio",
+        "symbol": "♏",
+        "dates": "23 Oct - 21 Nov",
+        "element": "Agua",
+        "color": "#4169E1"
+      },
+      {
+        "monthNumber": 12,
+        "monthName": "Diciembre",
+        "sign": "Sagitario",
+        "symbol": "♐",
+        "dates": "22 Nov - 21 Dic",
+        "element": "Fuego",
+        "color": "#FF4500"
+      }
+    ],
+    "voice": "es-MX-DaliaNeural",
+    "voiceRate": "+10%",
+    "backgroundMusic": "ambient_mystic_cosmos.wav"
+  },
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "token": "",
+    "organizationId": "6b03a94740458756addc5885",
+    "channels": {
+      "instagram": "6b03ae3a8541f09ecb6f514d",
+      "facebook": "6b03ae5f8541f09ecb6f5346",
+      "tiktok": "6b03aea38541f09ecb6f56d6"
+    }
+  }
+}

@@ -1,0 +1,893 @@
+{
+  "lastIndex": 78,
+  "published": [
+    {
+      "index": 1,
+      "title": "Mañana Íntima en Sofá Lounge (Día 1)",
+      "dueAt": "2026-11-24T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_1_1795495824390.mp4?alt=media",
+      "channels": {
+        "instagram": "6b051792bc151fa8ad242c03",
+        "tiktok": "6b051794c43c1f2f5c8ba56c",
+        "facebook": "6b0517956734c08a26b1c4be"
+      }
+    },
+    {
+      "index": 2,
+      "title": "Fitness & Curvas Frente al Espejo (Día 1)",
+      "dueAt": "2026-11-24T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_2_1795495846473.mp4?alt=media",
+      "channels": {
+        "instagram": "6b0517a8bc151fa8ad24320b",
+        "tiktok": "6b0517aac43c1f2f5c8bace9",
+        "facebook": "6b0517abf0d7b1e0deb16428"
+      }
+    },
+    {
+      "index": 3,
+      "title": "OOTD Ceñido en Sala Lounge (Día 1)",
+      "dueAt": "2026-11-25T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_3_1795495869527.mp4?alt=media",
+      "channels": {
+        "instagram": "6b0517bf9a4bd32ca3f474d3",
+        "tiktok": "6b0517c09a4bd32ca3f47ae5",
+        "facebook": "6b0517c1c43c1f2f5c8bbb5d"
+      }
+    },
+    {
+      "index": 4,
+      "title": "Espejo de Tocador en Vestido Esmeralda (08:00 AM)",
+      "dueAt": "2026-11-24T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_4_1795496351101.mp4?alt=media",
+      "channels": {
+        "instagram": "6b0519a1f0d7b1e0deb1f539",
+        "tiktok": "6b0519a3db52b449cf27b7a6",
+        "facebook": "6b0519a4bc151fa8ad24c440"
+      }
+    },
+    {
+      "index": 5,
+      "title": "Little Crimson Dress en Vestidor (09:30 PM)",
+      "dueAt": "2026-11-25T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_5_1795496368199.mp4?alt=media",
+      "channels": {
+        "instagram": "6b0519b2bc151fa8ad24c70d",
+        "tiktok": "6b0519b39a4bd32ca3f4f7c9",
+        "facebook": "6b0519b4db52b449cf27bc6d"
+      }
+    },
+    {
+      "index": 6,
+      "title": "Test Cross-Post IG -> FB (cami_pose_001.jpg)",
+      "dueAt": "2026-12-08T23:29:38.730Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_test_crosspost_6_1796772566014.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1892d8b45aa8603c15ff40"
+      }
+    },
+    {
+      "index": 7,
+      "title": "Fitness & Curvas Frente al Espejo (Día 2)",
+      "dueAt": "2026-12-10T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_7_1796866645996.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1a0256a0eb7bdcb7f6fd83",
+        "facebook": "6b1a025759e95c301961fcf6"
+      }
+    },
+    {
+      "index": 8,
+      "title": "OOTD Ceñido en Sala Lounge (Día 2)",
+      "dueAt": "2026-12-10T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_8_1796866659869.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1a0264cd9f69c76fc3a9d4",
+        "tiktok": "6b1a0265a0eb7bdcb7f70245",
+        "facebook": "6b1a026559e95c30196200a9"
+      }
+    },
+    {
+      "index": 9,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 2)",
+      "dueAt": "2026-12-11T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_9_1796866674290.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1a0273a087e453d724d79d",
+        "facebook": "6b1a0273cd9f69c76fc3aa03"
+      }
+    },
+    {
+      "index": 10,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 2)",
+      "dueAt": "2026-12-11T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_10_1796866686970.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1a027f59e95c30196203f1",
+        "tiktok": "6b1a02808cbf86efa75fdd25",
+        "facebook": "6b1a0281a0eb7bdcb7f7091a"
+      }
+    },
+    {
+      "index": 11,
+      "title": "Mañana Íntima en Sofá Lounge (Día 3)",
+      "dueAt": "2026-12-11T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_11_1796866700862.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1a028d59e95c3019620545",
+        "facebook": "6b1a028ecd9f69c76fc3b250"
+      }
+    },
+    {
+      "index": 12,
+      "title": "Fitness & Curvas Frente al Espejo (Día 3)",
+      "dueAt": "2026-12-11T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_12_1796866714018.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1a029a8cbf86efa75fdebb",
+        "facebook": "6b1a029bcd9f69c76fc3b2ec"
+      }
+    },
+    {
+      "index": 13,
+      "title": "OOTD Ceñido en Sala Lounge (Día 3)",
+      "dueAt": "2026-12-11T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_13_1796963564116.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1b7ced661563a3c28366c0",
+        "tiktok": "6b1b7cee8bef3245b35708f4",
+        "facebook": "6b1b7cee8bef3245b35708f6"
+      }
+    },
+    {
+      "index": 14,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 3)",
+      "dueAt": "2026-12-12T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_14_1796963578046.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1b7cfa623bb28540485f27",
+        "facebook": "6b1b7cfb661563a3c2836794"
+      }
+    },
+    {
+      "index": 15,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 3)",
+      "dueAt": "2026-12-12T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_15_1796963591827.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1b7d08661563a3c2836c16",
+        "tiktok": "6b1b7d09f8a960ad80e99862",
+        "facebook": "6b1b7d0af8a960ad80e99863"
+      }
+    },
+    {
+      "index": 16,
+      "title": "Mañana Íntima en Sofá Lounge (Día 4)",
+      "dueAt": "2026-12-12T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_16_1796963606002.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1b7d16d26164b7b9e71b05",
+        "facebook": "6b1b7d17f8a960ad80e99948"
+      }
+    },
+    {
+      "index": 17,
+      "title": "Fitness & Curvas Frente al Espejo (Día 4)",
+      "dueAt": "2026-12-12T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_17_1796963620133.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1b7d25d26164b7b9e71bf4",
+        "facebook": "6b1b7d2504d05f6a736d7748"
+      }
+    },
+    {
+      "index": 18,
+      "title": "OOTD Ceñido en Sala Lounge (Día 4)",
+      "dueAt": "2026-12-12T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_18_1796963633239.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1b7d32661563a3c2837015",
+        "tiktok": "6b1b7d32f8a960ad80e999db",
+        "facebook": "6b1b7d338bef3245b35714e8"
+      }
+    },
+    {
+      "index": 19,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 4)",
+      "dueAt": "2026-12-13T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_19_1797049404097.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1ccc3df30f22d706a6bcb5",
+        "facebook": "6b1ccc3eeb81417f37ebe331"
+      }
+    },
+    {
+      "index": 20,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 4)",
+      "dueAt": "2026-12-13T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_20_1797049415726.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1ccc48eb81417f37ebe535",
+        "tiktok": "6b1ccc49f30f22d706a6bfa6",
+        "facebook": "6b1ccc4ae4127730e13e95b0"
+      }
+    },
+    {
+      "index": 21,
+      "title": "Mañana Íntima en Sofá Lounge (Día 5)",
+      "dueAt": "2026-12-13T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_21_1797049428205.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1ccc55f30f22d706a6c15a",
+        "facebook": "6b1ccc56e4127730e13e95dd"
+      }
+    },
+    {
+      "index": 22,
+      "title": "Fitness & Curvas Frente al Espejo (Día 5)",
+      "dueAt": "2026-12-13T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_22_1797049439378.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1ccc60669944ad5fb32051",
+        "facebook": "6b1ccc61bc9ba00e324768e6"
+      }
+    },
+    {
+      "index": 23,
+      "title": "OOTD Ceñido en Sala Lounge (Día 5)",
+      "dueAt": "2026-12-13T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_23_1797049451209.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1ccc6cf30f22d706a6c179",
+        "tiktok": "6b1ccc6dbc9ba00e32476918",
+        "facebook": "6b1ccc6deb81417f37ebeaf9"
+      }
+    },
+    {
+      "index": 24,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 5)",
+      "dueAt": "2026-12-14T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_24_1797131078408.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1e0b47bee0e9daaeb74820",
+        "facebook": "6b1e0b4874fb1334092a9ee6"
+      }
+    },
+    {
+      "index": 25,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 5)",
+      "dueAt": "2026-12-14T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_25_1797131089149.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1e0b52cc218f1d977e3169",
+        "tiktok": "6b1e0b534e5641fbcc99a57a",
+        "facebook": "6b1e0b5357640054285204ff"
+      }
+    },
+    {
+      "index": 26,
+      "title": "Mañana Íntima en Sofá Lounge (Día 6)",
+      "dueAt": "2026-12-14T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_26_1797131099517.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1e0b5ecc218f1d977e3370",
+        "facebook": "6b1e0b5f4e5641fbcc99a92c"
+      }
+    },
+    {
+      "index": 27,
+      "title": "Fitness & Curvas Frente al Espejo (Día 6)",
+      "dueAt": "2026-12-14T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_27_1797131112269.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1e0b6974fb1334092aa76a",
+        "facebook": "6b1e0b6a2efac0defcf1a9e8"
+      }
+    },
+    {
+      "index": 28,
+      "title": "OOTD Ceñido en Sala Lounge (Día 6)",
+      "dueAt": "2026-12-15T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_28_1797215664931.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1f55b24e5641fbccfc1747",
+        "tiktok": "6b1f55b34e5641fbccfc1749",
+        "facebook": "6b1f55b4409ff95798a805b7"
+      }
+    },
+    {
+      "index": 29,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 6)",
+      "dueAt": "2026-12-15T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_29_1797215676381.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1f55bd409ff95798a80643",
+        "facebook": "6b1f55becc218f1d97e1288b"
+      }
+    },
+    {
+      "index": 30,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 6)",
+      "dueAt": "2026-12-15T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_30_1797215685820.mp4?alt=media",
+      "channels": {
+        "instagram": "6b1f55c7cc218f1d97e12895",
+        "tiktok": "6b1f55c8bee0e9daae193c73",
+        "facebook": "6b1f55c8cc218f1d97e12899"
+      }
+    },
+    {
+      "index": 31,
+      "title": "Mañana Íntima en Sofá Lounge (Día 7)",
+      "dueAt": "2026-12-15T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_31_1797324544437.mp4?alt=media",
+      "channels": {
+        "instagram": "6b20ff0222004fc1aaa6e613",
+        "facebook": "6b20ff0322004fc1aaa6e69d"
+      }
+    },
+    {
+      "index": 32,
+      "title": "Fitness & Curvas Frente al Espejo (Día 7)",
+      "dueAt": "2026-12-16T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_32_1797324556956.mp4?alt=media",
+      "channels": {
+        "instagram": "6b20ff0e9500d7102740a3b0",
+        "facebook": "6b20ff0f9500d7102740a3b4"
+      }
+    },
+    {
+      "index": 33,
+      "title": "OOTD Ceñido en Sala Lounge (Día 7)",
+      "dueAt": "2026-12-16T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_33_1797324569513.mp4?alt=media",
+      "channels": {
+        "instagram": "6b20ff1a9694cc3366290ed5",
+        "tiktok": "6b20ff1bd3d77661118ea8a8",
+        "facebook": "6b20ff1c9694cc33662913ce"
+      }
+    },
+    {
+      "index": 34,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 7)",
+      "dueAt": "2026-12-16T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_34_1797324581853.mp4?alt=media",
+      "channels": {
+        "instagram": "6b20ff27d3d77661118eaf7e",
+        "facebook": "6b20ff282c565a3e24d4d6a2"
+      }
+    },
+    {
+      "index": 35,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 7)",
+      "dueAt": "2026-12-16T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_35_1797324594048.mp4?alt=media",
+      "channels": {
+        "instagram": "6b20ff33c9b6d3500d96cb0d",
+        "tiktok": "6b20ff349694cc3366291c4a",
+        "facebook": "6b20ff349500d7102740b7a1"
+      }
+    },
+    {
+      "index": 36,
+      "title": "Mañana Íntima en Sofá Lounge (Día 1)",
+      "dueAt": "2026-12-16T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_36_1797324606390.mp4?alt=media",
+      "channels": {
+        "instagram": "6b20ff3f9694cc33662927ca",
+        "facebook": "6b20ff402c565a3e24d4e32b"
+      }
+    },
+    {
+      "index": 37,
+      "title": "Fitness & Curvas Frente al Espejo (Día 1)",
+      "dueAt": "2026-12-17T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_37_1797397628879.mp4?alt=media",
+      "channels": {
+        "instagram": "6b221c7e1052e0dcc41aaa0f",
+        "facebook": "6b221c7e7015302f331cc7c5"
+      }
+    },
+    {
+      "index": 38,
+      "title": "OOTD Ceñido en Sala Lounge (Día 1)",
+      "dueAt": "2026-12-17T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_38_1797397640197.mp4?alt=media",
+      "channels": {
+        "instagram": "6b221c89392630679042782d",
+        "tiktok": "6b221c8a3926306790427837",
+        "facebook": "6b221c8a3926306790427838"
+      }
+    },
+    {
+      "index": 39,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 1)",
+      "dueAt": "2026-12-17T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_39_1797397652697.mp4?alt=media",
+      "channels": {
+        "instagram": "6b221c957015302f331cccc1",
+        "facebook": "6b221c963bd148c2c9ad1f8f"
+      }
+    },
+    {
+      "index": 40,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 1)",
+      "dueAt": "2026-12-17T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_40_1797397663912.mp4?alt=media",
+      "channels": {
+        "instagram": "6b221ca0ff6a6920646e75c9",
+        "tiktok": "6b221ca17015302f331cce70",
+        "facebook": "6b221ca2ff6a6920646e75cb"
+      }
+    },
+    {
+      "index": 41,
+      "title": "Mañana Íntima en Sofá Lounge (Día 2)",
+      "dueAt": "2026-12-17T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_41_1797397676445.mp4?alt=media",
+      "channels": {
+        "instagram": "6b221cad1052e0dcc41ab396",
+        "facebook": "6b221cae15fab30c3c58e26d"
+      }
+    },
+    {
+      "index": 42,
+      "title": "Fitness & Curvas Frente al Espejo (Día 2)",
+      "dueAt": "2026-12-18T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_42_1797452592356.mp4?alt=media",
+      "channels": {
+        "instagram": "6b22f33104abdfeebe92a529",
+        "facebook": "6b22f33234bd0f5efd5c1182"
+      }
+    },
+    {
+      "index": 43,
+      "title": "OOTD Ceñido en Sala Lounge (Día 2)",
+      "dueAt": "2026-12-18T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_43_1797452604470.mp4?alt=media",
+      "channels": {
+        "instagram": "6b22f33d34bd0f5efd5c16fd",
+        "tiktok": "6b22f33effc0cf8cfc14ef34",
+        "facebook": "6b22f33f8a10d7331707fea1"
+      }
+    },
+    {
+      "index": 44,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 2)",
+      "dueAt": "2026-12-18T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_44_1797527803953.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2418fef3cc4cb5c3acde8d",
+        "facebook": "6b2418ff917ccef3f2e3ae54"
+      }
+    },
+    {
+      "index": 45,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 2)",
+      "dueAt": "2026-12-18T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_45_1797527819599.mp4?alt=media",
+      "channels": {
+        "instagram": "6b24190d706febf85d0819ee",
+        "tiktok": "6b24190e6941deaf20fe2e90",
+        "facebook": "6b24190f6941deaf20fe2ea2"
+      }
+    },
+    {
+      "index": 46,
+      "title": "Mañana Íntima en Sofá Lounge (Día 3)",
+      "dueAt": "2026-12-18T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_46_1797527836192.mp4?alt=media",
+      "channels": {
+        "instagram": "6b24191d706febf85d082540",
+        "facebook": "6b24191f6941deaf20fe3394"
+      }
+    },
+    {
+      "index": 47,
+      "title": "Fitness & Curvas Frente al Espejo (Día 3)",
+      "dueAt": "2026-12-19T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_47_1797527850955.mp4?alt=media",
+      "channels": {
+        "instagram": "6b24192cf3cc4cb5c3acf364",
+        "facebook": "6b24192d917ccef3f2e3c849"
+      }
+    },
+    {
+      "index": 48,
+      "title": "OOTD Ceñido en Sala Lounge (Día 3)",
+      "dueAt": "2026-12-19T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_48_1797612705137.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2564a2968b653692b87dd7",
+        "tiktok": "6b2564a3a836adf36faae435",
+        "facebook": "6b2564a31e0027272aa9962a"
+      }
+    },
+    {
+      "index": 49,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 3)",
+      "dueAt": "2026-12-19T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_49_1797612717697.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2564aea836adf36faaea19",
+        "facebook": "6b2564af1e0027272aa99771"
+      }
+    },
+    {
+      "index": 50,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 3)",
+      "dueAt": "2026-12-19T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_50_1797612728575.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2564b9818e37f1e7306bdc",
+        "tiktok": "6b2564bab0080467bdb94986",
+        "facebook": "6b2564bba03edf1240c81246"
+      }
+    },
+    {
+      "index": 51,
+      "title": "Mañana Íntima en Sofá Lounge (Día 4)",
+      "dueAt": "2026-12-19T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_51_1797612740560.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2564c5a03edf1240c81643",
+        "facebook": "6b2564c6a836adf36faaee30"
+      }
+    },
+    {
+      "index": 52,
+      "title": "Fitness & Curvas Frente al Espejo (Día 4)",
+      "dueAt": "2026-12-20T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_52_1797612751437.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2564d0968b653692b88d3f",
+        "facebook": "6b2564d1818e37f1e730715f"
+      }
+    },
+    {
+      "index": 53,
+      "title": "OOTD Ceñido en Sala Lounge (Día 4)",
+      "dueAt": "2026-12-20T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_53_1797695913855.mp4?alt=media",
+      "channels": {
+        "instagram": "6b26a9abcdca2b4c2a208784",
+        "tiktok": "6b26a9abcdca2b4c2a208786",
+        "facebook": "6b26a9ac7e60991f2d5e5cf7"
+      }
+    },
+    {
+      "index": 54,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 4)",
+      "dueAt": "2026-12-20T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_54_1797695928267.mp4?alt=media",
+      "channels": {
+        "instagram": "6b26a9b9cdca2b4c2a2088dd",
+        "facebook": "6b26a9ba7e60991f2d5e5e32"
+      }
+    },
+    {
+      "index": 55,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 4)",
+      "dueAt": "2026-12-20T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_55_1797695941902.mp4?alt=media",
+      "channels": {
+        "instagram": "6b26a9c6ba690c34a1e197c8",
+        "tiktok": "6b26a9c78853afb10bce3328",
+        "facebook": "6b26a9c8425e7504c4426e42"
+      }
+    },
+    {
+      "index": 56,
+      "title": "Mañana Íntima en Sofá Lounge (Día 5)",
+      "dueAt": "2026-12-20T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_56_1797695957145.mp4?alt=media",
+      "channels": {
+        "instagram": "6b26a9d6425e7504c4426e7e",
+        "facebook": "6b26a9d67e60991f2d5e60f5"
+      }
+    },
+    {
+      "index": 57,
+      "title": "Fitness & Curvas Frente al Espejo (Día 5)",
+      "dueAt": "2026-12-21T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_57_1797695971450.mp4?alt=media",
+      "channels": {
+        "instagram": "6b26a9e4ba690c34a1e1a14b",
+        "facebook": "6b26a9e5cdca2b4c2a20959c"
+      }
+    },
+    {
+      "index": 58,
+      "title": "OOTD Ceñido en Sala Lounge (Día 5)",
+      "dueAt": "2026-12-21T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_58_1797783370954.mp4?alt=media",
+      "channels": {
+        "instagram": "6b27ff4c1ade8fa540a8b40a",
+        "tiktok": "6b27ff4d544619e1601e7a96",
+        "facebook": "6b27ff4ecdca2b4c2a97ecf5"
+      }
+    },
+    {
+      "index": 59,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 5)",
+      "dueAt": "2026-12-21T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_59_1797783384643.mp4?alt=media",
+      "channels": {
+        "instagram": "6b27ff5a1ade8fa540a8c1f1",
+        "facebook": "6b27ff5b0a2e7b2b427d7578"
+      }
+    },
+    {
+      "index": 60,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 5)",
+      "dueAt": "2026-12-21T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_60_1797783396709.mp4?alt=media",
+      "channels": {
+        "instagram": "6b27ff66544619e1601e9036",
+        "tiktok": "6b27ff67544619e1601e9084",
+        "facebook": "6b27ff67544619e1601e9085"
+      }
+    },
+    {
+      "index": 61,
+      "title": "Mañana Íntima en Sofá Lounge (Día 6)",
+      "dueAt": "2026-12-21T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_61_1797783410034.mp4?alt=media",
+      "channels": {
+        "instagram": "6b27ff730a2e7b2b427d81b0",
+        "facebook": "6b27ff740a2e7b2b427d81b2"
+      }
+    },
+    {
+      "index": 62,
+      "title": "Fitness & Curvas Frente al Espejo (Día 6)",
+      "dueAt": "2026-12-22T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_62_1797783421963.mp4?alt=media",
+      "channels": {
+        "instagram": "6b27ff7f0a2e7b2b427d8afa",
+        "facebook": "6b27ff811ade8fa540a8d810"
+      }
+    },
+    {
+      "index": 63,
+      "title": "OOTD Ceñido en Sala Lounge (Día 6)",
+      "dueAt": "2026-12-22T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_63_1797884500519.mp4?alt=media",
+      "channels": {
+        "instagram": "6b298a56801eb03ba491d9c6",
+        "tiktok": "6b298a573b65396bbb8aebea",
+        "facebook": "6b298a58c68fac9a27b6ba8a"
+      }
+    },
+    {
+      "index": 64,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 6)",
+      "dueAt": "2026-12-22T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_64_1797884510964.mp4?alt=media",
+      "channels": {
+        "instagram": "6b298a60863ca9cf1ddee65a",
+        "facebook": "6b298a6155f9eed0a5c7cde1"
+      }
+    },
+    {
+      "index": 65,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 6)",
+      "dueAt": "2026-12-22T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_65_1797884520670.mp4?alt=media",
+      "channels": {
+        "instagram": "6b298a699fbd59a090a2334d",
+        "tiktok": "6b298a6a55f9eed0a5c7d56d",
+        "facebook": "6b298a6b3b65396bbb8af5e3"
+      }
+    },
+    {
+      "index": 66,
+      "title": "Mañana Íntima en Sofá Lounge (Día 7)",
+      "dueAt": "2026-12-22T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_66_1797884530640.mp4?alt=media",
+      "channels": {
+        "instagram": "6b298a73801eb03ba491ea0d",
+        "facebook": "6b298a74c68fac9a27b6d886"
+      }
+    },
+    {
+      "index": 67,
+      "title": "Fitness & Curvas Frente al Espejo (Día 7)",
+      "dueAt": "2026-12-23T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_67_1797884539850.mp4?alt=media",
+      "channels": {
+        "instagram": "6b298a7d55f9eed0a5c7e1b1",
+        "facebook": "6b298a7d801eb03ba491f129"
+      }
+    },
+    {
+      "index": 68,
+      "title": "OOTD Ceñido en Sala Lounge (Día 7)",
+      "dueAt": "2026-12-23T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_68_1797884548759.mp4?alt=media",
+      "channels": {
+        "instagram": "6b298a85c68fac9a27b6deae",
+        "tiktok": "6b298a86801eb03ba491f242",
+        "facebook": "6b298a87c68fac9a27b6deb1"
+      }
+    },
+    {
+      "index": 69,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 7)",
+      "dueAt": "2026-12-23T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_69_1797962681133.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2abbbbc97acf3c10c6f474",
+        "facebook": "6b2abbbc325413f17a684889"
+      }
+    },
+    {
+      "index": 70,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 7)",
+      "dueAt": "2026-12-23T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_70_1797962693420.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2abbc6325413f17a685227",
+        "tiktok": "6b2abbc8ebb2a1830b5d2ae3",
+        "facebook": "6b2abbc86fe4b730c8e983c0"
+      }
+    },
+    {
+      "index": 71,
+      "title": "Mañana Íntima en Sofá Lounge (Día 1)",
+      "dueAt": "2026-12-23T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_71_1797962706840.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2abbd4fa9d6c9e0498f286",
+        "facebook": "6b2abbd6c97acf3c10c70d50"
+      }
+    },
+    {
+      "index": 72,
+      "title": "Fitness & Curvas Frente al Espejo (Día 1)",
+      "dueAt": "2026-12-24T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_72_1797962719988.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2abbe2325413f17a687531",
+        "facebook": "6b2abbe3fa9d6c9e0498fea9"
+      }
+    },
+    {
+      "index": 73,
+      "title": "OOTD Ceñido en Sala Lounge (Día 1)",
+      "dueAt": "2026-12-24T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_73_1797962733894.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2abbef325413f17a687c1b",
+        "tiktok": "6b2abbf0fa9d6c9e04990a2a",
+        "facebook": "6b2abbf1c97acf3c10c73240"
+      }
+    },
+    {
+      "index": 74,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 1)",
+      "dueAt": "2026-12-24T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_74_1798048853111.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2c0c56bec2c2a8542f0601",
+        "facebook": "6b2c0c58ff53bdb879a722fa"
+      }
+    },
+    {
+      "index": 75,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 1)",
+      "dueAt": "2026-12-24T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_75_1798048868635.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2c0c67ff53bdb879a7322c",
+        "tiktok": "6b2c0c6aff53bdb879a738ad",
+        "facebook": "6b2c0c6e4b424460a1dd2cb5"
+      }
+    },
+    {
+      "index": 76,
+      "title": "Mañana Íntima en Sofá Lounge (Día 2)",
+      "dueAt": "2026-12-24T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_76_1798048890313.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2c0c7e28a704705db93436",
+        "facebook": "6b2c0c8045634be0ca2a9970"
+      }
+    },
+    {
+      "index": 77,
+      "title": "Fitness & Curvas Frente al Espejo (Día 2)",
+      "dueAt": "2026-12-25T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_77_1798048908644.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2c0c9145634be0ca2aa192",
+        "facebook": "6b2c0ca7bec2c2a8542f35dd"
+      }
+    },
+    {
+      "index": 78,
+      "title": "OOTD Ceñido en Sala Lounge (Día 2)",
+      "dueAt": "2026-12-25T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_78_1798048946787.mp4?alt=media",
+      "channels": {
+        "instagram": "6b2c0cb40f88d7acd628c7f5",
+        "tiktok": "6b2c0cb5ff53bdb879a763a6",
+        "facebook": "6b2c0cb728a704705db962cf"
+      }
+    }
+  ],
+  "usedPoseFiles": [
+    "cami_pose_001.jpg",
+    "cami_pose_002.jpg",
+    "cami_pose_003.jpg",
+    "cami_pose_004.jpg",
+    "cami_pose_005.jpg",
+    "cami_pose_006.jpg",
+    "cami_pose_007.jpg",
+    "cami_pose_008.jpg",
+    "cami_pose_009.jpg",
+    "cami_pose_010.jpg",
+    "cami_pose_011.jpg",
+    "cami_pose_012.jpg",
+    "cami_pose_013.jpg",
+    "cami_pose_014.jpg",
+    "cami_pose_015.jpg",
+    "cami_pose_016.jpg",
+    "cami_pose_017.jpg",
+    "cami_pose_018.jpg",
+    "cami_pose_019.jpg",
+    "cami_pose_020.jpg",
+    "cami_pose_021.jpg",
+    "cami_pose_022.jpg",
+    "cami_pose_023.jpg",
+    "cami_pose_024.jpg",
+    "cami_pose_025.jpg",
+    "cami_pose_026.jpg",
+    "cami_pose_027.jpg",
+    "cami_pose_028.jpg",
+    "cami_pose_029.jpg",
+    "cami_pose_030.jpg",
+    "cami_pose_031.jpg",
+    "cami_pose_032.jpg",
+    "cami_pose_033.jpg",
+    "cami_pose_034.jpg",
+    "cami_pose_035.jpg",
+    "cami_pose_036.jpg",
+    "cami_pose_037.jpg",
+    "cami_pose_038.jpg",
+    "cami_pose_039.jpg",
+    "cami_pose_040.jpg",
+    "cami_pose_041.jpg",
+    "cami_pose_042.jpg",
+    "cami_pose_043.jpg",
+    "cami_pose_044.jpg",
+    "cami_pose_045.jpg",
+    "cami_pose_046.jpg",
+    "cami_pose_047.jpg",
+    "cami_pose_048.jpg",
+    "cami_pose_049.jpg",
+    "cami_pose_050.jpg",
+    "cami_pose_051.jpg",
+    "cami_pose_052.jpg",
+    "cami_pose_053.jpg",
+    "cami_pose_054.jpg",
+    "cami_pose_055.jpg",
+    "cami_pose_056.jpg",
+    "cami_pose_057.jpg",
+    "cami_pose_058.jpg",
+    "cami_pose_059.jpg",
+    "cami_pose_060.jpg",
+    "cami_pose_061.jpg",
+    "cami_pose_062.jpg",
+    "cami_pose_063.jpg",
+    "cami_pose_064.jpg",
+    "cami_pose_065.jpg",
+    "cami_pose_066.jpg",
+    "cami_pose_067.jpg",
+    "cami_pose_068.jpg",
+    "cami_pose_069.jpg",
+    "cami_pose_070.jpg",
+    "cami_pose_071.jpg",
+    "cami_pose_072.jpg",
+    "cami_pose_073.jpg"
+  ]
+}

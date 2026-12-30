@@ -1,0 +1,5 @@
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_fuego/clip_intro_fuego.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_fuego/clip_01_aries.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_fuego/clip_02_leo.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_fuego/clip_03_sagitario.mp4'
+file '/home/runner/work/social-media-autopilot/social-media-autopilot/horoscopo/temp_element_fuego/clip_outro_fuego.mp4'

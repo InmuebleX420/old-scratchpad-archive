@@ -1,0 +1,68 @@
+name: Radar Chismecito Autopilot (Cada 2 Horas - 100% Cloud)
+
+on:
+  schedule:
+    # Planificador diario de madrugada (programa los 9 slots 06:00-22:00 CDMX en Buffer):
+    # 04:15 CST -> 10:15 UTC | Respaldo 05:10 CST -> 11:10 UTC
+    - cron: '15 10 * * *'
+    - cron: '10 11 * * *'
+    # Respaldo cada 2 horas de 6:00 AM a 10:00 PM CDMX (solo publica si el slot no está cubierto en Buffer):
+    - cron: '7 0,2,4,12,14,16,18,20,22 * * *'
+  workflow_dispatch:
+    inputs:
+      plan_day:
+        description: 'Programar todos los slots pendientes del día en Buffer (true/false)'
+        required: false
+        default: 'false'
+
+concurrency:
+  group: radar-chismecito-cloud
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 Clonar Repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 📦 Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: 🎥 Instalar FFmpeg y Fuentes Tipográficas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+
+      - name: 📥 Instalar Dependencias
+        run: npm install --omit=optional
+
+      - name: 🚀 Publicar Primicia en Vivo o Planificar Día en Buffer
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_TOKEN_RADAR: ${{ secrets.BUFFER_TOKEN_RADAR }}
+          PLAN_DAY: ${{ github.event.inputs.plan_day == 'false' && 'false' || 'true' }}
+        run: node noticias-famosos/auto-dispatcher.js
+
+      - name: 💾 Persistir Historial y Tabla Editorial
+        if: always()
+        run: |
+          git config --global user.name "Radar Chismecito Cloud Bot"
+          git config --global user.email "bot@radarchismecito.com"
+          git add noticias-famosos/history_published.json noticias-famosos/TABLA_CONTROL_EDITORIAL.md
+          if git diff --staged --quiet; then
+            echo "Sin cambios en historial."
+          else
+            git commit -m "chore(radar): actualizar historial de primicias [skip ci]"
+            git pull --rebase origin main || true
+            git push origin main
+          fi

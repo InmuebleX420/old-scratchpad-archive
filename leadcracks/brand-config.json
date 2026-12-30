@@ -1,0 +1,34 @@
+{
+  "projectName": "LeadCracks CRM",
+  "phoneticPronunciation": "lid cracs",
+  "tagline": "El CRM con WhatsApp e IA que convierte a tu equipo en Campeones en Ventas",
+  "website": "leadcracks.com",
+  "websiteUrl": "https://leadcracks.com",
+  "watermarkText": "LEADCRACKS.COM",
+  "crmProjectPath": "Z:\\usb1_1\\Descargas\\New folder\\lccrm",
+  "rules": {
+    "websiteOnly": true,
+    "noPhoneInCopy": true,
+    "voice": "es-PE-AlexNeural",
+    "voiceRate": "+10%"
+  },
+  "instagramCooldownUntil": "2026-11-26T14:30:00Z",
+  "scheduleSlots": [
+    {
+      "time": "18:30",
+      "label": "Tarde (06:30 PM)",
+      "pillar": "VENTA_Y_VALOR",
+      "description": "Contenido Comercial, Demostración de Spotter AI y Conversión B2B hacia leadcracks.com"
+    }
+  ],
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "token": "",
+    "organizationId": "6adf5e89f117351688223089",
+    "channels": {
+      "facebook": "6adf60632f1f5ed648d98556",
+      "youtube": "6adf645f2f1f5ed648d9b05d",
+      "instagram": "6adf72252f1f5ed648da6e3d"
+    }
+  }
+}

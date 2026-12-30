@@ -1,0 +1,35 @@
+{
+  "name": "Xime Avatar (Ximena Clothes)",
+  "handle": "@ximena_clothes_",
+  "age": 27,
+  "nationality": "Latina / Mexicana",
+  "referenceImage": "C:/Users/ifr_9/.gemini/antigravity/brain/9472268c-1410-4d32-bc82-75011e082b02/.user_uploaded/uploaded_media_1797734744180.jpg",
+  "physicalTraits": {
+    "face": {
+      "shape": "Óvalo armónico con pómulos suaves y sonrisa luminosa y natural",
+      "skin": "Piel clara-cálida / trigueña luminosa con textura natural y brillo saludable al sol",
+      "eyes": "Color café oscuro expresivo, almendrados, mirada alegre y cercana",
+      "eyebrows": "Oscuras, naturales y bien definidas",
+      "lips": "Labios naturales con brillo suave o tono nude-durazno"
+    },
+    "hair": {
+      "color": "Castaño muy oscuro / negro natural",
+      "length": "Largo debajo de los hombros",
+      "texture": "Lacio sedoso con caída natural",
+      "styling": "Raya al medio pulida detrás de las orejas"
+    },
+    "body": {
+      "build": "Esbelta, femenina y estilizada",
+      "posture": "Alegre, relajada, segura y profesional"
+    },
+    "signatureAesthetic": {
+      "clothing": "Casual chic con piezas estilo SHEIN: tops café chocolate, chalecos beige, faldas neutras, blazers, denim recto",
+      "accessories": "Arracadas doradas medianas, collar rígido dorado minimalista, lentes cat-eye oscuros, bolso estructurado",
+      "makeup": "Soft glam luminoso (Rare Beauty, Dior, Fenty, NYX, MAC, Yuya): piel fresca, rubor durazno y gloss"
+    }
+  },
+  "masterPrompts": {
+    "base_subject_en": "A 27-year-old Latina Mexican woman with warm light-tan glowing skin, silky straight dark brown-black hair with a clean center part tucked behind her ears, warm dark brown almond eyes, natural neat eyebrows, bright genuine smile, wearing small gold hoop earrings and a minimalist gold collar necklace, authentic 35mm photography, natural skin texture, no plastic look.",
+    "negative_prompt": "blurry, CGI, 3D render, cartoon, plastic skin, deformed hands, extra limbs, text, watermark"
+  }
+}

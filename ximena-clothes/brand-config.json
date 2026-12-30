@@ -1,0 +1,45 @@
+{
+  "projectName": "Ximena Clothes",
+  "handle": "@ximena_clothes_",
+  "timezone": "America/Mexico_City",
+  "timezoneOffset": "-06:00",
+  "slots": {
+    "morning": {
+      "time": "09:00:00",
+      "type": "mirror_motivational_reel",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "midday": {
+      "time": "14:00:00",
+      "type": "beauty_review_carousel",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "night": {
+      "time": "20:00:00",
+      "type": "outfit_scenario_reel",
+      "channels": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ]
+    }
+  },
+  "buffer": {
+    "mcpUrl": "https://mcp.buffer.com/mcp",
+    "organizationId": "6b2734502fad368696acd9c2",
+    "channels": {
+      "instagram": "6b27348bb77058c0402f3003",
+      "facebook": "6b2734adb77058c0402f30c3",
+      "tiktok": "6b273504b77058c0402f3301"
+    },
+    "token": ""
+  }
+}

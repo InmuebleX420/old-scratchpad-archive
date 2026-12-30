@@ -1,0 +1,56 @@
+{
+  "brandName": "InmuebleX",
+  "phoneticPronunciation": "inmuéblecs",
+  "website": "inmueblex.com.mx",
+  "contact": {
+    "whatsapp": "442 376 4776",
+    "whatsappDigits": "4423764776",
+    "callToActionVoice": "WhatsApp al 442 376 4776",
+    "callToActionBanner": "WHATSAPP: 442 376 4776"
+  },
+  "legalDisclaimer": "⚠️ Precio y disponibilidad sujetos a cambios sin previo aviso.",
+  "rules": {
+    "mandatoryDisclaimer": true,
+    "whatsappOnly": true,
+    "voice": "es-PE-AlexNeural",
+    "voiceRate": "+10%",
+    "forbiddenTerms": [
+      "PROFECO",
+      "NOM-247",
+      "NOM-247-SE-2021",
+      "SIROC"
+    ],
+    "utmRequired": true
+  },
+  "scheduleSlots": [
+    {
+      "time": "12:30",
+      "label": "Mediodía (12:30 PM)"
+    }
+  ],
+  "voiceSettings": {
+    "voice": "es-PE-AlexNeural",
+    "rate": "+10%",
+    "outputFormat": "audio-24khz-96kbitrate-mono-mp3"
+  },
+  "buffer": {
+    "accountEmail": "atencion@inmueblex.com.mx",
+    "organizationId": "6adacfdde846ddd67bb7270e",
+    "channels": {
+      "youtube": "6adad1fe778b240e2f97329a",
+      "facebook": "6adad1cb778b240e2f9730d9",
+      "instagram": "6adad18f778b240e2f972eba"
+    },
+    "token": ""
+  },
+  "bufferSecondary": {
+    "accountEmail": "construye@inmueblex.com.mx",
+    "organizationId": "6b243e4dc10aa1f1fc04a031",
+    "channels": {
+      "tiktok": "6b244575b77058c04001b780",
+      "linkedin": "6b2445bcb77058c04001bac9",
+      "googlebusiness": "6b24463ab77058c04001c086"
+    },
+    "token": ""
+  }
+}

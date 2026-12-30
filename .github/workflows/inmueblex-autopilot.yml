@@ -1,0 +1,73 @@
+name: InmuebleX 4-Pilares Autopilot (5x/Día Cloud CDMX)
+
+on:
+  schedule:
+    # 5 publicaciones diarias en horario de Ciudad de México (CST / UTC-6):
+    # - 08:55 AM CST (14:55 UTC) -> Turno 1: 09:00 AM CDMX
+    # - 11:25 AM CST (17:25 UTC) -> Turno 2: 11:30 AM CDMX
+    # - 02:25 PM CST (20:25 UTC) -> Turno 3: 02:30 PM CDMX
+    # - 05:25 PM CST (23:25 UTC) -> Turno 4: 05:30 PM CDMX
+    # - 08:25 PM CST (02:25 UTC) -> Turno 5: 08:30 PM CDMX
+    - cron: '55 14 * * *'
+    - cron: '25 17 * * *'
+    - cron: '25 20 * * *'
+    - cron: '25 23 * * *'
+    - cron: '25 2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: inmueblex-cloud-autopilot
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+
+    steps:
+      - name: 📥 Clonar Repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 📦 Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: 🎥 Instalar FFmpeg y Fuentes Tipográficas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+
+      - name: 📥 Instalar Dependencias
+        run: npm install --omit=optional
+
+      - name: 🚀 Ejecutar Despachador de 4 Pilares InmuebleX (YouTube, Instagram, Facebook)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_TOKEN_INMUEBLEX: ${{ secrets.BUFFER_TOKEN_INMUEBLEX }}
+          BUFFER_TOKEN_CONSTRUYE: ${{ secrets.BUFFER_TOKEN_CONSTRUYE }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "55 14 * * *" ]; then
+            echo "🖼️ Turno 09:00 AM CDMX -> Carrusel diario de estilos post de arquitectura"
+            node auto-dispatcher.js --now --carousel
+          else
+            node auto-dispatcher.js --now
+          fi
+
+      - name: 💾 Persistir Inventario, Pilares y Bitácora Editorial
+        run: |
+          git config --global user.name "InmuebleX Cloud Bot"
+          git config --global user.email "bot@inmueblex.com.mx"
+          git add inventario_vivo.json catalogo_estrategia_4_pilares.json TABLA_CONTROL_EDITORIAL.md logs/auto_dispatcher.log || true
+          if git diff --staged --quiet; then
+            echo "Sin cambios pendientes en inventario."
+          else
+            git commit -m "chore(inmueblex): actualizar pilares, inventario y bitácora editorial [skip ci]"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
