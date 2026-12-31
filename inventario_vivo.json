@@ -611,13 +611,16 @@
     "horario": "AHORA",
     "turno": "Mañana (09:00 AM)",
     "formato": "Video Reel",
-    "status": "PENDIENTE",
+    "status": "PUBLICADO",
     "publicaciones": {
-      "youtube": "6afe0ac437e9f56868bda41b",
-      "instagram": "6afe0ac772a787cbb5de04a3",
-      "facebook": "6afe0ad337e9f56868bdb39a",
-      "videoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fvideo_propiedad_22_1795033793582.mp4?alt=media",
-      "fechaReal": "2026-11-18T20:30:21.848Z"
+      "youtube": null,
+      "instagram": "6b36b1c457624d7ef75e3612",
+      "facebook": "6b36b1c5897ea290663fa03c",
+      "videoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fvideo_propiedad_22_1798746563004.mp4?alt=media",
+      "fechaReal": "2026-12-31T19:49:28.269Z",
+      "tiktok": "6b36b1c6583649d135407bb2",
+      "linkedin": "6b36b1c7e2ea5b4836791871",
+      "googlebusiness": "6b36b1c8897ea290663fa053"
     },
     "feedbackVentas": null,
     "precio": "$1,050,000 MXN",
