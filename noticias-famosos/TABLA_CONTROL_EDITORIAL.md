@@ -172,3 +172,12 @@
 | 30/12/2026 | 01:02 p.m. | 18:00 (HORA_PICO_VIRAL — Giro de carrera a TV) | Gusgri | Video Reel 9:16 | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) |
 | 30/12/2026 | 01:08 p.m. | 20:00 (ALFOMBRA_ROJA_Y_GLAMOUR — Emergencia médica en Monterrey) | Lupillo Rivera | Video Reel 9:16 | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) |
 | 30/12/2026 | 01:09 p.m. | 22:00 (CIERRE_CANDENTE_NOCTURNO — Lleno total en destinos VIP) | Destinos Turísticos de México | Video Reel 9:16 | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) |
+| 31/12/2026 | 03:19 a.m. | 06:00 (MADRUGUETE_FARANDULA — Preparación del cartel estelar) | Artistas y figuras del Festival Zacatecas | Video Reel 9:16 | 🕒 Programado (06:00 CST) | 🕒 Programado (06:00 CST) | 🕒 Programado (06:00 CST) |
+| 31/12/2026 | 03:20 a.m. | 08:00 (DESAYUNO_CON_VENENO — Confirmación oficial del evento) | Ciudad de México y Artistas Invitados | Video Reel 9:16 | 🕒 Programado (08:00 CST) | 🕒 Programado (08:00 CST) | 🕒 Programado (08:00 CST) |
+| 31/12/2026 | 03:20 a.m. | 10:00 (BOMBA_MATUTINA — Presión global de fans) | Rain | Video Reel 9:16 | 🕒 Programado (10:00 CST) | 🕒 Programado (10:00 CST) | 🕒 Programado (10:00 CST) |
+| 31/12/2026 | 03:21 a.m. | 12:00 (FUEGO_DEL_MEDIODIA — Pérdida del campeonato) | Penta Zero Miedo, Je'von Evans, Carmelo Hayes y Cruz Montana | Video Reel 9:16 | 🕒 Programado (12:00 CST) | 🕒 Programado (12:00 CST) | 🕒 Programado (12:00 CST) |
+| 31/12/2026 | 03:21 a.m. | 14:00 (SOBREMESA_DE_FAMOSOS — Convocatoria y Requisitos) | Participantes Survivor México | Video Reel 9:16 | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) |
+| 31/12/2026 | 03:22 a.m. | 16:00 (POLEMICA_DE_LA_TARDE — Recomendación de streaming) | Fans de Prime Video | Video Reel 9:16 | 🕒 Programado (16:00 CST) | 🕒 Programado (16:00 CST) | 🕒 Programado (16:00 CST) |
+| 31/12/2026 | 03:23 a.m. | 18:00 (HORA_PICO_VIRAL — Caos en el set) | Crispin Glover | Video Reel 9:16 | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) |
+| 31/12/2026 | 03:24 a.m. | 20:00 (ALFOMBRA_ROJA_Y_GLAMOUR — Récord histórico de audiencia) | Elenco de Harry Potter | Video Reel 9:16 | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) |
+| 31/12/2026 | 03:25 a.m. | 22:00 (CIERRE_CANDENTE_NOCTURNO — Fecha confirmada 2028) | Elenco de Stranger Things | Video Reel 9:16 | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) |
