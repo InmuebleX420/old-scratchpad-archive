@@ -1327,8 +1327,16 @@
         "tiktok",
         "facebook"
       ],
-      "status": "pending",
-      "bufferPostIds": {}
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b368293897ea2906628acc2",
+        "tiktok": "6b3682951ce30ac4b790650e",
+        "facebook": "6b368296897ea2906628ae3e"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd12_afternoon_aspirational_1798734482363.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-31T16:28:06.369Z"
     },
     {
       "id": "d12_night_advice",
@@ -1362,8 +1370,16 @@
         "tiktok",
         "facebook"
       ],
-      "status": "pending",
-      "bufferPostIds": {}
+      "status": "scheduled",
+      "bufferPostIds": {
+        "instagram": "6b3682a5897ea2906628b8e5",
+        "tiktok": "6b3682a5bb0f54f22df62386",
+        "facebook": "6b3682a657624d7ef74701fd"
+      },
+      "cdnUrls": [
+        "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/rich-girl-club%2Fd12_night_advice_1798734500046.mp4?alt=media"
+      ],
+      "scheduledAt": "2026-12-31T16:28:22.794Z"
     },
     {
       "id": "d13_morning_carousel",
