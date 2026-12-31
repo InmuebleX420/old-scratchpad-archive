@@ -4266,9 +4266,11 @@
     "crmAsset": "slide_ecosistema_completo.png",
     "postCopy": "Cuando marketing reporta \"muchos leads\" y ventas responde \"ninguno sirve\", suele faltar un puente común que muestre exactamente qué campaña generó cierres reales.\n\nConectar origen, conversación y venta terminada alinea por fin a ambos equipos.\n\nMás detalles en leadcracks.com\n\n💬 ¿En tu negocio marketing y ventas revisan juntos los mismos números cada semana? 👇\n\n#MarketingYVentas #EmbudoB2B #Growth #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PARCIALMENTE_PROGRAMADO",
+    "status": "PROGRAMADO_EN_BUFFER",
     "publicaciones": {
-      "instagram": "6b3554176fcef7f14c1f1379"
+      "instagram": "6b3554176fcef7f14c1f1379",
+      "facebook": "6b36b3e057624d7ef75eecf5",
+      "scheduledDueAt": "2027-01-03T10:30:00-06:00"
     }
   },
   {
@@ -4393,7 +4395,9 @@
     "postCopy": "Un buen asistente con IA no busca reemplazar el trato humano en ventas consultivas; su función es recibir al prospecto en segundos, resolver dudas frecuentes y entregarle al asesor un resumen listo para cerrar.\n\nAsí el cliente recibe respuesta inmediata y tu equipo aprovecha cada minuto.\n\nRevisa esta arquitectura en leadcracks.com\n\n💬 ¿Qué preguntas básicas te gustaría que un asistente resolviera antes de pasar un lead a tu equipo? 👇\n\n#ChatbotsIA #AutomatizacionB2B #InteligenciaArtificial #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
     "status": "PARCIALMENTE_PROGRAMADO",
-    "publicaciones": {}
+    "publicaciones": {
+      "instagram": "6b36b40ce2ea5b483679db20"
+    }
   },
   {
     "index": 189,
@@ -4452,8 +4456,8 @@
     "crmAsset": "creative_blindaje_cartera.jpg",
     "postCopy": "Cuando un vendedor cambia de trabajo y se lleva los chats en su teléfono, la empresa vuelve a empezar casi desde cero con esas cuentas.\n\nDocumentar historial y seguimiento dentro del CRM convierte las relaciones comerciales en un activo estable de tu negocio.\n\nExplora cómo implementarlo en leadcracks.com\n\n💬 ¿Tus clientes reconocen más a tu marca o dependen 100% del vendedor que los atendió? 👇\n\n#RetencionDeClientes #DireccionComercial #CRM #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PENDIENTE",
-    "publicaciones": null
+    "status": "PARCIALMENTE_PROGRAMADO",
+    "publicaciones": {}
   },
   {
     "index": 192,
