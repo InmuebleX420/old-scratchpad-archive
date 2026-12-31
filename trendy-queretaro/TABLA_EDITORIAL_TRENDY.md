@@ -5,6 +5,7 @@
 
 | Fecha | Turno | Horario | Badge / Categoría | Titular / Spot | Zona | Estatus |
 | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| 30/12/2026 | Slot #7 | 18:00 (Atardecer & Retorno) | 🌅 ATARDECER & VIALIDADES | [El atardecer dorado en Santa Rosa de Viterbo](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_7_1798677771178.jpg) | Centro Histórico, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 2026-12-30 | Slot #9 | 22:00 (Cierre Nocturno) | 🌙 SPOT NOCTURNO & AGENDA | [Amealco de noche: magia otomí y descanso](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_9_1798657384221.jpg) | Amealco, Querétaro | ⏰ **PROGRAMADO (22:00 CST)** |
 | 2026-12-30 | Slot #8 | 20:00 (Noche & Cenas) | 🍷 QUERÉTARO DE NOCHE | [Noche mágica en los andadores del Centro](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_8_1798657151226.jpg) | Andador Libertad y 5 de Mayo, Querétaro | ⏰ **PROGRAMADO (20:00 CST)** |
 | 2026-12-30 | Slot #7 | 18:00 (Atardecer & Retorno) | 🌅 ATARDECER & VIALIDADES | [Atardecer dorado en Cadereyta de Montes](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_7_1798657069331.jpg) | Cadereyta, Querétaro | ⏰ **PROGRAMADO (18:00 CST)** |
