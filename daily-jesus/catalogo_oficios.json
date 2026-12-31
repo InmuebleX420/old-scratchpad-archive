@@ -4387,8 +4387,15 @@
     },
     "imagePrompt": "Jesus Christ in traditional reverent cream tunic and warm earth-toned mantle, serene compassionate face, standing respectfully beside a hardworking fishmonger preparing fresh catch at a clean morning market stall, Jesus placing a gentle hand of blessing or accompanying with sacred warmth. Masterpiece classical Renaissance and Baroque sacred oil painting on canvas, warm chiaroscuro lighting inspired by Rembrandt and Murillo, fine canvas texture, timeless sacred dignity. Sacred Christian art, dignified, warm lighting, high detail, 4:5 vertical portrait composition, no text, no deformed hands.",
     "postCopy": "✝️ Daily Jesus — Pescadero | Fishmonger | Peixeiro 🙏\n\n🇪🇸 «Los que esperan en el Señor renuevan sus fuerzas, levantan el vuelo como las águilas.» (Isaías 40, 31)\n\n🇺🇸 “They that hope in the Lord will renew their strength, they will soar on eagles’ wings.” (Isaiah 40:31)\n\n🇧🇷 «Os que esperam no Senhor renovam as suas forças, sobem com asas como águias.» (Isaías 40, 31)\n\n#DailyJesus #Pescadero #Fishmonger #Peixeiro #FeCatolica #CatholicFaith #FeCatolicaBrasil",
-    "status": "PENDIENTE",
-    "publicaciones": null,
+    "status": "PROGRAMADO_EN_BUFFER",
+    "publicaciones": {
+      "instagram": "6b35ced32d966fc1e3f9441f",
+      "facebook": "6b35ced56fcef7f14c52f08c",
+      "videoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fdailyjesus%2Freel_daily_jesus_117_1798688465656.mp4?alt=media",
+      "programadoPara": "2026-12-31T07:30:00-06:00",
+      "modo": "customScheduled",
+      "fechaEjecucion": "2026-12-31T03:41:09.161Z"
+    },
     "fecha": "2026-12-31"
   },
   {
@@ -4419,8 +4426,15 @@
     },
     "imagePrompt": "Jesus Christ in traditional reverent cream tunic and warm earth-toned mantle, serene compassionate face, standing respectfully beside an electronics technician soldering a circuit board under a magnifying lamp, Jesus placing a gentle hand of blessing or accompanying with sacred warmth. Reverent, museum-grade cinematic photorealistic photography, warm golden morning light, shallow depth of field, 85mm lens, deeply respectful and sacred atmosphere. Sacred Christian art, dignified, warm lighting, high detail, 4:5 vertical portrait composition, no text, no deformed hands.",
     "postCopy": "✝️ Daily Jesus — Técnico Electrónico | Electronics Repair Technician | Técnico em Eletrônica 🙏\n\n🇪🇸 «Todo lo puedo en Aquel que me fortalece.» (Filipenses 4, 13)\n\n🇺🇸 “I have the strength for everything through him who empowers me.” (Philippians 4:13)\n\n🇧🇷 «Tudo posso naquele que me fortalece.» (Filipenses 4, 13)\n\n#DailyJesus #TecnicoElectronico #ElectronicsRepairTechnician #TecnicoEmEletronica #FeCatolica #CatholicFaith #FeCatolicaBrasil",
-    "status": "PENDIENTE",
-    "publicaciones": null,
+    "status": "PROGRAMADO_EN_BUFFER",
+    "publicaciones": {
+      "instagram": "6b35cee56fcef7f14c52f165",
+      "facebook": "6b35cee60ddb17bb3e377bec",
+      "videoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fdailyjesus%2Freel_daily_jesus_118_1798688483372.mp4?alt=media",
+      "programadoPara": "2026-12-31T11:00:00-06:00",
+      "modo": "customScheduled",
+      "fechaEjecucion": "2026-12-31T03:41:26.636Z"
+    },
     "fecha": "2026-12-31"
   },
   {
@@ -4451,8 +4465,15 @@
     },
     "imagePrompt": "Jesus Christ in traditional reverent cream tunic and warm earth-toned mantle, serene compassionate face, standing respectfully beside a warm catechist teaching the Gospel with a Bible in a parish courtyard, Jesus placing a gentle hand of blessing or accompanying with sacred warmth. Reverent warm digital sacred art illustration, soft luminous rays of light, gentle expressive brushwork, harmonious warm color palette, deeply respectful Christian iconography. Sacred Christian art, dignified, warm lighting, high detail, 4:5 vertical portrait composition, no text, no deformed hands.",
     "postCopy": "✝️ Daily Jesus — Catequista | Catechist | Catequista 🙏\n\n🇪🇸 «Vengan a mí todos los que están cansados y agobiados, y yo los aliviaré.» (Mateo 11, 28)\n\n🇺🇸 “Come to me, all you who labor and are burdened, and I will give you rest.” (Matthew 11:28)\n\n🇧🇷 «Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.» (Mateus 11, 28)\n\n#DailyJesus #Catequista #Catechist #Catequista #FeCatolica #CatholicFaith #FeCatolicaBrasil",
-    "status": "PENDIENTE",
-    "publicaciones": null,
+    "status": "PROGRAMADO_EN_BUFFER",
+    "publicaciones": {
+      "instagram": "6b35cef66fcef7f14c52fac7",
+      "facebook": "6b35cef70ddb17bb3e3784ee",
+      "videoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fdailyjesus%2Freel_daily_jesus_119_1798688500666.mp4?alt=media",
+      "programadoPara": "2026-12-31T14:00:00-06:00",
+      "modo": "customScheduled",
+      "fechaEjecucion": "2026-12-31T03:41:43.765Z"
+    },
     "fecha": "2026-12-31"
   },
   {
