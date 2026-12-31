@@ -5,6 +5,7 @@
 
 | Fecha | Turno | Horario | Badge / Categoría | Titular / Spot | Zona | Estatus |
 | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| 31/12/2026 | Slot #1 | 06:00 (Amanecer & Vialidades) | ☕ PRIMERA HORA & CLIMA | [Amanecer en San Juan del Río: joya del sur](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_1_1798720717500.jpg) | San Juan del Río, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 2027-01-01 | Slot #9 | 22:00 (Cierre Nocturno) | 🌙 SPOT NOCTURNO & AGENDA | [La magia nocturna de Los Arcos queretanos](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_9_1798706645649.jpg) | Calzada de los Arcos, Querétaro | ⏰ **PROGRAMADO (22:00 CST)** |
 | 2027-01-01 | Slot #8 | 20:00 (Noche & Cenas) | 🍷 QUERÉTARO DE NOCHE | [Noche de gala en el Teatro de la República](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_8_1798706620367.jpg) | Centro Histórico, Querétaro | ⏰ **PROGRAMADO (20:00 CST)** |
 | 2027-01-01 | Slot #7 | 18:00 (Atardecer & Retorno) | 🌅 ATARDECER & VIALIDADES | [Atardecer dorado en la Santa Cruz](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_7_1798706595629.jpg) | Barrio de la Cruz, Querétaro | ⏰ **PROGRAMADO (18:00 CST)** |
