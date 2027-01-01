@@ -1,5 +1,5 @@
 {
-  "lastIndex": 83,
+  "lastIndex": 88,
   "published": [
     {
       "index": 1,
@@ -864,6 +864,57 @@
         "instagram": "6b36a5d71ce30ac4b7a1bade",
         "tiktok": "6b36a5d857624d7ef75853d6",
         "facebook": "6b36a5d95ba8f613239de74f"
+      }
+    },
+    {
+      "index": 84,
+      "title": "Espejo de Baño de Lujo o Vestidor (Día 3)",
+      "dueAt": "2027-01-02T14:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_84_1798829971985.mp4?alt=media",
+      "channels": {
+        "instagram": "6b37f795392b2fb2d3dac521",
+        "facebook": "6b37f7965871fb99d592b884"
+      }
+    },
+    {
+      "index": 85,
+      "title": "Little Dress en Vestidor Antes de Salir (Día 3)",
+      "dueAt": "2027-01-02T17:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_85_1798829985704.mp4?alt=media",
+      "channels": {
+        "instagram": "6b37f7a35491fab3504cec97",
+        "tiktok": "6b37f7a3bb0f54f22d97f3c1",
+        "facebook": "6b37f7a45871fb99d592bcc1"
+      }
+    },
+    {
+      "index": 86,
+      "title": "Mañana Íntima en Sofá Lounge (Día 4)",
+      "dueAt": "2027-01-02T20:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_86_1798830000696.mp4?alt=media",
+      "channels": {
+        "instagram": "6b37f7b2bb0f54f22d97fc20"
+      }
+    },
+    {
+      "index": 87,
+      "title": "Fitness & Curvas Frente al Espejo (Día 4)",
+      "dueAt": "2027-01-03T00:00:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_87_1798830045314.mp4?alt=media",
+      "channels": {
+        "instagram": "6b37f7e94ded4d9c911a4f8f",
+        "facebook": "6b37f7ee85d68a419c5bd38a"
+      }
+    },
+    {
+      "index": 88,
+      "title": "OOTD Ceñido en Sala Lounge (Día 4)",
+      "dueAt": "2027-01-03T03:30:00.000Z",
+      "publicUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Finmueblex%2Fcami_reel_88_1798830073995.mp4?alt=media",
+      "channels": {
+        "instagram": "6b37f7fbbb0f54f22d9848c6",
+        "tiktok": "6b37f7fc5871fb99d5932c1f",
+        "facebook": "6b37f7fd5491fab3504d488e"
       }
     }
   ],
