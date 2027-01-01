@@ -5,6 +5,7 @@
 
 | Fecha | Turno | Horario | Badge / Categoría | Titular / Spot | Zona | Estatus |
 | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| 31/12/2026 | Slot #7 | 18:00 (Atardecer & Retorno) | 🌅 ATARDECER & VIALIDADES | [Atardecer mágico entre bosques y calles de Amealco](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_7_1798765212029.jpg) | Amealco, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 31/12/2026 | Slot #5 | 14:00 (Comida & Terrazas) | 🍽️ DÓNDE COMER HOY | [Tarde mágica frente a la Peña de Bernal](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_5_1798744060639.jpg) | Bernal, Ezequiel Montes, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 31/12/2026 | Slot #1 | 06:00 (Amanecer & Vialidades) | ☕ PRIMERA HORA & CLIMA | [Amanecer en San Juan del Río: joya del sur](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_1_1798720717500.jpg) | San Juan del Río, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 2027-01-01 | Slot #9 | 22:00 (Cierre Nocturno) | 🌙 SPOT NOCTURNO & AGENDA | [La magia nocturna de Los Arcos queretanos](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_9_1798706645649.jpg) | Calzada de los Arcos, Querétaro | ⏰ **PROGRAMADO (22:00 CST)** |
