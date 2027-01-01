@@ -4314,9 +4314,11 @@
     "crmAsset": "slide_jerarquias_seguridad.png",
     "postCopy": "Construir una cartera de prospectos cuesta meses de trabajo y pauta publicitaria; dejarla sin controles de acceso pone en riesgo la continuidad comercial.\n\nPermisos por rol y bitácoras claras te permiten trabajar en equipo con confianza.\n\nConoce los controles en leadcracks.com\n\n💬 ¿Qué medidas usas hoy para resguardar la base de datos comercial de tu empresa? 👇\n\n#SeguridadDeDatos #B2B #GestionEmpresarial #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PARCIALMENTE_PROGRAMADO",
+    "status": "PROGRAMADO_EN_BUFFER",
     "publicaciones": {
-      "instagram": "6b3554226fcef7f14c1f1400"
+      "instagram": "6b3554226fcef7f14c1f1400",
+      "facebook": "6b3805bb392b2fb2d3e16e78",
+      "scheduledDueAt": "2027-01-04T10:30:00-06:00"
     }
   },
   {
@@ -4441,7 +4443,9 @@
     "postCopy": "Lanzar pauta hacia WhatsApp sin tener definido quién responde, cómo se etiqueta cada consulta y qué pasa fuera de horario desperdicia presupuesto todos los días.\n\nRevisa estos cuatro básicos antes de acelerar tus anuncios y notarás la diferencia desde la primera semana.\n\nMás recursos en leadcracks.com\n\n💬 ¿Cuál de estos pasos suele faltarle más a tu equipo cuando lanzan campaña? 👇\n\n#MarketingDigital #ChecklistComercial #WhatsAppBusiness #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
     "status": "PARCIALMENTE_PROGRAMADO",
-    "publicaciones": {}
+    "publicaciones": {
+      "instagram": "6b3805e985d68a419c62e32d"
+    }
   },
   {
     "index": 191,
@@ -4500,8 +4504,8 @@
     "crmAsset": "ui_dashboard_pipeline.png",
     "postCopy": "¿Cuántas ventas se enfrían cada semana simplemente porque nadie recordó hacer el segundo seguimiento?\n\nCuando tus cotizaciones viven repartidas entre hojas de cálculo y chats sueltos, el equipo pierde foco y dirección comercial.\n\nUn tablero centralizado te deja ver al instante quién necesita llamada hoy y qué negocios están listos para cierre.\n\nConoce cómo ordenarlo en leadcracks.com\n\n💬 ¿Tu equipo lleva hoy el embudo en Excel, libreta o ya usa CRM? Cuéntanos abajo 👇\n\n#VentasB2B #GestionComercial #CRM #EquiposDeVentas #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PENDIENTE",
-    "publicaciones": null
+    "status": "PARCIALMENTE_PROGRAMADO",
+    "publicaciones": {}
   },
   {
     "index": 194,
