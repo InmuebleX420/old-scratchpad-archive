@@ -4149,10 +4149,11 @@
     "crmAsset": "subtab_org_chart.png",
     "postCopy": "Escalar un área de ventas de 2 a 15 personas sin estructura de permisos suele generar traslapes entre vendedores y confusión con los clientes.\n\nDefinir roles claros por equipo y sucursal te permite delegar con control desde el primer día.\n\nMás detalles en leadcracks.com\n\n💬 ¿Qué reto te costó más resolver al sumar nuevos asesores a tu equipo? 👇\n\n#EscalarNegocios #EquiposComerciales #Organizacion #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PROGRAMADO_EN_BUFFER",
+    "status": "PUBLICADO",
     "publicaciones": {
       "facebook": "6b3553fcbb0f54f22d745c81",
-      "scheduledDueAt": "2026-12-31T18:30:00-06:00"
+      "scheduledDueAt": "2026-12-31T18:30:00-06:00",
+      "fechaReal": "2027-01-01T03:53:09.228Z"
     }
   },
   {
@@ -4290,8 +4291,11 @@
     "crmAsset": "slide_ia_predictiva.png",
     "postCopy": "Casi nunca pierdes un negocio el día que el cliente dice \"no\"; lo pierdes tres días antes, cuando dejó de responder y nadie retomó la conversación con valor.\n\nContar con alertas tempranas sobre oportunidades estancadas cambia el resultado del trimestre.\n\nConócelo en leadcracks.com\n\n💬 ¿Cómo detectas hoy cuando una negociación importante empieza a enfriarse? 👇\n\n#IAPredictiva #CierreB2B #VentasConsultivas #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PARCIALMENTE_PROGRAMADO",
-    "publicaciones": {}
+    "status": "PROGRAMADO_EN_BUFFER",
+    "publicaciones": {
+      "facebook": "6b372326392b2fb2d37f2919",
+      "scheduledDueAt": "2027-01-03T18:30:00-06:00"
+    }
   },
   {
     "index": 184,
@@ -4476,8 +4480,8 @@
     "crmAsset": "creative_regla_5_minutos.jpg",
     "postCopy": "Cuando alguien llena un formulario o manda mensaje pidiendo precio, normalmente está comparando opciones en ese preciso instante.\n\nSi tardas horas en contestar, su interés ya se enfrió o ya agendó llamada con otro proveedor.\n\nMide y mejora tu tiempo de respuesta en leadcracks.com\n\n💬 Hoy siendo honestos: ¿cuántos minutos tarda tu negocio en responder un lead nuevo? 👇\n\n#VelocidadComercial #ReglaDeLos5Minutos #VentasB2B #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PENDIENTE",
-    "publicaciones": null
+    "status": "PARCIALMENTE_PROGRAMADO",
+    "publicaciones": {}
   },
   {
     "index": 193,
