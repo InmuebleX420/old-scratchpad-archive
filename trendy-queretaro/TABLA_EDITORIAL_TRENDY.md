@@ -5,6 +5,7 @@
 
 | Fecha | Turno | Horario | Badge / Categoría | Titular / Spot | Zona | Estatus |
 | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| 1/1/2027 | Slot #2 | 08:00 (Hora Pico & Noticias) | 🚗 VIALIDADES & MAÑANA | [Teatro de la República: Joya viva del Centro](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_2_1798808738161.jpg) | Centro Histórico, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 2027-01-02 | Slot #9 | 22:00 (Cierre Nocturno) | 🌙 SPOT NOCTURNO & AGENDA | [Noche mágica en Plaza de Armas](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_9_1798794066427.jpg) | Centro Histórico, Querétaro | ⏰ **PROGRAMADO (22:00 CST)** |
 | 2027-01-02 | Slot #8 | 20:00 (Noche & Cenas) | 🍷 QUERÉTARO DE NOCHE | [Noches mágicas frente al kiosco del Jardín Zenea](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_8_1798794041361.jpg) | Centro Histórico, Querétaro | ⏰ **PROGRAMADO (20:00 CST)** |
 | 2027-01-02 | Slot #7 | 18:00 (Atardecer & Retorno) | 🌅 ATARDECER & VIALIDADES | [Atardecer dorado en Jalpan de Serra](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_7_1798794013169.jpg) | Sierra Gorda, Querétaro | ⏰ **PROGRAMADO (18:00 CST)** |
