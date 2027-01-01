@@ -181,3 +181,12 @@
 | 31/12/2026 | 03:23 a.m. | 18:00 (HORA_PICO_VIRAL — Caos en el set) | Crispin Glover | Video Reel 9:16 | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) |
 | 31/12/2026 | 03:24 a.m. | 20:00 (ALFOMBRA_ROJA_Y_GLAMOUR — Récord histórico de audiencia) | Elenco de Harry Potter | Video Reel 9:16 | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) |
 | 31/12/2026 | 03:25 a.m. | 22:00 (CIERRE_CANDENTE_NOCTURNO — Fecha confirmada 2028) | Elenco de Stranger Things | Video Reel 9:16 | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) |
+| 1/1/2027 | 03:40 a.m. | 06:00 (MADRUGUETE_FARANDULA — Ausencia familiar en México) | Cindy Crawford | Video Reel 9:16 | 🕒 Programado (06:00 CST) | 🕒 Programado (06:00 CST) | 🕒 Programado (06:00 CST) |
+| 1/1/2027 | 03:41 a.m. | 08:00 (DESAYUNO_CON_VENENO — Inversión empresarial en moda) | Luis Miguel | Video Reel 9:16 | 🕒 Programado (08:00 CST) | 🕒 Programado (08:00 CST) | 🕒 Programado (08:00 CST) |
+| 1/1/2027 | 03:42 a.m. | 10:00 (BOMBA_MATUTINA — Nuevo Rumbo Profesional) | Emma Watson | Video Reel 9:16 | 🕒 Programado (10:00 CST) | 🕒 Programado (10:00 CST) | 🕒 Programado (10:00 CST) |
+| 1/1/2027 | 03:42 a.m. | 12:00 (FUEGO_DEL_MEDIODIA — Freno legal a fan) | Fans de Demon Slayer | Video Reel 9:16 | 🕒 Programado (12:00 CST) | 🕒 Programado (12:00 CST) | 🕒 Programado (12:00 CST) |
+| 1/1/2027 | 03:43 a.m. | 14:00 (SOBREMESA_DE_FAMOSOS — Fallecimiento y legado noventero) | José Antonio Iturriaga | Video Reel 9:16 | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) | 🕒 Programado (14:00 CST) |
+| 1/1/2027 | 03:43 a.m. | 16:00 (POLEMICA_DE_LA_TARDE — Pérdidas millonarias y taquilla) | Grandes estudios y estrellas de Hollywood | Video Reel 9:16 | 🕒 Programado (16:00 CST) | 🕒 Programado (16:00 CST) | 🕒 Programado (16:00 CST) |
+| 1/1/2027 | 03:44 a.m. | 18:00 (HORA_PICO_VIRAL — Reacciones y expectativas) | Robert Downey Jr. / Marvel Studios | Video Reel 9:16 | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) | 🕒 Programado (18:00 CST) |
+| 1/1/2027 | 03:45 a.m. | 20:00 (ALFOMBRA_ROJA_Y_GLAMOUR — Alerta de fraude digital) | Dwayne Johnson y elenco de Jumanji | Video Reel 9:16 | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) | 🕒 Programado (20:00 CST) |
+| 1/1/2027 | 03:46 a.m. | 22:00 (CIERRE_CANDENTE_NOCTURNO — Récord histórico de taquilla) | Pixar, Nintendo e Illumination | Video Reel 9:16 | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) | 🕒 Programado (22:00 CST) |
