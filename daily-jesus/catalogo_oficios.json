@@ -5232,8 +5232,15 @@
     },
     "imagePrompt": "Jesus Christ in traditional reverent cream tunic and warm earth-toned mantle, serene compassionate face, standing respectfully beside a brave forest firefighter protecting a mountain woodland at dawn, Jesus placing a gentle hand of blessing or accompanying with sacred warmth. Reverent, museum-grade cinematic photorealistic photography, warm golden morning light, shallow depth of field, 85mm lens, deeply respectful and sacred atmosphere. Sacred Christian art, dignified, warm lighting, high detail, 4:5 vertical portrait composition, no text, no deformed hands.",
     "postCopy": "✝️ Daily Jesus — Guardia Forestal y Bombero Forestal | Wildland Firefighter | Brigadista Florestal 🙏\n\n🇪🇸 «Fuerza y dignidad son su vestidura, y mira con confianza el porvenir.» (Proverbios 31, 25)\n\n🇺🇸 “She is clothed with strength and dignity, and she laughs at the days to come.” (Proverbs 31:25)\n\n🇧🇷 «Força e dignidade são o seu vestido, e sorri para o dia de amanhã.» (Provérbios 31, 25)\n\n#DailyJesus #GuardiaForestalYBomberoForestal #WildlandFirefighter #BrigadistaFlorestal #FeCatolica #CatholicFaith #FeCatolicaBrasil",
-    "status": "PENDIENTE",
-    "publicaciones": null,
+    "status": "PROGRAMADO_EN_BUFFER",
+    "publicaciones": {
+      "instagram": "6b38027257624d7ef7ed5f89",
+      "facebook": "6b3802737dc5efb273688891",
+      "videoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fdailyjesus%2Freel_daily_jesus_139_1798832753110.mp4?alt=media",
+      "programadoPara": "2027-01-01T20:30:00-06:00",
+      "modo": "customScheduled",
+      "fechaEjecucion": "2027-01-01T19:45:55.318Z"
+    },
     "fecha": "2027-01-01"
   },
   {
@@ -5264,8 +5271,15 @@
     },
     "imagePrompt": "Jesus Christ in traditional reverent cream tunic and warm earth-toned mantle, serene compassionate face, standing respectfully beside a deeply compassionate doctor offering hope and comfort to a patient, Jesus placing a gentle hand of blessing or accompanying with sacred warmth. Reverent warm digital sacred art illustration, soft luminous rays of light, gentle expressive brushwork, harmonious warm color palette, deeply respectful Christian iconography. Sacred Christian art, dignified, warm lighting, high detail, 4:5 vertical portrait composition, no text, no deformed hands.",
     "postCopy": "✝️ Daily Jesus — Oncólogo | Oncologist | Oncologista 🙏\n\n🇪🇸 «Ustedes son la luz del mundo... Brille así su luz delante de los hombres.» (Mateo 5, 14.16)\n\n🇺🇸 “You are the light of the world... your light must shine before others.” (Matthew 5:14,16)\n\n🇧🇷 «Vós sois a luz do mundo... Assim brilhe a vossa luz diante dos homens.» (Mateus 5, 14.16)\n\n#DailyJesus #Oncologo #Oncologist #Oncologista #FeCatolica #CatholicFaith #FeCatolicaBrasil",
-    "status": "PENDIENTE",
-    "publicaciones": null,
+    "status": "PROGRAMADO_EN_BUFFER",
+    "publicaciones": {
+      "instagram": "6b3802825491fab35052559b",
+      "facebook": "6b380282bb0f54f22d9d1114",
+      "videoUrl": "https://firebasestorage.googleapis.com/v0/b/inmueblex-3e5e3.firebasestorage.app/o/organizations%2Fdailyjesus%2Freel_daily_jesus_140_1798832769031.mp4?alt=media",
+      "programadoPara": "2027-01-02T07:30:00-06:00",
+      "modo": "customScheduled",
+      "fechaEjecucion": "2027-01-01T19:46:10.978Z"
+    },
     "fecha": "2027-01-02"
   },
   {
