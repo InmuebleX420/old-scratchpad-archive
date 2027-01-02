@@ -5,6 +5,7 @@
 
 | Fecha | Turno | Horario | Badge / Categoría | Titular / Spot | Zona | Estatus |
 | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| 1/1/2027 | Slot #7 | 18:00 (Atardecer & Retorno) | 🌅 ATARDECER & VIALIDADES | [Atardecer mágico frente a la Peña de Bernal](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_7_1798851450623.jpg) | Bernal, Ezequiel Montes, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 1/1/2027 | Slot #5 | 14:00 (Comida & Terrazas) | 🍽️ DÓNDE COMER HOY | [Tequisquiapan: quesos, vino y comida colonial](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_5_1798830390824.jpg) | Tequisquiapan, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 1/1/2027 | Slot #2 | 08:00 (Hora Pico & Noticias) | 🚗 VIALIDADES & MAÑANA | [Teatro de la República: Joya viva del Centro](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_2_1798808738161.jpg) | Centro Histórico, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 2027-01-02 | Slot #9 | 22:00 (Cierre Nocturno) | 🌙 SPOT NOCTURNO & AGENDA | [Noche mágica en Plaza de Armas](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_9_1798794066427.jpg) | Centro Histórico, Querétaro | ⏰ **PROGRAMADO (22:00 CST)** |
