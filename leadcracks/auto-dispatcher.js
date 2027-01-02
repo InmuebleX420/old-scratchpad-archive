@@ -3,6 +3,7 @@ const path = require('path');
 const { config, uploadToPublicCDN, sanitizeForInstagram } = require('./pipeline-utils');
 const { callBufferTool } = require('./schedule-cloud-batch');
 const { EVERGREEN_BANK } = require('./evergreen-bank');
+const { isYouTubeDirectConfigured, uploadYouTubeShort } = require('../youtube-direct-uploader');
 
 function getFfmpegBin() {
   if (process.env.FFMPEG_PATH) return process.env.FFMPEG_PATH;
@@ -53,9 +54,11 @@ async function autoDispatch() {
   const orgId = '6adf5e89f117351688223089';
   const channels = config.buffer.channels;
 
-  // 1. Verificar estado de Buffer en los 3 canales
+  // 1. Verificar estado de Buffer en FB/IG (YouTube usa Data API v3 directa, no Buffer)
+  const ytConfigured = isYouTubeDirectConfigured('LEADCRACKS');
   const channelCounts = {};
   for (const [cName, cId] of Object.entries(channels)) {
+    if (cName === 'youtube') continue;
     try {
       const res = await callBufferTool('list_posts', {
         organizationId: orgId,
@@ -83,6 +86,14 @@ async function autoDispatch() {
     log(`🗓️ Calendario perpetuo LeadCracks: ${addedRolling} slots futuros agregados a catalogo_posts.json.`);
   }
   const now = new Date();
+  if (!ytConfigured) {
+    channelCounts.youtube = MAX_TARGET_QUEUE;
+    log('⏭️ YouTube Direct API pendiente de secretos (YOUTUBE_REFRESH_TOKEN_LEADCRACKS); omitiendo sin llamar a Buffer Free.');
+  } else {
+    channelCounts.youtube = catalog.filter(p => p.dueAt && new Date(p.dueAt) > now && p.publicaciones?.youtube).length;
+    log(`Canal YOUTUBE (Direct API) tiene ${channelCounts.youtube} Shorts futuros programados (Límite objetivo: ${MAX_TARGET_QUEUE}).`);
+  }
+  let ytUploadedThisRun = 0;
 
   const toCstDay = (iso) => new Date(Date.parse(iso) - 6 * 3600000).toISOString().slice(0, 10);
   const igCooldownEnd = config.instagramCooldownUntil ? Date.parse(config.instagramCooldownUntil) : 0;
@@ -276,8 +287,8 @@ async function autoDispatch() {
       }
     }
 
-    // YT (solo si canal tiene cupo < MAX_TARGET_QUEUE y máximo 1 Short por día)
-    if (!item.publicaciones.youtube && channelCounts.youtube < MAX_TARGET_QUEUE) {
+    // YT Direct API (solo si configurado, cupo < MAX_TARGET_QUEUE, máx 2/corrida y 1 Short/día)
+    if (ytConfigured && !item.publicaciones.youtube && channelCounts.youtube < MAX_TARGET_QUEUE && ytUploadedThisRun < 2) {
       if (ytScheduledDays.has(itemDay)) {
         log(`  ⏸️ YT omitido (ya existe 1 Short programado para ${itemDay})`);
       } else {
@@ -296,31 +307,25 @@ async function autoDispatch() {
             log(`  ⚠️ Fallback estático YT para slot #${item.index} (${kbErr.message})`);
             execSync(`"${ffmpeg}" -y -loop 1 -i "${itemImgPath}" -i "${musicPath}" -c:v libx264 -t 12 -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -t 12 "${vidPath}"`, { stdio: 'ignore' });
           }
-          const vidUrl = await uploadToPublicCDN(vidPath);
 
-          const ytRes = await callBufferTool('create_post', {
-            channelId: channels.youtube,
-            mode: 'customScheduled',
-            dueAt: item.dueAt,
-            schedulingType: 'automatic',
-            text: `${appendGrowthFooter(item.postCopy, item.index)}\n#Shorts #YouTubeShorts`,
-            assets: [{ video: { url: vidUrl } }],
-            metadata: {
-              youtube: {
-                type: 'short',
-                title: `${item.titulo.slice(0, 68)} | LeadCracks #Shorts`,
-                categoryId: '28',
-                privacy: 'public',
-                madeForKids: false
-              }
-            }
+          const ytRes = await uploadYouTubeShort({
+            brandKey: 'LEADCRACKS',
+            videoPath: vidPath,
+            title: `${item.titulo.slice(0, 72)} | LeadCracks #Shorts`,
+            description: `${appendGrowthFooter(item.postCopy, item.index)}\n#Shorts #YouTubeShorts`,
+            tags: ['LeadCracks', 'CRM', 'VentasB2B', 'Shorts'],
+            categoryId: '28',
+            publishAt: item.dueAt,
+            madeForKids: false
           });
           item.publicaciones.youtube = ytRes.id;
+          item.publicaciones.youtubeUrl = ytRes.url;
           ytScheduledDays.add(itemDay);
           channelCounts.youtube++;
-          log(`  YT -> ${ytRes.id}`);
+          ytUploadedThisRun++;
+          log(`  YT Direct API -> ${ytRes.url} (${ytRes.privacyStatus})`);
         } catch (e) {
-          log(`  YT Error: ${e.message}`);
+          log(`  YT Direct API Error: ${e.message}`);
         }
       }
     }

@@ -7,6 +7,7 @@ const {
   deployAllFirebaseCdn,
   sanitizeForInstagram
 } = require('./pipeline-utils');
+const { isYouTubeDirectConfigured, uploadYouTubeShort } = require('../youtube-direct-uploader');
 
 async function callBufferTool(toolName, toolArgs = {}) {
   const token = process.env.BUFFER_TOKEN_LEADCRACKS || process.env.BUFFER_TOKEN || config.buffer.token;
@@ -130,29 +131,30 @@ async function scheduleCloudBatch(maxToSchedule = 6) {
     }
 
     let ytId = item.publicaciones?.youtube || null;
-    if (config.buffer.channels.youtube && !ytId && publicVideoUrl) {
-      try {
-        const ytTitle = `${item.titulo.slice(0, 68)} | LeadCracks CRM #Shorts`;
-        const ytRes = await callBufferTool('create_post', {
-          channelId: config.buffer.channels.youtube,
-          mode: 'customScheduled',
-          dueAt: item.dueAt,
-          schedulingType: 'automatic',
-          text: `${item.postCopy}\n#Shorts #YouTubeShorts`,
-          assets: [{ video: { url: publicVideoUrl } }],
-          metadata: {
-            youtube: {
-              title: ytTitle,
-              categoryId: '28',
-              privacy: 'public',
-              madeForKids: false
-            }
-          }
-        });
-        ytId = ytRes.id;
-        console.log(`✅ Programado en YouTube Short para ${item.dueAt} -> ID: ${ytId}`);
-      } catch (err) {
-        console.error(`⚠️ Error al programar en YouTube Short: ${err.message}`);
+    let ytUrl = item.publicaciones?.youtubeUrl || null;
+    if (config.buffer.channels.youtube && !ytId) {
+      if (!isYouTubeDirectConfigured('LEADCRACKS')) {
+        console.log('⏭️ YouTube Direct API pendiente de secretos (YOUTUBE_REFRESH_TOKEN_LEADCRACKS); omitiendo sin llamar a Buffer Free.');
+      } else {
+        try {
+          const ytLocalPath = isReel ? media.localPath : media.videoPathForYouTube;
+          const ytRes = await uploadYouTubeShort({
+            brandKey: 'LEADCRACKS',
+            videoPath: ytLocalPath,
+            videoUrl: publicVideoUrl,
+            title: `${item.titulo.slice(0, 72)} | LeadCracks #Shorts`,
+            description: `${item.postCopy}\n#Shorts #YouTubeShorts`,
+            tags: ['LeadCracks', 'CRM', 'VentasB2B', 'Shorts'],
+            categoryId: '28',
+            publishAt: item.dueAt,
+            madeForKids: false
+          });
+          ytId = ytRes.id;
+          ytUrl = ytRes.url;
+          console.log(`✅ Programado en YouTube Short Direct API para ${item.dueAt} -> ${ytUrl}`);
+        } catch (err) {
+          console.error(`⚠️ Error al programar en YouTube Short Direct API: ${err.message}`);
+        }
       }
     }
 
@@ -185,6 +187,7 @@ async function scheduleCloudBatch(maxToSchedule = 6) {
       item.publicaciones = {
         facebook: fbId,
         youtube: ytId,
+        youtubeUrl: ytUrl,
         instagram: igId,
         mediaType: media.type,
         mediaUrl: publicPrimaryUrl,

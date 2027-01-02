@@ -4,6 +4,7 @@ const { config, uploadToPublicCDN } = require('./pipeline-utils');
 const { generateStandardReel } = require('./generate_standard_reel');
 const { generatePillarReel } = require('./generate_pillar_reel');
 const { generateArchitectureCarousel } = require('./generate_architecture_carousel');
+const { isYouTubeDirectConfigured, uploadYouTubeShort } = require('./youtube-direct-uploader');
 
 const BUFFER_MCP_URL = 'https://mcp.buffer.com/mcp';
 
@@ -241,7 +242,7 @@ InmuebleX — Bienes Raíces y Construcción en Querétaro (Zibatá, Juriquilla,
 Cotiza tu proyecto de construcción en un minuto o consulta propiedades disponibles con precios claros: ${link}`;
 }
 
-async function dispatchSocialNetworks({ title, copy, videoUrl, coverUrl, targetUrl, utmCampaign = 'compra_venta_renta', pilarName = 'catalogo_inmuebles', alreadyPublishedYouTubeToday = false }, log = console.log) {
+async function dispatchSocialNetworks({ title, copy, videoUrl, videoPath, coverUrl, targetUrl, utmCampaign = 'compra_venta_renta', pilarName = 'catalogo_inmuebles', alreadyPublishedYouTubeToday = false }, log = console.log) {
   const results = { youtube: null, instagram: null, facebook: null, tiktok: null, linkedin: null, googlebusiness: null };
   const useShareNow = process.argv.includes('--now');
   const dispatchMode = useShareNow ? 'shareNow' : 'customScheduled';
@@ -253,37 +254,34 @@ async function dispatchSocialNetworks({ title, copy, videoUrl, coverUrl, targetU
 
   // --- CUENTA 1: YouTube Shorts, Instagram Reels, Facebook Reels ---
 
-  // 1. YouTube Short: siempre en programación diaria (1/día); en --now estricto 1/día en ventana 22-23 UTC
+  // 1. YouTube Short vía YouTube Data API v3 directa (1/día; sin depender de Buffer Free)
   const utcHour = new Date().getUTCHours();
-  const isYouTubeWindow = !useShareNow || (!alreadyPublishedYouTubeToday && ((utcHour >= 22 && utcHour <= 23) || process.argv.includes('--force-yt')));
+  const isYouTubeWindow = !useShareNow || (!alreadyPublishedYouTubeToday && ((utcHour >= 20 || utcHour <= 1) || process.argv.includes('--force-yt')));
   if (isYouTubeWindow) {
-    try {
-      const ytText = assertNoForbiddenTerms(appendUtmsToText(copy.replace('#Reels', '#Shorts'), 'youtube', utmCampaign), 'youtube');
-      const ytPayload = {
-        channelId: PRIMARY_ACCOUNT.channels.youtube,
-        mode: dispatchMode,
-        schedulingType: 'automatic',
-        text: ytText,
-        assets: [{ video: { url: videoUrl } }],
-        metadata: {
-          youtube: {
-            type: 'short',
-            title: `${title.slice(0, 68)} | InmuebleX`,
-            categoryId: '22',
-            privacy: 'public',
-            madeForKids: false
-          }
-        }
-      };
-      if (dueAt) ytPayload.dueAt = dueAt;
-      const ytRes = await callBufferPost(ytPayload, PRIMARY_ACCOUNT);
-      results.youtube = ytRes.id;
-      log(`✅ YouTube Short (${dispatchMode}): ${ytRes.id}`);
-    } catch (err) {
-      log(`⚠️ Error en YouTube: ${err.message}`);
+    if (isYouTubeDirectConfigured('INMUEBLEX')) {
+      try {
+        const ytText = assertNoForbiddenTerms(appendUtmsToText(copy.replace('#Reels', '#Shorts'), 'youtube', utmCampaign), 'youtube');
+        const ytRes = await uploadYouTubeShort({
+          brandKey: 'INMUEBLEX',
+          videoPath,
+          videoUrl,
+          title: `${title.slice(0, 80)} | InmuebleX #Shorts`,
+          description: ytText,
+          tags: ['InmuebleX', 'Queretaro', 'BienesRaicesQueretaro', 'Shorts'],
+          categoryId: '22',
+          publishAt: dueAt || undefined,
+          madeForKids: false
+        });
+        results.youtube = ytRes.id;
+        log(`✅ YouTube Short Direct API: ${ytRes.url}`);
+      } catch (err) {
+        log(`⚠️ Error en YouTube Direct API: ${err.message}`);
+      }
+    } else {
+      log('⏭️ YouTube Direct API pendiente de secretos (YOUTUBE_CLIENT_ID / YOUTUBE_CLIENT_SECRET / YOUTUBE_REFRESH_TOKEN_INMUEBLEX); omitiendo Buffer Free.');
     }
   } else {
-    log(`⏭️ YouTube omitido en modo --now (UTC ${utcHour}h) para respetar límite diario en Buffer.`);
+    log(`⏭️ YouTube omitido en modo --now (UTC ${utcHour}h) para respetar tope diario de 1 Short/día.`);
   }
 
   // 2. Instagram Reel
@@ -593,7 +591,7 @@ async function dispatchNextSlot() {
     for (const candidate of pendingItems) {
       log(`Intentando despachar propiedad #${candidate.index}: ${candidate.title}...`);
       try {
-        const { publicUrl: publicVideoUrl, coverUrl } = await generateStandardReel(candidate.index);
+        const { finalVideo, publicUrl: publicVideoUrl, coverUrl } = await generateStandardReel(candidate.index);
         const postCopy = buildNom247Copy(candidate);
         const cleanTitle = candidate.title.trim();
 
@@ -601,6 +599,7 @@ async function dispatchNextSlot() {
           title: cleanTitle,
           copy: postCopy,
           videoUrl: publicVideoUrl,
+          videoPath: finalVideo,
           coverUrl,
           targetUrl: candidate.url,
           utmCampaign: 'compra_venta_renta',
@@ -649,6 +648,7 @@ async function dispatchNextSlot() {
       title: res.title,
       copy: enhancePillarCopy(res.copy, 'construccion_personalizada', res.title, itemIndex),
       videoUrl: res.publicUrl,
+      videoPath: res.finalVideo,
       coverUrl: res.coverUrl,
       targetUrl: (res.item && res.item.url) || 'https://www.inmueblex.com.mx/construccion',
       utmCampaign: 'construccion',
@@ -668,6 +668,7 @@ async function dispatchNextSlot() {
       title: res.title,
       copy: enhancePillarCopy(res.copy, 'video_blog', res.title, itemIndex),
       videoUrl: res.publicUrl,
+      videoPath: res.finalVideo,
       coverUrl: res.coverUrl,
       targetUrl: (res.item && res.item.url) || 'https://www.inmueblex.com.mx/blog',
       utmCampaign: 'compra_venta_renta',
@@ -687,6 +688,7 @@ async function dispatchNextSlot() {
       title: res.title,
       copy: enhancePillarCopy(res.copy, 'autoridad_marca', res.title, itemIndex),
       videoUrl: res.publicUrl,
+      videoPath: res.finalVideo,
       coverUrl: res.coverUrl,
       targetUrl: (res.item && res.item.url) || 'https://www.inmueblex.com.mx/calculadora',
       utmCampaign: 'compra_venta_renta',

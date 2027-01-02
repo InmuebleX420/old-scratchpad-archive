@@ -51,6 +51,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BUFFER_TOKEN_INMUEBLEX: ${{ secrets.BUFFER_TOKEN_INMUEBLEX }}
           BUFFER_TOKEN_CONSTRUYE: ${{ secrets.BUFFER_TOKEN_CONSTRUYE }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_INMUEBLEX: ${{ secrets.YOUTUBE_REFRESH_TOKEN_INMUEBLEX }}
         run: |
           if [ "${{ github.event.schedule }}" = "55 14 * * *" ]; then
             echo "🖼️ Turno 09:00 AM CDMX -> Carrusel diario de estilos post de arquitectura"

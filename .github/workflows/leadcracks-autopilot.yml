@@ -42,6 +42,9 @@ jobs:
       - name: ⚡ Ejecutar Guardián y Recarga de LeadCracks
         env:
           BUFFER_TOKEN_LEADCRACKS: ${{ secrets.BUFFER_TOKEN_LEADCRACKS }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_LEADCRACKS: ${{ secrets.YOUTUBE_REFRESH_TOKEN_LEADCRACKS }}
         run: node leadcracks/auto-dispatcher.js
 
       - name: 💾 Persistir Catálogo y Bitácora
