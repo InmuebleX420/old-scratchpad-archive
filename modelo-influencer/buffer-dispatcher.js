@@ -118,7 +118,7 @@ async function dispatchReel({ videoLocalPath, copyText, dueAt, mode = 'addToQueu
   }
 
   // 2. TikTok
-  if (channels.tiktok) {
+  if (channels.tiktok && config.tiktokEnabled !== false) {
     console.log(`🎵 Programando en TikTok (@soycamiferrari)...`);
     try {
       const postArgs = {
@@ -136,6 +136,8 @@ async function dispatchReel({ videoLocalPath, copyText, dueAt, mode = 'addToQueu
       console.error(`❌ Error en TikTok:`, e.message);
       results.tiktok = { success: false, error: e.message };
     }
+  } else if (channels.tiktok && config.tiktokEnabled === false) {
+    console.log(`⏸️ TikTok de Cami Ferrari detenido por estrategia (tiktokEnabled=false).`);
   }
 
   // 3. Facebook

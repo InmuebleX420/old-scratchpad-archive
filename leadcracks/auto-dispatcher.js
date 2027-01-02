@@ -1,32 +1,22 @@
 const fs = require('fs');
 const path = require('path');
-const { config, uploadToPublicCDN, sanitizeForInstagram } = require('./pipeline-utils');
+const { config, produceCatalogItemMedia, uploadToPublicCDN, sanitizeForInstagram } = require('./pipeline-utils');
 const { callBufferTool } = require('./schedule-cloud-batch');
 const { EVERGREEN_BANK } = require('./evergreen-bank');
 const { isYouTubeDirectConfigured, uploadYouTubeShort } = require('../youtube-direct-uploader');
 
-function getFfmpegBin() {
-  if (process.env.FFMPEG_PATH) return process.env.FFMPEG_PATH;
-  if (fs.existsSync('/usr/bin/ffmpeg')) return '/usr/bin/ffmpeg';
-  try { return require('@ffmpeg-installer/ffmpeg').path; } catch(e) { return 'ffmpeg'; }
-}
-const ffmpeg = getFfmpegBin();
-const { execSync } = require('child_process');
-const { generateUniqueTechTrack } = require('./generate-tech-music');
-
-const MAX_TARGET_QUEUE = 6; // Límite seguro (Buffer permite 10 máx; mantenemos 4 cupos libres)
+const MAX_TARGET_QUEUE = 5;   // 5 días de colchón x 1 Reel/día (FB + IG = 10 slots máx en Buffer Free)
+const MAX_REELS_PER_RUN = 2;  // Máximo 2 Reels nuevos renderizados por corrida (~45-60s en GitHub Actions)
 
 function appendGrowthFooter(copy, index = 0) {
   const text = String(copy || '').trim();
-  if (/comp[aá]rtelo|comparte|env[ií]ale/i.test(text) && /s[ií]guenos/i.test(text)) {
+  if (text.includes('💬') && (text.includes('🔁') || /comp[aá]rtelo|comparte/i.test(text))) {
     return text;
   }
 
   const footers = [
-    '🔁 Compártelo con tu gerente o equipo comercial y síguenos en LeadCracks para más estrategias prácticas de ventas B2B.',
-    '🔁 Envíale este post a un colega de ventas y síguenos en LeadCracks para ideas accionables de CRM y seguimiento.',
-    '🔁 Guárdalo para tu junta comercial semanal, compártelo con tu equipo y síguenos en LeadCracks.',
-    '🔁 Si conoces a un dueño de negocio ordenando sus ventas, compárteselo y síguenos en LeadCracks.'
+    '💬 Comenta «DEMO» si quieres ver cómo aplicarlo en tu equipo.\n🔁 Compártelo con tu gerente comercial y síguenos en LeadCracks para más estrategias de ventas B2B.',
+    '💬 Comenta «DIAGNOSTICO» y te enviamos una checklist rápida para detectar fugas.\n🔁 Envíale este Reel a un colega de ventas y síguenos en LeadCracks.'
   ];
   const footer = footers[Math.abs(Number(index) || 0) % footers.length];
   const hashMatch = text.match(/(?:\r?\n)+(#\S+[\s\S]*)$/);
@@ -36,312 +26,6 @@ function appendGrowthFooter(copy, index = 0) {
     return `${before}\n\n${footer}\n\n${hashtags}`;
   }
   return `${text}\n\n${footer}`;
-}
-
-async function autoDispatch() {
-  const logDir = path.join(__dirname, 'logs');
-  if (!fs.existsSync(logDir)) fs.mkdirSync(logDir, { recursive: true });
-  const logFile = path.join(logDir, 'auto_dispatcher.log');
-
-  const log = (msg) => {
-    const line = `[${new Date().toISOString()}] ${msg}`;
-    console.log(line);
-    fs.appendFileSync(logFile, line + '\n');
-  };
-
-  log('====== 🛡️ GUARDIÁN LEADCRACKS: AUDITORÍA Y AUTO-DESPACHO BLINDADO ======');
-
-  const orgId = '6adf5e89f117351688223089';
-  const channels = config.buffer.channels;
-
-  // 1. Verificar estado de Buffer en FB/IG (YouTube usa Data API v3 directa, no Buffer)
-  const ytConfigured = isYouTubeDirectConfigured('LEADCRACKS');
-  const channelCounts = {};
-  for (const [cName, cId] of Object.entries(channels)) {
-    if (cName === 'youtube') continue;
-    try {
-      const res = await callBufferTool('list_posts', {
-        organizationId: orgId,
-        channelIds: [cId],
-        status: ['scheduled'],
-        first: 20
-      });
-      channelCounts[cName] = res.edges ? res.edges.length : 0;
-      log(`Canal ${cName.toUpperCase()} tiene ${channelCounts[cName]} posts en cola (Límite objetivo: ${MAX_TARGET_QUEUE}).`);
-    } catch (e) {
-      log(`⚠️ Error leyendo canal ${cName}: ${e.message}`);
-      channelCounts[cName] = MAX_TARGET_QUEUE; // Evitar sobrecargar si hay error
-    }
-  }
-
-  const catalogPath = path.join(__dirname, 'catalogo_posts.json');
-  if (!fs.existsSync(catalogPath)) {
-    log(`❌ Archivo ${catalogPath} no encontrado.`);
-    return;
-  }
-
-  const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
-  const addedRolling = ensureRollingSchedule(catalog, catalogPath, log);
-  if (addedRolling > 0) {
-    log(`🗓️ Calendario perpetuo LeadCracks: ${addedRolling} slots futuros agregados a catalogo_posts.json.`);
-  }
-  const now = new Date();
-  if (!ytConfigured) {
-    channelCounts.youtube = MAX_TARGET_QUEUE;
-    log('⏭️ YouTube Direct API pendiente de secretos (YOUTUBE_REFRESH_TOKEN_LEADCRACKS); omitiendo sin llamar a Buffer Free.');
-  } else {
-    channelCounts.youtube = catalog.filter(p => p.dueAt && new Date(p.dueAt) > now && p.publicaciones?.youtube).length;
-    log(`Canal YOUTUBE (Direct API) tiene ${channelCounts.youtube} Shorts futuros programados (Límite objetivo: ${MAX_TARGET_QUEUE}).`);
-  }
-  let ytUploadedThisRun = 0;
-
-  const toCstDay = (iso) => new Date(Date.parse(iso) - 6 * 3600000).toISOString().slice(0, 10);
-  const igCooldownEnd = config.instagramCooldownUntil ? Date.parse(config.instagramCooldownUntil) : 0;
-  const isIgInCooldown = (ms) => Boolean(igCooldownEnd && ms < igCooldownEnd);
-  const igScheduledDays = new Set();
-  const ytScheduledDays = new Set();
-  for (const p of catalog) {
-    if (!p.dueAt || !p.publicaciones) continue;
-    const day = toCstDay(p.dueAt);
-    if (p.publicaciones.instagram && p.publicaciones.instagram !== 'COOLDOWN_META_ANTISPAM') {
-      igScheduledDays.add(day);
-    }
-    if (p.publicaciones.youtube) {
-      ytScheduledDays.add(day);
-    }
-  }
-
-  // 2. WATCHDOG DE AUTO-SANACIÓN:
-  // Detecta cualquier post cuya hora ya llegó (en las últimas 4 horas) y que le falte Instagram o Facebook
-  const overdueItems = catalog.filter(p => {
-    const d = new Date(p.dueAt);
-    const diffHours = (now.getTime() - d.getTime()) / (1000 * 60 * 60);
-    if (diffHours < 0 || diffHours > 4) return false;
-    if (p.status === 'PUBLICADO_PARCIAL' || p.status === 'OMITIDO_HORA_PASADA') return false;
-    if (p.publicaciones?.instagram === 'COOLDOWN_META_ANTISPAM') return false;
-    
-    // Si sigue pendiente o le falta alguna red social clave
-    if (p.status === 'PENDIENTE') return true;
-    if (p.publicaciones && (!p.publicaciones.instagram || !p.publicaciones.facebook)) return true;
-    return false;
-  });
-
-  for (const overdue of overdueItems) {
-    log(`🚨 WATCHDOG: Post con canal faltante o vencido #${overdue.index} (${overdue.titulo}). Verificando canales...`);
-    try {
-      let itemImgPath = path.join(__dirname, 'crm_assets', overdue.crmAsset);
-      if (!fs.existsSync(itemImgPath)) {
-        itemImgPath = path.join(__dirname, 'images', overdue.crmAsset);
-      }
-      const imgUrl = await uploadToPublicCDN(itemImgPath);
-
-      if (!overdue.publicaciones) overdue.publicaciones = {};
-
-      // Si falta Instagram, publicar de inmediato (respetando cooldown antispam y tope 1/día)
-      const nowDay = toCstDay(new Date().toISOString());
-      if (!overdue.publicaciones.instagram) {
-        if (isIgInCooldown(Date.now()) || igScheduledDays.has(nowDay)) {
-          log(`⏸️ IG en enfriamiento antispam hasta ${config.instagramCooldownUntil || 'nuevo aviso'} o tope 1/día alcanzado; omitiendo IG para #${overdue.index}.`);
-        } else {
-          log(`⚡ Watchdog publicando en INSTAGRAM ahora mismo...`);
-          const igCopy = sanitizeForInstagram(appendGrowthFooter(overdue.postCopy, overdue.index));
-          try {
-            const igRes = await callBufferTool('create_post', {
-              channelId: channels.instagram,
-              mode: 'shareNow',
-              schedulingType: 'automatic',
-              text: igCopy,
-              assets: [{ image: { url: imgUrl } }],
-              metadata: { instagram: { type: 'post', shouldShareToFeed: true } }
-            });
-            overdue.publicaciones.instagram = igRes.id;
-            igScheduledDays.add(nowDay);
-            log(`✅ Watchdog IG publicado inmediato: ${igRes.id}`);
-          } catch (igErr) {
-            log(`⚠️ Fallback IG: programando a 2 minutos para evitar bloqueo shareNow: ${igErr.message}`);
-            const fallbackDueAt = new Date(Date.now() + 2 * 60 * 1000).toISOString();
-            const igRes = await callBufferTool('create_post', {
-              channelId: channels.instagram,
-              mode: 'customScheduled',
-              dueAt: fallbackDueAt,
-              schedulingType: 'automatic',
-              text: igCopy,
-              assets: [{ image: { url: imgUrl } }],
-              metadata: { instagram: { type: 'post', shouldShareToFeed: true } }
-            });
-            overdue.publicaciones.instagram = igRes.id;
-            igScheduledDays.add(nowDay);
-            log(`✅ Watchdog IG programado en cola segura: ${igRes.id} (${fallbackDueAt})`);
-          }
-        }
-      }
-
-      // Si falta Facebook, publicar de inmediato
-      if (!overdue.publicaciones.facebook) {
-        log(`⚡ Watchdog publicando en FACEBOOK ahora mismo...`);
-        const fbRes = await callBufferTool('create_post', {
-          channelId: channels.facebook,
-          mode: 'shareNow',
-          schedulingType: 'automatic',
-          text: appendGrowthFooter(overdue.postCopy, overdue.index),
-          assets: [{ image: { url: imgUrl } }],
-          metadata: { facebook: { type: 'post' } }
-        });
-        overdue.publicaciones.facebook = fbRes.id;
-        log(`✅ Watchdog FB publicado: ${fbRes.id}`);
-      }
-
-      overdue.status = 'PUBLICADO';
-      overdue.publicaciones.fechaReal = new Date().toISOString();
-      fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2), 'utf8');
-    } catch (e) {
-      log(`❌ Error en Watchdog para #${overdue.index}: ${e.message}`);
-    }
-  }
-
-  // 3. Reabastecer la cola de Buffer si algún canal tiene menos de MAX_TARGET_QUEUE
-  const minCount = Math.min(...Object.values(channelCounts));
-  const slotsNeeded = MAX_TARGET_QUEUE - minCount;
-
-  if (slotsNeeded <= 0) {
-    log(`✅ Todos los canales están abastecidos con al menos ${minCount} publicaciones en cola.`);
-    return;
-  }
-
-  log(`⚡ Se detectó espacio disponible (${slotsNeeded} slots). Recargando en estricto orden cronológico...`);
-
-  // Obtener ítems pendientes futuros ordenados cronológicamente
-  const pendingItems = catalog
-    .filter(p => (p.status === 'PENDIENTE' || p.status === 'PARCIALMENTE_PROGRAMADO') && new Date(p.dueAt) > now)
-    .sort((a, b) => new Date(a.dueAt) - new Date(b.dueAt))
-    .slice(0, 10);
-
-  if (pendingItems.length === 0) {
-    log(`⚠️ No hay más publicaciones pendientes en el catálogo.`);
-    return;
-  }
-
-  for (const item of pendingItems) {
-    if (
-      channelCounts.facebook >= MAX_TARGET_QUEUE &&
-      channelCounts.instagram >= MAX_TARGET_QUEUE &&
-      channelCounts.youtube >= MAX_TARGET_QUEUE
-    ) {
-      log(`✅ Cola objetivo (${MAX_TARGET_QUEUE}) alcanzada en todos los canales.`);
-      break;
-    }
-
-    log(`Programando Slot #${item.index}: ${item.fecha} ${item.hora} (${item.titulo})...`);
-    const itemDay = toCstDay(item.dueAt);
-    const itemDueMs = Date.parse(item.dueAt);
-
-    let itemImgPath = path.join(__dirname, 'crm_assets', item.crmAsset);
-    if (!fs.existsSync(itemImgPath)) {
-      itemImgPath = path.join(__dirname, 'images', item.crmAsset);
-    }
-    const itemImgUrl = await uploadToPublicCDN(itemImgPath);
-    if (!item.publicaciones) item.publicaciones = {};
-
-    // IG (solo si canal tiene cupo < MAX_TARGET_QUEUE, fuera de cooldown y máximo 1 post/día)
-    if (!item.publicaciones.instagram && channelCounts.instagram < MAX_TARGET_QUEUE) {
-      if (isIgInCooldown(itemDueMs) || igScheduledDays.has(itemDay)) {
-        log(`  ⏸️ IG omitido (${isIgInCooldown(itemDueMs) ? 'cooldown antispam hasta ' + config.instagramCooldownUntil : 'tope 1/día en ' + itemDay})`);
-      } else {
-        try {
-          const igRes = await callBufferTool('create_post', {
-            channelId: channels.instagram,
-            mode: 'customScheduled',
-            dueAt: item.dueAt,
-            schedulingType: 'automatic',
-            text: sanitizeForInstagram(appendGrowthFooter(item.postCopy, item.index)),
-            assets: [{ image: { url: itemImgUrl } }],
-            metadata: { instagram: { type: 'post', shouldShareToFeed: true } }
-          });
-          item.publicaciones.instagram = igRes.id;
-          igScheduledDays.add(itemDay);
-          channelCounts.instagram++;
-          log(`  IG -> ${igRes.id}`);
-        } catch (e) {
-          log(`  IG Error: ${e.message}`);
-        }
-      }
-    }
-
-    // FB (solo si canal tiene cupo < MAX_TARGET_QUEUE)
-    if (!item.publicaciones.facebook && channelCounts.facebook < MAX_TARGET_QUEUE) {
-      try {
-        const fbRes = await callBufferTool('create_post', {
-          channelId: channels.facebook,
-          mode: 'customScheduled',
-          dueAt: item.dueAt,
-          schedulingType: 'automatic',
-          text: appendGrowthFooter(item.postCopy, item.index),
-          assets: [{ image: { url: itemImgUrl } }],
-          metadata: { facebook: { type: 'post' } }
-        });
-        item.publicaciones.facebook = fbRes.id;
-        channelCounts.facebook++;
-        log(`  FB -> ${fbRes.id}`);
-      } catch (e) {
-        log(`  FB Error: ${e.message}`);
-      }
-    }
-
-    // YT Direct API (solo si configurado, cupo < MAX_TARGET_QUEUE, máx 2/corrida y 1 Short/día)
-    if (ytConfigured && !item.publicaciones.youtube && channelCounts.youtube < MAX_TARGET_QUEUE && ytUploadedThisRun < 2) {
-      if (ytScheduledDays.has(itemDay)) {
-        log(`  ⏸️ YT omitido (ya existe 1 Short programado para ${itemDay})`);
-      } else {
-        try {
-          const videosDir = path.join(__dirname, 'videos');
-          const assetsDir = path.join(__dirname, 'assets');
-          if (!fs.existsSync(videosDir)) fs.mkdirSync(videosDir, { recursive: true });
-          if (!fs.existsSync(assetsDir)) fs.mkdirSync(assetsDir, { recursive: true });
-          const vidPath = path.join(videosDir, `slot_${item.index}.mp4`);
-          const musicPath = path.join(assetsDir, `music_${item.index}.mp3`);
-          generateUniqueTechTrack(item.index + 800, musicPath, 14);
-
-          try {
-            execSync(`"${ffmpeg}" -y -i "${itemImgPath}" -i "${musicPath}" -vf "scale=1200:2133:force_original_aspect_ratio=increase,crop=1200:2133,zoompan=z='min(zoom+0.0012,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=360:s=1080x1920:fps=30,setsar=1,format=yuv420p" -c:v libx264 -preset fast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest -t 12 "${vidPath}"`, { stdio: 'ignore' });
-          } catch (kbErr) {
-            log(`  ⚠️ Fallback estático YT para slot #${item.index} (${kbErr.message})`);
-            execSync(`"${ffmpeg}" -y -loop 1 -i "${itemImgPath}" -i "${musicPath}" -c:v libx264 -t 12 -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -t 12 "${vidPath}"`, { stdio: 'ignore' });
-          }
-
-          const ytRes = await uploadYouTubeShort({
-            brandKey: 'LEADCRACKS',
-            videoPath: vidPath,
-            title: `${item.titulo.slice(0, 72)} | LeadCracks #Shorts`,
-            description: `${appendGrowthFooter(item.postCopy, item.index)}\n#Shorts #YouTubeShorts`,
-            tags: ['LeadCracks', 'CRM', 'VentasB2B', 'Shorts'],
-            categoryId: '28',
-            publishAt: item.dueAt,
-            madeForKids: false
-          });
-          item.publicaciones.youtube = ytRes.id;
-          item.publicaciones.youtubeUrl = ytRes.url;
-          ytScheduledDays.add(itemDay);
-          channelCounts.youtube++;
-          ytUploadedThisRun++;
-          log(`  YT Direct API -> ${ytRes.url} (${ytRes.privacyStatus})`);
-        } catch (e) {
-          log(`  YT Direct API Error: ${e.message}`);
-        }
-      }
-    }
-
-    // Marcar como PROGRAMADO_EN_BUFFER si FB quedó programado e IG quedó asignado o en cooldown/tope diario
-    const igHandled = Boolean(item.publicaciones.instagram) || isIgInCooldown(itemDueMs) || igScheduledDays.has(itemDay);
-    if (item.publicaciones.facebook && igHandled) {
-      item.status = 'PROGRAMADO_EN_BUFFER';
-      item.publicaciones.scheduledDueAt = item.dueAt;
-    } else {
-      item.status = 'PARCIALMENTE_PROGRAMADO';
-    }
-  }
-
-  fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2), 'utf8');
-  log(`🎉 Recarga completada exitosamente.`);
 }
 
 function getCdmxDateParts(date = new Date()) {
@@ -364,7 +48,9 @@ function addDaysToYmd(ymd, deltaDays) {
 function ensureRollingSchedule(catalog, catalogPath, log = console.log) {
   const nowMs = Date.now();
   const minLeadMs = nowMs + 15 * 60 * 1000;
-  const futurePending = catalog.filter(p => p.status === 'PENDIENTE' && p.dueAt && Date.parse(p.dueAt) > minLeadMs);
+  const futurePending = catalog.filter(
+    p => p.status === 'PENDIENTE' && p.formato === 'REEL_VOZ_CRM' && p.dueAt && Date.parse(p.dueAt) > minLeadMs
+  );
   if (futurePending.length >= 10) {
     return 0;
   }
@@ -387,8 +73,7 @@ function ensureRollingSchedule(catalog, catalogPath, log = console.log) {
 
   const existingDueSet = new Set(catalog.map(p => p.dueAt).filter(Boolean));
   const dailySlots = [
-    { hora: '10:30', turno: 'Mañana (10:30 AM)' },
-    { hora: '18:30', turno: 'Tarde (06:30 PM)' }
+    { hora: '12:30', turno: 'Mediodía B2B (12:30 PM)' }
   ];
 
   let added = 0;
@@ -409,13 +94,17 @@ function ensureRollingSchedule(catalog, catalogPath, log = console.log) {
         turno: s.turno,
         dueAt,
         pilar: tpl.pilar,
-        formato: tpl.formato,
+        formato: 'REEL_VOZ_CRM',
+        strategyVersion: 'V2_SPOKEN_REELS_LEADGEN',
         titulo: tpl.titulo,
         topBadge: tpl.topBadge,
         headline: tpl.headline,
         subheadline: tpl.subheadline,
         badge: tpl.badge,
         crmAsset: tpl.crmAsset,
+        ctaKeyword: tpl.ctaKeyword,
+        ctaBanner: tpl.ctaBanner,
+        speechSections: tpl.speechSections,
         postCopy: tpl.postCopy,
         ctaWebsite: tpl.ctaWebsite || 'https://leadcracks.com',
         status: 'PENDIENTE',
@@ -432,10 +121,292 @@ function ensureRollingSchedule(catalog, catalogPath, log = console.log) {
   return added;
 }
 
-module.exports = { autoDispatch, appendGrowthFooter };
+async function autoDispatch() {
+  const logDir = path.join(__dirname, 'logs');
+  if (!fs.existsSync(logDir)) fs.mkdirSync(logDir, { recursive: true });
+  const logFile = path.join(logDir, 'auto_dispatcher.log');
+
+  const log = (msg) => {
+    const line = `[${new Date().toISOString()}] ${msg}`;
+    console.log(line);
+    fs.appendFileSync(logFile, line + '\n');
+  };
+
+  log('====== 🚀 GUARDIÁN LEADCRACKS V2: REELS HABLADOS + CAPTACIÓN B2B ======');
+
+  const orgId = config.buffer.organizationId || '6adf5e89f117351688223089';
+  const channels = config.buffer.channels;
+  const ytConfigured = isYouTubeDirectConfigured('LEADCRACKS');
+
+  // 1. Verificar estado de Buffer en FB/IG (YouTube usa Data API v3 directa, no Buffer)
+  const channelCounts = {};
+  for (const [cName, cId] of Object.entries(channels)) {
+    if (cName === 'youtube') continue;
+    try {
+      const res = await callBufferTool('list_posts', {
+        organizationId: orgId,
+        channelIds: [cId],
+        status: ['scheduled'],
+        first: 20
+      });
+      channelCounts[cName] = res.edges ? res.edges.length : 0;
+      log(`Canal ${cName.toUpperCase()} tiene ${channelCounts[cName]} Reels en cola (Objetivo: ${MAX_TARGET_QUEUE}).`);
+    } catch (e) {
+      log(`⚠️ Error leyendo canal ${cName}: ${e.message}`);
+      channelCounts[cName] = MAX_TARGET_QUEUE;
+    }
+  }
+
+  const catalogPath = path.join(__dirname, 'catalogo_posts.json');
+  if (!fs.existsSync(catalogPath)) {
+    log(`❌ Archivo ${catalogPath} no encontrado.`);
+    return;
+  }
+
+  const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  const addedRolling = ensureRollingSchedule(catalog, catalogPath, log);
+  if (addedRolling > 0) {
+    log(`🗓️ Calendario V2 LeadCracks: ${addedRolling} Reels futuros (12:30 CST) agregados.`);
+  }
+
+  const now = new Date();
+  const toCstDay = (iso) => new Date(Date.parse(iso) - 6 * 3600000).toISOString().slice(0, 10);
+
+  if (!ytConfigured) {
+    channelCounts.youtube = MAX_TARGET_QUEUE;
+    log('⏭️ YouTube Direct API pendiente de secretos (YOUTUBE_REFRESH_TOKEN_LEADCRACKS); omitiendo sin llamar a Buffer Free.');
+  } else {
+    channelCounts.youtube = catalog.filter(p => p.dueAt && new Date(p.dueAt) > now && p.publicaciones?.youtube).length;
+    log(`Canal YOUTUBE (Direct API) tiene ${channelCounts.youtube} Shorts futuros programados (Objetivo: ${MAX_TARGET_QUEUE}).`);
+  }
+
+  const igScheduledDays = new Set();
+  const ytScheduledDays = new Set();
+  for (const p of catalog) {
+    if (!p.dueAt || !p.publicaciones) continue;
+    const day = toCstDay(p.dueAt);
+    if (p.publicaciones.instagram && p.publicaciones.instagram !== 'COOLDOWN_META_ANTISPAM') {
+      igScheduledDays.add(day);
+    }
+    if (p.publicaciones.youtube) {
+      ytScheduledDays.add(day);
+    }
+  }
+
+  // 2. Watchdog de auto-sanación (publica Reel V2 si algún turno de las últimas 4h quedó pendiente)
+  const overdueItems = catalog.filter(p => {
+    const d = new Date(p.dueAt);
+    const diffHours = (now.getTime() - d.getTime()) / (1000 * 60 * 60);
+    if (diffHours < 0 || diffHours > 4) return false;
+    if (p.status === 'PUBLICADO_PARCIAL' || p.status === 'OMITIDO_HORA_PASADA') return false;
+    if (p.status === 'PENDIENTE') return true;
+    if (p.publicaciones && (!p.publicaciones.instagram || !p.publicaciones.facebook)) return true;
+    return false;
+  }).slice(0, 1);
+
+  for (const overdue of overdueItems) {
+    log(`🚨 WATCHDOG V2: Recuperando Reel pendiente #${overdue.index} (${overdue.titulo})...`);
+    try {
+      const reelItem = { ...overdue, formato: 'REEL_VOZ_CRM' };
+      const media = await produceCatalogItemMedia(reelItem);
+      const reelUrl = await uploadToPublicCDN(media.localPath);
+      if (!overdue.publicaciones) overdue.publicaciones = {};
+
+      const fullCopy = appendGrowthFooter(overdue.postCopy, overdue.index);
+
+      if (!overdue.publicaciones.facebook) {
+        const fbRes = await callBufferTool('create_post', {
+          channelId: channels.facebook,
+          mode: 'shareNow',
+          schedulingType: 'automatic',
+          text: fullCopy,
+          assets: [{ video: { url: reelUrl } }],
+          metadata: { facebook: { type: 'reel' } }
+        });
+        overdue.publicaciones.facebook = fbRes.id;
+        log(`✅ Watchdog FB Reel publicado: ${fbRes.id}`);
+      }
+
+      if (!overdue.publicaciones.instagram) {
+        const igCopy = sanitizeForInstagram(fullCopy);
+        const igRes = await callBufferTool('create_post', {
+          channelId: channels.instagram,
+          mode: 'shareNow',
+          schedulingType: 'automatic',
+          text: igCopy,
+          assets: [{ video: { url: reelUrl } }],
+          metadata: { instagram: { type: 'reel', shouldShareToFeed: true } }
+        });
+        overdue.publicaciones.instagram = igRes.id;
+        log(`✅ Watchdog IG Reel publicado: ${igRes.id}`);
+      }
+
+      overdue.status = 'PUBLICADO';
+      overdue.publicaciones.mediaType = 'video';
+      overdue.publicaciones.mediaUrl = reelUrl;
+      overdue.publicaciones.fechaReal = new Date().toISOString();
+      fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2), 'utf8');
+    } catch (e) {
+      log(`❌ Error en Watchdog V2 para #${overdue.index}: ${e.message}`);
+    }
+  }
+
+  // 3. Reabastecer cola en Buffer (Reels V2 9:16 con voz)
+  const minCount = Math.min(...Object.values(channelCounts));
+  const slotsNeeded = MAX_TARGET_QUEUE - minCount;
+  if (slotsNeeded <= 0) {
+    log(`✅ Todos los canales están abastecidos con al menos ${minCount} Reels en cola.`);
+    return;
+  }
+
+  log(`⚡ Espacio disponible (${slotsNeeded} slots). Renderizando hasta ${MAX_REELS_PER_RUN} Reels V2 esta corrida...`);
+
+  const pendingItems = catalog
+    .filter(p => (p.status === 'PENDIENTE' || p.status === 'PARCIALMENTE_PROGRAMADO') && new Date(p.dueAt) > now)
+    .sort((a, b) => new Date(a.dueAt) - new Date(b.dueAt))
+    .slice(0, MAX_REELS_PER_RUN);
+
+  if (pendingItems.length === 0) {
+    log(`⚠️ No hay Reels pendientes futuros en el catálogo.`);
+    return;
+  }
+
+  let ytUploadedThisRun = 0;
+
+  for (const item of pendingItems) {
+    if (
+      channelCounts.facebook >= MAX_TARGET_QUEUE &&
+      channelCounts.instagram >= MAX_TARGET_QUEUE &&
+      channelCounts.youtube >= MAX_TARGET_QUEUE
+    ) {
+      log(`✅ Cola objetivo (${MAX_TARGET_QUEUE}) alcanzada en todos los canales.`);
+      break;
+    }
+
+    // Garantizar que el ítem siempre se renderice como Reel hablado V2
+    item.formato = 'REEL_VOZ_CRM';
+    if (!item.speechSections || item.speechSections.length === 0) {
+      const tpl = EVERGREEN_BANK[(item.index - 1) % EVERGREEN_BANK.length];
+      item.speechSections = tpl.speechSections;
+      item.ctaKeyword = tpl.ctaKeyword;
+      item.ctaBanner = tpl.ctaBanner;
+      item.postCopy = tpl.postCopy;
+      item.titulo = tpl.titulo;
+      item.topBadge = tpl.topBadge;
+      item.headline = tpl.headline;
+      item.subheadline = tpl.subheadline;
+      item.crmAsset = tpl.crmAsset;
+    }
+
+    log(`🎬 Produciendo Reel V2 #${item.index}: ${item.fecha} ${item.hora} (${item.titulo})...`);
+    const itemDay = toCstDay(item.dueAt);
+
+    let media;
+    let reelUrl;
+    try {
+      media = await produceCatalogItemMedia(item);
+      reelUrl = await uploadToPublicCDN(media.localPath);
+    } catch (renderErr) {
+      log(`❌ Error renderizando/subiendo Reel #${item.index}: ${renderErr.message}`);
+      continue;
+    }
+
+    if (!item.publicaciones) item.publicaciones = {};
+    item.publicaciones.mediaType = 'video';
+    item.publicaciones.mediaUrl = reelUrl;
+    const fullCopy = appendGrowthFooter(item.postCopy, item.index);
+
+    // Facebook Reel
+    if (!item.publicaciones.facebook && channelCounts.facebook < MAX_TARGET_QUEUE) {
+      try {
+        const fbRes = await callBufferTool('create_post', {
+          channelId: channels.facebook,
+          mode: 'customScheduled',
+          dueAt: item.dueAt,
+          schedulingType: 'automatic',
+          text: fullCopy,
+          assets: [{ video: { url: reelUrl } }],
+          metadata: { facebook: { type: 'reel' } }
+        });
+        item.publicaciones.facebook = fbRes.id;
+        channelCounts.facebook++;
+        log(`  ✅ FB Reel -> ${fbRes.id}`);
+      } catch (e) {
+        log(`  ⚠️ FB Reel Error: ${e.message}`);
+      }
+    }
+
+    // Instagram Reel (tope 1/día)
+    if (!item.publicaciones.instagram && channelCounts.instagram < MAX_TARGET_QUEUE) {
+      if (igScheduledDays.has(itemDay)) {
+        log(`  ⏸️ IG omitido (tope 1 Reel/día en ${itemDay})`);
+      } else {
+        try {
+          const igRes = await callBufferTool('create_post', {
+            channelId: channels.instagram,
+            mode: 'customScheduled',
+            dueAt: item.dueAt,
+            schedulingType: 'automatic',
+            text: sanitizeForInstagram(fullCopy),
+            assets: [{ video: { url: reelUrl } }],
+            metadata: { instagram: { type: 'reel', shouldShareToFeed: true } }
+          });
+          item.publicaciones.instagram = igRes.id;
+          igScheduledDays.add(itemDay);
+          channelCounts.instagram++;
+          log(`  ✅ IG Reel -> ${igRes.id}`);
+        } catch (e) {
+          log(`  ⚠️ IG Reel Error: ${e.message}`);
+        }
+      }
+    }
+
+    // YouTube Short Direct API (reutiliza el mismo MP4 renderizado, cero trabajo duplicado)
+    if (ytConfigured && !item.publicaciones.youtube && channelCounts.youtube < MAX_TARGET_QUEUE && ytUploadedThisRun < 2) {
+      if (ytScheduledDays.has(itemDay)) {
+        log(`  ⏸️ YT omitido (ya existe 1 Short programado para ${itemDay})`);
+      } else {
+        try {
+          const ytRes = await uploadYouTubeShort({
+            brandKey: 'LEADCRACKS',
+            videoPath: media.localPath,
+            title: `${item.titulo.slice(0, 72)} | LeadCracks #Shorts`,
+            description: `${fullCopy}\n#Shorts #YouTubeShorts`,
+            tags: ['LeadCracks', 'CRM', 'VentasB2B', 'WhatsAppBusiness', 'Shorts'],
+            categoryId: '28',
+            publishAt: item.dueAt,
+            madeForKids: false
+          });
+          item.publicaciones.youtube = ytRes.id;
+          item.publicaciones.youtubeUrl = ytRes.url;
+          ytScheduledDays.add(itemDay);
+          channelCounts.youtube++;
+          ytUploadedThisRun++;
+          log(`  ✅ YT Direct API -> ${ytRes.url} (${ytRes.privacyStatus})`);
+        } catch (e) {
+          log(`  ⚠️ YT Direct API Error: ${e.message}`);
+        }
+      }
+    }
+
+    const igHandled = Boolean(item.publicaciones.instagram) || igScheduledDays.has(itemDay);
+    if (item.publicaciones.facebook && igHandled) {
+      item.status = 'PROGRAMADO_EN_BUFFER';
+      item.publicaciones.scheduledDueAt = item.dueAt;
+    } else {
+      item.status = 'PARCIALMENTE_PROGRAMADO';
+    }
+    fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2), 'utf8');
+  }
+
+  log(`🎉 Recarga V2 completada exitosamente.`);
+}
+
+module.exports = { autoDispatch, appendGrowthFooter, ensureRollingSchedule };
 
 if (require.main === module) {
   autoDispatch().catch(err => {
-    console.error('[CRITICAL DISPATCHER ERROR]', err);
+    console.error('❌ ERROR FATAL LEADCRACKS V2:', err);
+    process.exit(1);
   });
 }

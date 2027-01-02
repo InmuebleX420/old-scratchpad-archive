@@ -6,19 +6,20 @@
   "websiteUrl": "https://leadcracks.com",
   "watermarkText": "LEADCRACKS.COM",
   "crmProjectPath": "Z:\\usb1_1\\Descargas\\New folder\\lccrm",
+  "strategyVersion": "V2_SPOKEN_REELS_LEADGEN",
   "rules": {
     "websiteOnly": true,
     "noPhoneInCopy": true,
-    "voice": "es-PE-AlexNeural",
-    "voiceRate": "+10%"
+    "voice": "es-MX-DaliaNeural",
+    "voiceRate": "+8%",
+    "format": "REEL_VOZ_CRM"
   },
-  "instagramCooldownUntil": "2026-11-26T14:30:00Z",
   "scheduleSlots": [
     {
-      "time": "18:30",
-      "label": "Tarde (06:30 PM)",
-      "pillar": "VENTA_Y_VALOR",
-      "description": "Contenido Comercial, Demostración de Spotter AI y Conversión B2B hacia leadcracks.com"
+      "time": "12:30",
+      "label": "Mediodía B2B (12:30 PM)",
+      "pillar": "REELS_V2_LEADGEN",
+      "description": "Reels hablados 9:16 (Dolor Comercial, Humor B2B, Playbooks y Demos) con CTA de palabra clave para captación de clientes"
     }
   ],
   "buffer": {

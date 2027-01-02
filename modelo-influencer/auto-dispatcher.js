@@ -400,9 +400,9 @@ async function autoDispatchCami(customCount = null) {
       }
     }
 
-    // TikTok Video (máx 2/día en slots midday y night para evitar throttling/supresión)
+    // TikTok Video (controlado por config.tiktokEnabled; máx 2/día en slots midday y night)
     const TIKTOK_SLOTS = new Set(['midday', 'night']);
-    if (channels.tiktok) {
+    if (channels.tiktok && config.tiktokEnabled !== false) {
       if (!TIKTOK_SLOTS.has(slotKey)) {
         console.log(`⏭️ TikTok omitido en slot ${slotKey} (cadencia saludable máx 2/día: midday y night).`);
       } else {
@@ -427,6 +427,8 @@ async function autoDispatchCami(customCount = null) {
           console.error(`⚠️ Error TikTok:`, e.message);
         }
       }
+    } else if (channels.tiktok && config.tiktokEnabled === false) {
+      console.log(`⏸️ TikTok de Cami Ferrari detenido por estrategia (tiktokEnabled=false).`);
     }
 
     // Facebook Reel

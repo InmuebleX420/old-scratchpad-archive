@@ -1,5 +1,6 @@
 {
   "projectName": "Modelo Influencer IA",
+  "tiktokEnabled": false,
   "persona": {
     "name": "Cami Ferrari",
     "handle": "@soycamiferrari",

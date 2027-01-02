@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
+const { EdgeTTS } = require('node-edge-tts');
 
 function getFfmpegBin() {
   if (process.env.FFMPEG_PATH) return process.env.FFMPEG_PATH;
@@ -69,7 +70,7 @@ function escapeDrawtext(text) {
     .replace(/\\/g, '\\\\')
     .replace(/:/g, '\\:')
     .replace(/'/g, '')
-    .replace(/%/g, '\\%')
+    .replace(/%/g, '%')
     .replace(/,/g, '\\,')
     .replace(/;/g, '\\;');
 }
@@ -302,37 +303,59 @@ function renderDynamicMemeReel(item, outputVideoPath, durationSec = 12) {
  * ESTILO 2 y 3: Reel Comercial / Educativo Hablado (9:16) con Voces Rotativas (Dalia / Jorge / Alex)
  * y Temas Cromáticos Distintos por cada Slot (Rojo Pentágono, Púrpura Pandora, Esmeralda Unilevel, Ámbar iSpy, Índigo Organigrama, Cyan Analytics)
  */
+async function synthesizeSpeechWithFallback(text, audioPath, startVoiceIdx = 0) {
+  const cleanText = String(text || '').trim();
+  for (let attempt = 0; attempt < VOICE_POOL.length; attempt++) {
+    const voiceCfg = VOICE_POOL[(startVoiceIdx + attempt) % VOICE_POOL.length];
+    try {
+      const tts = new EdgeTTS({
+        voice: voiceCfg.voice,
+        lang: voiceCfg.lang,
+        outputFormat: 'audio-24khz-96kbitrate-mono-mp3',
+        rate: voiceCfg.rate
+      });
+      await tts.ttsPromise(cleanText, audioPath);
+      if (fs.existsSync(audioPath) && fs.statSync(audioPath).size > 1000) {
+        return voiceCfg;
+      }
+    } catch (err) {
+      console.warn(`⚠️ TTS fallo con ${voiceCfg.label}: ${err.message}`);
+    }
+  }
+  console.warn('⚠️ Todas las voces EdgeTTS fallaron; usando pista silenciosa de respaldo (5s).');
+  execSync(`"${getFfmpegBin()}" -y -f lavfi -i anullsrc=r=24000:cl=mono -t 5 -c:a libmp3lame -q:a 5 "${audioPath}"`, { stdio: 'ignore' });
+  return { label: 'Silencio (respaldo)' };
+}
+
 async function renderVoiceoverCrmReel(item, outputVideoPath) {
   const fontPath = getBoldFontPath();
   const tempDir = path.join(__dirname, 'temp', `slot_${item.index}`);
   if (!fs.existsSync(tempDir)) fs.mkdirSync(tempDir, { recursive: true });
 
-  const voiceCfg = getVoiceForSlot(item.index);
-  console.log(`🎙️ Usando voz ${voiceCfg.label} para Slot #${item.index}`);
-
-  const tts = new EdgeTTS({
-    voice: voiceCfg.voice,
-    lang: voiceCfg.lang,
-    outputFormat: 'audio-24khz-96kbitrate-mono-mp3',
-    rate: voiceCfg.rate
-  });
+  const startVoiceIdx = Math.max(0, (Number(item.index) || 1) - 1);
+  const voiceInfo = VOICE_POOL[startVoiceIdx % VOICE_POOL.length];
+  console.log(`🎙️ Renderizando Reel V2 Safe-Zone con voz inicial ${voiceInfo.label} para Slot #${item.index}`);
 
   const theme = getThemeForItem(item);
   const primaryColor = theme.primary;
   const secondaryColor = theme.secondary;
   const topBoxBg = theme.topBg;
   const bottomBoxBg = theme.bottomBg;
-  const ctaText = item.pilar === 'VENTA_PERSUASION' ? 'PRUEBALO EN LEADCRACKS.COM' : 'DESCUBRE LEADCRACKS.COM';
+  const ctaBannerText = escapeDrawtext(
+    item.ctaBanner || (item.ctaKeyword ? `COMENTA "${item.ctaKeyword}" • LEADCRACKS.COM` : 'COMENTA "DEMO" • LEADCRACKS.COM')
+  );
 
-  const sections = item.speechSections || [
-    {
-      speech: item.headline,
-      bannerTop: item.topBadge,
-      bannerMain: 'LEADCRACKS CRM',
-      bannerSub: 'WHATSAPP MULTIAGENTE + IA',
-      asset: item.crmAsset
-    }
-  ];
+  const sections = (item.speechSections && item.speechSections.length > 0)
+    ? item.speechSections
+    : [
+        {
+          speech: item.headline || item.titulo,
+          bannerTop: item.topBadge || 'LEADCRACKS CRM',
+          bannerMain: item.headline || item.titulo,
+          bannerSub: item.subheadline || 'LEADCRACKS.COM',
+          asset: item.crmAsset
+        }
+      ];
 
   const sectionVideos = [];
   let totalDur = 0;
@@ -340,65 +363,74 @@ async function renderVoiceoverCrmReel(item, outputVideoPath) {
   for (let i = 0; i < sections.length; i++) {
     const sec = sections[i];
     const audioPath = path.join(tempDir, `sec_${i + 1}.mp3`);
-    await tts.ttsPromise(sec.speech, audioPath);
+    await synthesizeSpeechWithFallback(sec.speech || item.headline, audioPath, startVoiceIdx);
 
-    const audioDur = getAudioDuration(audioPath);
-    const clipDur = (audioDur + 0.35).toFixed(2);
-    totalDur += parseFloat(clipDur);
+    const audioDur = Math.max(2.5, getAudioDuration(audioPath));
+    const clipDurNum = audioDur + 0.35;
+    const clipDur = clipDurNum.toFixed(2);
+    const totalFrames = Math.max(60, Math.ceil(clipDurNum * 30));
+    totalDur += clipDurNum;
 
     const assetPath = ensureCrmAsset(sec.asset || item.crmAsset, i === 0 ? item : null);
     const clipPath = path.join(tempDir, `sec_clip_${i + 1}.mp4`);
 
     const tTop = escapeDrawtext(sec.bannerTop || item.topBadge || 'LEADCRACKS CRM');
-    const tMain = escapeDrawtext(sec.bannerMain || 'CAMPEONES EN VENTAS');
-    const tSub = escapeDrawtext(sec.bannerSub || 'LEADCRACKS.COM');
+    const mainLines = wrapTextLines(sec.bannerMain || item.headline || item.titulo, 27, 2);
+    const subLines = wrapTextLines(sec.bannerSub || item.subheadline || 'LEADCRACKS.COM', 42, 2);
 
-    const layoutMode = (item.index + i) % 3;
-    let sceneFilter = '';
-
+    // 3 layouts seguros e independientes de la resolución del asset (nunca cropean fijo a 1340px)
+    // Input único (sin -loop 1) + zoompan/loop exactos para render ultra rápido en Ubuntu/FFmpeg
+    const layoutMode = (Number(item.index || 0) + i) % 3;
+    let centerCardFilter = '';
     if (layoutMode === 0) {
-      // MODO A: Vista Panorámica de la Subtab + Close-up Gigante Inferior de las Tarjetas Clave
-      sceneFilter = [
-        `[0:v]split=3[bg][fgmain][fgsub]`,
-        `[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:6,eq=brightness=-0.28:saturation=1.2[bgblur]`,
-        `[fgmain]scale=1036:720:force_original_aspect_ratio=increase,crop=1036:720,pad=1048:732:6:6:color=${primaryColor}[card1]`,
-        `[fgsub]crop=1340:440:30:480,scale=1036:340,pad=1048:352:6:6:color=${secondaryColor}[card2]`,
-        `[bgblur][card1]overlay=(W-w)/2:305[tmp1]`,
-        `[tmp1][card2]overlay=(W-w)/2:1065`
-      ].join(';');
+      centerCardFilter = `scale=1020:880:force_original_aspect_ratio=decrease,pad=1020:880:(ow-iw)/2:(oh-ih)/2:color=${bottomBoxBg}@0.95,zoompan=z='min(zoom+0.0005,1.06)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${totalFrames}:s=1020x880:fps=30,pad=1032:892:6:6:color=${primaryColor}`;
     } else if (layoutMode === 1) {
-      // MODO B: Zoom Vertical Gigante de Alta Legibilidad (1048x1100) al Corazón de la Subtab
-      sceneFilter = [
-        `[0:v]split=2[bg][fgmain]`,
-        `[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:6,eq=brightness=-0.28:saturation=1.2[bgblur]`,
-        `[fgmain]scale=1036:1080:force_original_aspect_ratio=increase,crop=1036:1080,pad=1048:1092:6:6:color=${secondaryColor}[card1]`,
-        `[bgblur][card1]overlay=(W-w)/2:320`
-      ].join(';');
+      centerCardFilter = `scale=1000:860:force_original_aspect_ratio=decrease,pad=1020:880:(ow-iw)/2:(oh-ih)/2:color=0x0F172A@0.96,pad=1032:892:6:6:color=${secondaryColor},loop=loop=${totalFrames}:size=1:start=0,setpts=N/(30*TB)`;
     } else {
-      // MODO C: Close-up de Cabecera de Subtab + Detalle Operativo Derecho
-      sceneFilter = [
-        `[0:v]split=3[bg][fgfull][fgzoom]`,
-        `[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:6,eq=brightness=-0.28:saturation=1.2[bgblur]`,
-        `[fgfull]crop=1340:540:30:20,scale=1036:418,pad=1048:430:6:6:color=${primaryColor}[cardfull]`,
-        `[fgzoom]crop=1340:640:30:320,scale=1036:495,pad=1048:507:6:6:color=${secondaryColor}[cardzoom]`,
-        `[bgblur][cardfull]overlay=(W-w)/2:310[tmp1]`,
-        `[tmp1][cardzoom]overlay=(W-w)/2:780`
-      ].join(';');
+      centerCardFilter = `scale=1020:880:force_original_aspect_ratio=decrease,pad=1020:880:(ow-iw)/2:(oh-ih)/2:color=${topBoxBg}@0.96,zoompan=z='1.05-0.0004*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${totalFrames}:s=1020x880:fps=30,pad=1032:892:6:6:color=${primaryColor}`;
     }
 
-    const filterComplex =
-      `${sceneFilter},` +
-      `drawbox=x=0:y=70:w=1080:h=210:color=${topBoxBg}@0.96:t=fill,` +
-      `drawbox=x=0:y=70:w=1080:h=14:color=${primaryColor}@1.0:t=fill,` +
-      `drawtext=fontfile='${fontPath}':text='${tTop}':fontcolor=${primaryColor}:fontsize=30:x=(w-text_w)/2:y=108,` +
-      `drawtext=fontfile='${fontPath}':text='${tMain}':fontcolor=white:fontsize=46:shadowcolor=black@0.85:shadowx=2:shadowy=2:x=(w-text_w)/2:y=175,` +
-      `drawbox=x=24:y=1460:w=1032:h=250:color=${bottomBoxBg}@0.97:t=fill,` +
-      `drawbox=x=24:y=1460:w=1032:h=10:color=${secondaryColor}@1.0:t=fill,` +
-      `drawtext=fontfile='${fontPath}':text='${tSub}':fontcolor=0xF8FAFC:fontsize=32:x=(w-text_w)/2:y=1498,` +
-      `drawbox=x=150:y=1570:w=780:h=98:color=${primaryColor}@1.0:t=fill,` +
-      `drawtext=fontfile='${fontPath}':text='${ctaText}':fontcolor=${theme.ctaTextCol}:fontsize=37:x=(w-text_w)/2:y=1602[vout]`;
+    const overlayTexts = [
+      // Zona Superior (Hook): y=115, h=240
+      `drawbox=x=30:y=115:w=1020:h=240:color=${topBoxBg}@0.96:t=fill`,
+      `drawbox=x=30:y=115:w=1020:h=10:color=${primaryColor}@1.0:t=fill`,
+      `drawbox=x=180:y=137:w=720:h=42:color=${primaryColor}@0.18:t=fill`,
+      `drawtext=fontfile='${fontPath}':expansion=none:text='${tTop}':fontcolor=${primaryColor}:fontsize=25:x=(w-text_w)/2:y=147`
+    ];
 
-    const cmd = `"${getFfmpegBin()}" -y -loop 1 -t ${clipDur} -i "${assetPath}" -i "${audioPath}" -filter_complex "${filterComplex}" -map "[vout]" -map 1:a -r 30 -c:v libx264 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest "${clipPath}"`;
+    mainLines.forEach((line, idx) => {
+      const yPos = mainLines.length === 1 ? 236 : 206 + idx * 58;
+      overlayTexts.push(
+        `drawtext=fontfile='${fontPath}':expansion=none:text='${escapeDrawtext(line)}':fontcolor=white:fontsize=43:shadowcolor=black@0.85:shadowx=2:shadowy=2:x=(w-text_w)/2:y=${yPos}`
+      );
+    });
+
+    // Zona Inferior (Takeaway + Keyword CTA Safe-Zone): y=1330, h=255
+    overlayTexts.push(
+      `drawbox=x=30:y=1330:w=1020:h=255:color=${bottomBoxBg}@0.97:t=fill`,
+      `drawbox=x=30:y=1330:w=1020:h=10:color=${secondaryColor}@1.0:t=fill`
+    );
+
+    subLines.forEach((line, idx) => {
+      const yPos = subLines.length === 1 ? 1378 : 1358 + idx * 38;
+      overlayTexts.push(
+        `drawtext=fontfile='${fontPath}':expansion=none:text='${escapeDrawtext(line)}':fontcolor=0xF8FAFC:fontsize=30:x=(w-text_w)/2:y=${yPos}`
+      );
+    });
+
+    overlayTexts.push(
+      `drawbox=x=90:y=1462:w=900:h=96:color=${primaryColor}@1.0:t=fill`,
+      `drawtext=fontfile='${fontPath}':expansion=none:text='${ctaBannerText}':fontcolor=${theme.ctaTextCol}:fontsize=33:x=(w-text_w)/2:y=1494`
+    );
+
+    const filterComplex = [
+      `[0:v]split=2[bg][fg]`,
+      `[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:6,eq=brightness=-0.32:saturation=1.15,loop=loop=${totalFrames}:size=1:start=0,setpts=N/(30*TB)[bgblur]`,
+      `[fg]${centerCardFilter}[card]`,
+      `[bgblur][card]overlay=(W-w)/2:385:shortest=1,${overlayTexts.join(',')},setsar=1,format=yuv420p[vout]`
+    ].join(';');
+
+    const cmd = `"${getFfmpegBin()}" -y -i "${assetPath}" -i "${audioPath}" -filter_complex "${filterComplex}" -map "[vout]" -map 1:a -t ${clipDur} -r 30 -c:v libx264 -preset fast -crf 21 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "${clipPath}"`;
     execSync(cmd, { stdio: 'ignore' });
     sectionVideos.push(clipPath);
   }
@@ -414,10 +446,17 @@ async function renderVoiceoverCrmReel(item, outputVideoPath) {
   execSync(`"${getFfmpegBin()}" -y -f concat -safe 0 -i "${concatListPath}" -c copy "${voiceOnlyVideo}"`, { stdio: 'ignore' });
 
   const musicPath = path.join(__dirname, 'assets', `tech_music_slot_${item.index}.mp3`);
+  if (!fs.existsSync(path.dirname(musicPath))) fs.mkdirSync(path.dirname(musicPath), { recursive: true });
   generateUniqueTechTrack(item.index, musicPath, Math.ceil(totalDur + 2));
 
-  const mixCmd = `"${getFfmpegBin()}" -y -i "${voiceOnlyVideo}" -i "${musicPath}" -filter_complex "[0:a]volume=1.0[va];[1:a]volume=0.16[ma];[va][ma]amix=inputs=2:duration=first:dropout_transition=2[aout]" -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 192k "${outputVideoPath}"`;
+  const mixCmd = `"${getFfmpegBin()}" -y -i "${voiceOnlyVideo}" -i "${musicPath}" -filter_complex "[0:a]volume=1.0[va];[1:a]volume=0.14[ma];[va][ma]amix=inputs=2:duration=first:dropout_transition=2[aout]" -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "${outputVideoPath}"`;
   execSync(mixCmd, { stdio: 'ignore' });
+
+  // Limpiar archivos temporales de este slot
+  try {
+    fs.rmSync(tempDir, { recursive: true, force: true });
+  } catch (e) {}
+
   return outputVideoPath;
 }
 
@@ -429,7 +468,7 @@ async function uploadToPublicCDN(filePath) {
   const ext = path.extname(filePath).toLowerCase();
   const baseName = path.basename(filePath, ext);
   // Incluir sufijo v3 para invalidar cualquier caché previo y garantizar que se vea el nuevo diseño variado
-  const fileName = `${baseName}_v3${ext}`;
+  const fileName = `${baseName}_v4${ext}`;
   const fileData = fs.readFileSync(filePath);
   const mime = ext === '.mp4' ? 'video/mp4' : ext === '.png' ? 'image/png' : 'image/jpeg';
 
@@ -496,10 +535,11 @@ async function produceCatalogItemMedia(item, forceRebuild = false) {
 function sanitizeForInstagram(text) {
   if (!text) return '';
   return text
+    .replace(/🌐\s*https?:\/\/[^\s)]+/gi, '🔗 Más información en el enlace de nuestro perfil')
     .replace(/https?:\/\/[^\s)]+/gi, 'el enlace en nuestro perfil')
     .replace(/(?:Visita hoy:|Conoce más en:|Descubre el modelo en:|Regístrate en:|Entra a:)\s*👉?\s*el enlace en nuestro perfil/gi, '🔗 Conoce más desde el enlace en nuestro perfil')
     .replace(/👉\s*el enlace en nuestro perfil/gi, '🔗 Enlace en nuestro perfil')
-    .replace(/👉\s*https?:\/\/[^\s)]+/gi, '🔗 Enlace en nuestro perfil')
+    .replace(/\bleadcracks\.com\b/gi, 'el enlace en nuestro perfil')
     .trim();
 }
 
