@@ -13,6 +13,20 @@
         "status": "scheduled",
         "dueAt": "2026-12-20T20:00:00-06:00"
       }
+    },
+    "2027-01-02": {
+      "morning": {
+        "status": "scheduled",
+        "dueAt": "2027-01-02T09:00:00-06:00"
+      },
+      "midday": {
+        "status": "scheduled",
+        "dueAt": "2027-01-02T14:00:00-06:00"
+      },
+      "night": {
+        "status": "scheduled",
+        "dueAt": "2027-01-02T20:00:00-06:00"
+      }
     }
   },
   "morningRotation": [
