@@ -5,6 +5,7 @@
 
 | Fecha | Turno | Horario | Badge / Categoría | Titular / Spot | Zona | Estatus |
 | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| 2/1/2027 | Slot #4 | 12:00 (Mediodía & Shopping) | 🏙️ QUERÉTARO AL MEDIODÍA | [La riqueza histórica de San Juan del Río](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_4_1798911400130.jpg) | San Juan del Río, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 2/1/2027 | Slot #1 | 06:00 (Amanecer & Vialidades) | ☕ PRIMERA HORA & CLIMA | [Amanecer sereno en Juriquilla y su Ex-Hacienda](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_1_1798890159789.jpg) | Juriquilla, Querétaro | ✅ **PUBLICADO / EN COLA** |
 | 2027-01-03 | Slot #9 | 22:00 (Cierre Nocturno) | 🌙 SPOT NOCTURNO & AGENDA | [La magia nocturna del Jardín Zenea en el Centro](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_9_1798879195844.jpg) | Centro Histórico, Querétaro | ⏰ **PROGRAMADO (22:00 CST)** |
 | 2027-01-03 | Slot #8 | 20:00 (Noche & Cenas) | 🍷 QUERÉTARO DE NOCHE | [Noche iluminada en Antea Lifestyle Center](file:////home/runner/work/old-scratchpad-archive/old-scratchpad-archive/trendy-queretaro/images/card_slot_8_1798879166473.jpg) | Juriquilla, Querétaro | ⏰ **PROGRAMADO (20:00 CST)** |
