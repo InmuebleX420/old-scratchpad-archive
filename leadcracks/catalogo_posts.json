@@ -4197,10 +4197,11 @@
     "crmAsset": "subtab_pandora_planner.png",
     "postCopy": "La mayoría de las ventas B2B no se cierran en la primera conversación; se ganan entre el tercer y quinto contacto bien programado.\n\nTener tu rutina de seguimientos organizada por bloque de horario evita que los pendientes urgentes sepulten los cierres importantes.\n\nConoce este flujo en leadcracks.com\n\n💬 ¿Cuántos intentos de seguimiento haces normalmente antes de archivar un prospecto? 👇\n\n#SeguimientoB2B #HabitosComerciales #Productividad #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PROGRAMADO_EN_BUFFER",
+    "status": "PUBLICADO",
     "publicaciones": {
       "facebook": "6b3554071ce30ac4b70f020a",
-      "scheduledDueAt": "2027-01-01T18:30:00-06:00"
+      "scheduledDueAt": "2027-01-01T18:30:00-06:00",
+      "fechaReal": "2027-01-02T03:33:40.767Z"
     }
   },
   {
@@ -4338,8 +4339,11 @@
     "crmAsset": "slide_pipeline_comisiones.png",
     "postCopy": "No todo lo que se cotiza tiene la misma probabilidad de cierre, pero sin etapas bien definidas el pronóstico de ventas se vuelve un ejercicio de optimismo.\n\nDefinir criterios simples para pasar de una etapa a otra vuelve predecible tu flujo de ingresos.\n\nExplora cómo implementarlo en leadcracks.com\n\n💬 ¿Qué criterio tiene que cumplir un prospecto en tu negocio para pasar a \"cotización enviada\"? 👇\n\n#PronosticoDeVentas #PipelineB2B #CRM #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PARCIALMENTE_PROGRAMADO",
-    "publicaciones": {}
+    "status": "PROGRAMADO_EN_BUFFER",
+    "publicaciones": {
+      "facebook": "6b3870156f411e80c7d5ad53",
+      "scheduledDueAt": "2027-01-04T18:30:00-06:00"
+    }
   },
   {
     "index": 186,
@@ -4524,8 +4528,8 @@
     "crmAsset": "ui_spotter_ai.png",
     "postCopy": "Muchos equipos creen que les faltan más prospectos, cuando en realidad ya tienen suficientes conversaciones abiertas sin diagnóstico claro.\n\nAnalizar patrones reales de objeción —precio, tiempos o falta de urgencia— te permite corregir el guion comercial con datos, no por intuición.\n\nMás detalles en leadcracks.com\n\n💬 ¿Cuál es la objeción que más escuchan tus vendedores esta semana? 👇\n\n#InteligenciaComercial #VentasB2B #SpotterAI #CierreDeVentas #LeadCracks",
     "ctaWebsite": "https://leadcracks.com",
-    "status": "PENDIENTE",
-    "publicaciones": null
+    "status": "PARCIALMENTE_PROGRAMADO",
+    "publicaciones": {}
   },
   {
     "index": 195,
