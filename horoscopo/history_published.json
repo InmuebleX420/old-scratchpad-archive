@@ -64519,5 +64519,121 @@
         ]
       }
     ]
+  },
+  "2027-01-02": {
+    "dateStr": "2027-01-02",
+    "status": "SCHEDULED",
+    "dispatchedAt": "2027-01-02T10:18:11.036Z",
+    "mode": "customScheduled",
+    "targetTime": "2027-01-02T12:00:00.000Z (06:00 AM CST)",
+    "elements": [
+      "Fuego",
+      "Tierra",
+      "Aire",
+      "Agua"
+    ],
+    "channels": [
+      "instagram",
+      "facebook",
+      "tiktok"
+    ],
+    "bufferResults": [
+      {
+        "elementName": "Fuego",
+        "publicVideoUrl": "https://tmpfiles.org/dl/wKeif1a3I2kZ/reel_fuego.mp4",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          }
+        ]
+      },
+      {
+        "elementName": "Tierra",
+        "publicVideoUrl": "https://tmpfiles.org/dl/woeBfkaaFif6/reel_tierra.mp4",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          }
+        ]
+      },
+      {
+        "elementName": "Aire",
+        "publicVideoUrl": "https://tmpfiles.org/dl/wgeFf3afF2Lo/reel_aire.mp4",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          }
+        ]
+      },
+      {
+        "elementName": "Agua",
+        "publicVideoUrl": "https://tmpfiles.org/dl/wKeTfFasFRtU/reel_agua.mp4",
+        "results": [
+          {
+            "platform": "instagram",
+            "channelId": "6b03ae3a8541f09ecb6f514d",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "facebook",
+            "channelId": "6b03ae5f8541f09ecb6f5346",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          },
+          {
+            "platform": "tiktok",
+            "channelId": "6b03aea38541f09ecb6f56d6",
+            "success": false,
+            "error": "{\"error\":\"Invalid post: Video could not be read from its URL.\",\"httpCode\":400}"
+          }
+        ]
+      }
+    ]
   }
 }

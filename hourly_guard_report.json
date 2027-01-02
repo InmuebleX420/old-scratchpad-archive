@@ -1,18 +1,162 @@
 {
-  "timestamp": "2027-01-02T01:58:03.266Z",
+  "timestamp": "2027-01-02T10:14:37.373Z",
   "totalBrands": 7,
-  "healthyBrands": 7,
-  "omissionsDetected": 0,
-  "omissionsAutoHealed": 0,
+  "healthyBrands": 6,
+  "omissionsDetected": 1,
+  "omissionsAutoHealed": 1,
   "qualityAlerts": 0,
   "results": [
     {
       "brand": "Daily Jesus",
       "orgId": "6adf73d09271c5537225e306",
       "status": "HEALTHY",
-      "scheduledCount": 4,
+      "scheduledCount": 18,
       "qualityWarnings": 0,
       "posts": [
+        {
+          "id": "6b3877bf5491fab350828edd",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-03T23:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b3877be7dc5efb27399cad6",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-03T23:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b3877ab85d68a419c936f47",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-03T20:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b3877aa4ded4d9c9150708b",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-03T20:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b3877956f411e80c7d817fe",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-03T17:00:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b38779457624d7ef71eb634",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-03T17:00:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b38777f5491fab3508276c0",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-03T13:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b38777e7dc5efb27399b174",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-03T13:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b3877676f411e80c7d7e375",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-03T02:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b3877675491fab350825e70",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-03T02:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b386e2b6f411e80c7d516e0",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-02T23:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b386e2a85d68a419c900f68",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-02T23:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b386e1a57624d7ef71b1405",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-02T20:00:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b386e197dc5efb273967583",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-02T20:00:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b386e09392b2fb2d30e0d49",
+          "channelId": "6ae73d47e29c69a171276308",
+          "channelType": "facebook",
+          "dueAt": "2027-01-02T17:00:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b386e0857624d7ef71b08e8",
+          "channelId": "6ae74165e29c69a171278617",
+          "channelType": "instagram",
+          "dueAt": "2027-01-02T17:00:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
         {
           "id": "6b380282bb0f54f22d9d1114",
           "channelId": "6ae73d47e29c69a171276308",
@@ -27,24 +171,6 @@
           "channelId": "6ae74165e29c69a171278617",
           "channelType": "instagram",
           "dueAt": "2027-01-02T13:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3802737dc5efb273688891",
-          "channelId": "6ae73d47e29c69a171276308",
-          "channelType": "facebook",
-          "dueAt": "2027-01-02T02:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b38027257624d7ef7ed5f89",
-          "channelId": "6ae74165e29c69a171278617",
-          "channelType": "instagram",
-          "dueAt": "2027-01-02T02:30:00.000Z",
           "issues": [],
           "qualityStatus": "PERFECT",
           "mediaOk": true
@@ -82,104 +208,41 @@
       "brand": "LeadCracks",
       "orgId": "6adf5e89f117351688223089",
       "status": "HEALTHY",
-      "scheduledCount": 11,
+      "scheduledCount": 4,
       "qualityWarnings": 0,
       "posts": [
         {
-          "id": "6b3805e985d68a419c62e32d",
+          "id": "6b3880485871fb99d5cc0662",
           "channelId": "6adf72252f1f5ed648da6e3d",
           "channelType": "instagram",
-          "dueAt": "2027-01-07T16:30:00.000Z",
+          "dueAt": "2027-01-03T18:30:00.000Z",
           "issues": [],
           "qualityStatus": "PERFECT",
           "mediaOk": true
         },
         {
-          "id": "6b3805bb392b2fb2d3e16e78",
+          "id": "6b3880475491fab35085a4aa",
           "channelId": "6adf60632f1f5ed648d98556",
           "channelType": "facebook",
-          "dueAt": "2027-01-04T16:30:00.000Z",
+          "dueAt": "2027-01-03T18:30:00.000Z",
           "issues": [],
           "qualityStatus": "PERFECT",
           "mediaOk": true
         },
         {
-          "id": "6b372326392b2fb2d37f2919",
+          "id": "6b38803d85d68a419c968b5b",
+          "channelId": "6adf72252f1f5ed648da6e3d",
+          "channelType": "instagram",
+          "dueAt": "2027-01-02T18:30:00.000Z",
+          "issues": [],
+          "qualityStatus": "PERFECT",
+          "mediaOk": true
+        },
+        {
+          "id": "6b38803c85d68a419c968b5a",
           "channelId": "6adf60632f1f5ed648d98556",
           "channelType": "facebook",
-          "dueAt": "2027-01-04T00:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b36b40ce2ea5b483679db20",
-          "channelId": "6adf72252f1f5ed648da6e3d",
-          "channelType": "instagram",
-          "dueAt": "2027-01-06T16:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b36b3e057624d7ef75eecf5",
-          "channelId": "6adf60632f1f5ed648d98556",
-          "channelType": "facebook",
-          "dueAt": "2027-01-03T16:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b35d1326fcef7f14c53a1c1",
-          "channelId": "6adf72252f1f5ed648da6e3d",
-          "channelType": "instagram",
-          "dueAt": "2027-01-05T16:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b35d10f6fcef7f14c539d3d",
-          "channelId": "6adf60632f1f5ed648d98556",
-          "channelType": "facebook",
-          "dueAt": "2027-01-03T00:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3554226fcef7f14c1f1400",
-          "channelId": "6adf72252f1f5ed648da6e3d",
-          "channelType": "instagram",
-          "dueAt": "2027-01-04T16:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3554176fcef7f14c1f1379",
-          "channelId": "6adf72252f1f5ed648da6e3d",
-          "channelType": "instagram",
-          "dueAt": "2027-01-03T16:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b35540d0ddb17bb3e050fa4",
-          "channelId": "6adf60632f1f5ed648d98556",
-          "channelType": "facebook",
-          "dueAt": "2027-01-02T16:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b35540d066df54c82a82eee",
-          "channelId": "6adf72252f1f5ed648da6e3d",
-          "channelType": "instagram",
-          "dueAt": "2027-01-02T16:30:00.000Z",
+          "dueAt": "2027-01-02T18:30:00.000Z",
           "issues": [],
           "qualityStatus": "PERFECT",
           "mediaOk": true
@@ -189,7 +252,7 @@
     {
       "brand": "Mi Zodiaco Hoy",
       "orgId": "6b03a94740458756addc5885",
-      "status": "HEALTHY",
+      "status": "OMISSION_ALERT",
       "scheduledCount": 0,
       "qualityWarnings": 0,
       "posts": []
@@ -198,22 +261,13 @@
       "brand": "Cami Ferrari",
       "orgId": "6b03a09bc16256a90a110fe9",
       "status": "HEALTHY",
-      "scheduledCount": 15,
+      "scheduledCount": 10,
       "qualityWarnings": 0,
       "posts": [
         {
           "id": "6b37f7fd5491fab3504d488e",
           "channelId": "6b03a62c8541f09ecb6ee031",
           "channelType": "facebook",
-          "dueAt": "2027-01-03T03:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b37f7fc5871fb99d5932c1f",
-          "channelId": "6b03a64f8541f09ecb6ee123",
-          "channelType": "tiktok",
           "dueAt": "2027-01-03T03:30:00.000Z",
           "issues": [],
           "qualityStatus": "PERFECT",
@@ -274,15 +328,6 @@
           "mediaOk": true
         },
         {
-          "id": "6b37f7a3bb0f54f22d97f3c1",
-          "channelId": "6b03a64f8541f09ecb6ee123",
-          "channelType": "tiktok",
-          "dueAt": "2027-01-02T17:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
           "id": "6b37f7a35491fab3504cec97",
           "channelId": "6b03a4f18541f09ecb6ed701",
           "channelType": "instagram",
@@ -308,33 +353,6 @@
           "issues": [],
           "qualityStatus": "PERFECT",
           "mediaOk": true
-        },
-        {
-          "id": "6b36a5d95ba8f613239de74f",
-          "channelId": "6b03a62c8541f09ecb6ee031",
-          "channelType": "facebook",
-          "dueAt": "2027-01-02T03:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b36a5d857624d7ef75853d6",
-          "channelId": "6b03a64f8541f09ecb6ee123",
-          "channelType": "tiktok",
-          "dueAt": "2027-01-02T03:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b36a5d71ce30ac4b7a1bade",
-          "channelId": "6b03a4f18541f09ecb6ed701",
-          "channelType": "instagram",
-          "dueAt": "2027-01-02T03:30:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
         }
       ]
     },
@@ -342,70 +360,15 @@
       "brand": "Radar Chismecito",
       "orgId": "6b03874a40458756add8090c",
       "status": "HEALTHY",
-      "scheduledCount": 6,
+      "scheduledCount": 0,
       "qualityWarnings": 0,
-      "posts": [
-        {
-          "id": "6b37760bbb0f54f22d5922cf",
-          "channelId": "6b03979c8541f09ecb6e5541",
-          "channelType": "tiktok",
-          "dueAt": "2027-01-02T04:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b37760a4ded4d9c91ddb14d",
-          "channelId": "6b0397668541f09ecb6e53a4",
-          "channelType": "instagram",
-          "dueAt": "2027-01-02T04:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b37760a392b2fb2d39d55d5",
-          "channelId": "6b0397858541f09ecb6e5474",
-          "channelType": "facebook",
-          "dueAt": "2027-01-02T04:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3775d21ce30ac4b7f1cade",
-          "channelId": "6b03979c8541f09ecb6e5541",
-          "channelType": "tiktok",
-          "dueAt": "2027-01-02T02:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3775d11ce30ac4b7f1cacf",
-          "channelId": "6b0397858541f09ecb6e5474",
-          "channelType": "facebook",
-          "dueAt": "2027-01-02T02:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3775d07dc5efb273250951",
-          "channelId": "6b0397668541f09ecb6e53a4",
-          "channelType": "instagram",
-          "dueAt": "2027-01-02T02:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        }
-      ]
+      "posts": []
     },
     {
       "brand": "Trendy Querétaro",
       "orgId": "6b0383d618b54ed075a84dcb",
       "status": "HEALTHY",
-      "scheduledCount": 9,
+      "scheduledCount": 4,
       "qualityWarnings": 0,
       "posts": [
         {
@@ -440,51 +403,6 @@
           "channelId": "6b03849f8541f09ecb6d6127",
           "channelType": "facebook",
           "dueAt": "2027-01-02T12:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3615e1897ea29066f68a3a",
-          "channelId": "6b0384198541f09ecb6d4e29",
-          "channelType": "instagram",
-          "dueAt": "2027-01-02T04:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3615df6fcef7f14c6ebfcb",
-          "channelId": "6b03849f8541f09ecb6d6127",
-          "channelType": "facebook",
-          "dueAt": "2027-01-02T04:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3615c6897ea29066f682f9",
-          "channelId": "6b0384778541f09ecb6d5b2c",
-          "channelType": "tiktok",
-          "dueAt": "2027-01-02T02:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3615c51ce30ac4b75eaaa0",
-          "channelId": "6b0384198541f09ecb6d4e29",
-          "channelType": "instagram",
-          "dueAt": "2027-01-02T02:00:00.000Z",
-          "issues": [],
-          "qualityStatus": "PERFECT",
-          "mediaOk": true
-        },
-        {
-          "id": "6b3615c4bb0f54f22dc29efc",
-          "channelId": "6b03849f8541f09ecb6d6127",
-          "channelType": "facebook",
-          "dueAt": "2027-01-02T02:00:00.000Z",
           "issues": [],
           "qualityStatus": "PERFECT",
           "mediaOk": true
